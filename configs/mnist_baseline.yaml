@@ -1,0 +1,24 @@
+# ============================================================
+# MNIST Baseline — no regularization
+# ============================================================
+dataset: mnist
+model: mlp
+architecture: [784, 1024, 1024, 2048, 10]
+activation: relu
+
+# Regularization arm
+arm: none
+dropout: false
+dropout_p_hidden: 1.0
+dropout_p_input: 1.0
+max_norm: false
+max_norm_c: null
+l2_lambda: 0.0
+
+# Training
+seed: 1
+epochs: 70
+batch_size: 128
+learning_rate: 0.1
+lr_schedule: decay        # "constant", "decay", or "step"
+momentum: 0.95
