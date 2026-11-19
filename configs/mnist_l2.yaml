@@ -1,0 +1,32 @@
+# p values are KEEP probabilities. Tune phase never evaluates test.
+dataset: mnist
+model: mlp
+architecture:
+- 784
+- 1024
+- 1024
+- 2048
+- 10
+activation: relu
+arm: l2
+dropout: false
+dropout_p_hidden: 1.0
+dropout_p_input: 1.0
+max_norm: false
+max_norm_c: 2.0
+l2_lambda: 0.0001
+seed: 1
+epochs: 70
+batch_size: 128
+learning_rate: 0.1
+lr_schedule: decay
+momentum: 0.95
+phase: tune
+dropout_convention: paper
+momentum_start: 0.5
+momentum_ramp_epochs: 10
+lr_decay_epochs: 10
+split_seed: 1729
+subset_seed: 2718
+init_std: 0.01
+num_threads: 4

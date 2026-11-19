@@ -46,3 +46,9 @@ Thumbs.db
 *.swp
 *.swo
 *~
+
+# Person A regenerated verification artifacts
+verification/
+headline/
+splits/
+.pytest_cache/
