@@ -31,15 +31,3 @@ All commit messages **must** follow the format below. Use the appropriate prefix
 4. **Atomic commits** — each commit should represent a single logical change. Don't bundle unrelated changes.
 5. **No empty messages** — every commit must have a meaningful description after the prefix.
 
-### Examples
-
-```
-[ADD] Implement dropout reproduction training script
-[FIX] Correct learning rate schedule for MNIST experiment
-[REFACTOR] Extract data loading into separate utility module
-[DOCS] Add setup instructions to README
-[TEST] Add unit tests for dropout forward pass
-[CHORE] Update PyTorch to 2.1.0 in requirements.txt
-[REMOVE] Delete unused legacy preprocessing script
-[PERF] Optimize batch data augmentation pipeline
-```
