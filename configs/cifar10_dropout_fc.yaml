@@ -1,0 +1,35 @@
+# ============================================================
+# CIFAR-10 — Dropout in FC layers only
+# Paper Table 4: Conv without dropout, FC layers with dropout
+# ============================================================
+dataset: cifar10
+model: convnet
+architecture:
+  conv_filters: [96, 128, 256]
+  conv_kernel: 5
+  conv_stride: 1
+  pool_kernel: 3
+  pool_stride: 2
+  fc_units: [2048, 2048]
+activation: relu
+
+# Regularization arm
+arm: dropout_fc
+dropout: true
+dropout_p_input: 1.0
+dropout_p_conv: [1.0, 1.0, 1.0]
+dropout_p_fc: [0.5, 0.5, 0.5]
+max_norm: true
+max_norm_c: 4.0
+l2_lambda: 0.0
+
+# Training
+seed: 1
+epochs: 70
+batch_size: 128
+learning_rate: 0.05
+lr_schedule: decay
+momentum: 0.95
+
+# Preprocessing
+preprocessing: gcn_zca

@@ -1,7 +1,8 @@
-"""MNIST MLP; the CIFAR ConvNet is a separate model."""
+"""Model factory supporting MNIST MLP and CIFAR-10 ConvNet."""
 import torch
 from torch import nn
 from .layers import Dropout
+from .cifar_models import ConvNet, build_convnet
 
 
 class MLP(nn.Module):
@@ -27,8 +28,14 @@ class MLP(nn.Module):
 
 
 def build_model(config):
-    if config.get("model", "mlp") != "mlp" or config.get("dataset", "mnist") != "mnist":
-        raise NotImplementedError("MNIST implements MNIST/MLP; CIFAR needs CIFAR/shared infrastructure model/data pipeline")
+    dataset = config.get("dataset", "mnist").lower()
+    model_type = config.get("model", "mlp").lower()
+
+    if dataset in {"cifar", "cifar10", "cifar-10"} or model_type == "convnet":
+        return build_convnet(config)
+
+    if model_type != "mlp" or dataset != "mnist":
+        raise NotImplementedError(f"Unsupported model '{model_type}' for dataset '{dataset}'")
     if config.get("activation", "relu") != "relu":
         raise ValueError("Only the planned ReLU architecture is implemented")
     enabled = config.get("dropout", False)
