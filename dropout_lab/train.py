@@ -14,7 +14,30 @@ from torch.nn import functional as F
 from .eval import evaluate
 from .layers import max_norm_
 from .models import build_model
-from .mnist_data import training_loaders, test_loader
+
+
+def training_loaders(config, root, generator):
+    dataset = config.get("dataset", "mnist").lower()
+    if dataset == "mnist":
+        from .mnist_data import training_loaders as mnist_loaders
+        return mnist_loaders(config, root, generator)
+    elif dataset in {"cifar", "cifar10", "cifar-10"}:
+        from .cifar_data import training_loaders as cifar_loaders
+        return cifar_loaders(config, root, generator)
+    else:
+        raise NotImplementedError(f"Unsupported dataset: {dataset}")
+
+
+def test_loader(config, root):
+    dataset = config.get("dataset", "mnist").lower()
+    if dataset == "mnist":
+        from .mnist_data import test_loader as mnist_test_loader
+        return mnist_test_loader(config, root)
+    elif dataset in {"cifar", "cifar10", "cifar-10"}:
+        from .cifar_data import test_loader as cifar_test_loader
+        return cifar_test_loader(config, root)
+    else:
+        raise NotImplementedError(f"Unsupported dataset: {dataset}")
 
 
 def set_all_seeds(seed):
@@ -82,7 +105,7 @@ def validate_config(config):
     if config.get("momentum_ramp_epochs", 10) < 0 or config.get("l2_lambda", 0) < 0:
         raise ValueError("ramp duration and L2 must be nonnegative")
     if config.get("phase") == "final" and "train_size" in config:
-        raise ValueError("Final MNIST runs must retrain on all 60,000 images")
+        raise ValueError("Final runs must retrain on all training images")
     schedule(config, 0)
 
 

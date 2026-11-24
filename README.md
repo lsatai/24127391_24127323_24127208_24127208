@@ -80,18 +80,12 @@ Intro2ML---Dropout-Reproduction/
 
 ## Install and verify
 
-Run commands from the repository root. Python 3.13 was used for the MNIST CPU
-verification. `requirements.txt` is the original setup environment freeze;
-`requirements-mnist.txt` contains the versions actually tested for MNIST.
-Choose one dependency file for an environment; do not install both conflicting
-freezes into the same environment. For the verified MNIST workflow:
-
 ```bash
 python -m venv .venv
 # Windows PowerShell:
 .venv\Scripts\Activate.ps1
 # Linux/macOS instead: source .venv/bin/activate
-python -m pip install -r requirements-mnist.txt
+python -m pip install -r requirements.txt
 python -m pytest -q
 python experiments/run_all.py --smoke
 ```
