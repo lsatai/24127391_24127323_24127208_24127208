@@ -9,6 +9,8 @@ The repository reproduces the paper's core comparisons on **MNIST** (MLP, Table 
 ```text
 .
 ├── README.md                  # Setup and run instructions
+├── url.txt                    # Public link to the Manim explanation video
+├── Manim/                     # Manim scripts for the visualization video
 └── Source/
     ├── requirements.txt       # Python dependencies
     ├── configs/               # YAML experiment configurations (MNIST & CIFAR-10)
