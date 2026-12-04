@@ -1,0 +1,66 @@
+{
+  "theory_document": "Dropout_Theory_EN_v2.docx",
+  "theory_sha256": "7ad98a2f180aca23d8745b2d02ba1d6257b529b1c9e875e365e5561cc5069224",
+  "paper": "https://jmlr.org/papers/v15/srivastava14a.html",
+  "results": "Published paper results, not group reproduction results",
+  "figures": "Original Manim constructions; narration distinguishes illustrations from published results; no footer citations",
+  "visual_design": "v5: chunk-timed visual sequences, comparison layouts, original probability and numerical diagrams",
+  "subtitles": "v6: reviewed sentences/clauses, native SAPI word-onset alignment, at most two lines",
+  "style_reference": "https://www.youtube.com/watch?v=YeCJTfX8xYc",
+  "narration": "Microsoft Zira Desktop, en-US, speech rate 1; WAV clips included",
+  "corrections": "Independent masks do not require independent features; gradient estimation is stochastic.",
+  "chapters": [
+    {
+      "scene": "Opening",
+      "source": "Theory v2 \u00a7\u00a71\u20132; paper \u00a7\u00a71\u20132"
+    },
+    {
+      "scene": "Overfitting",
+      "source": "Theory v2 \u00a72; paper \u00a71"
+    },
+    {
+      "scene": "CoAdaptation",
+      "source": "Theory v2 \u00a7\u00a72.3, 6.3; paper \u00a7\u00a72, 7.1"
+    },
+    {
+      "scene": "BernoulliMasks",
+      "source": "Theory v2 \u00a7\u00a75.1\u20135.3; paper \u00a7\u00a74\u20135"
+    },
+    {
+      "scene": "MaskExample",
+      "source": "Theory v2 \u00a75.4; original numerical example"
+    },
+    {
+      "scene": "SharedEnsemble",
+      "source": "Theory v2 \u00a76.1; paper \u00a71"
+    },
+    {
+      "scene": "TestTimeScaling",
+      "source": "Theory v2 \u00a7\u00a75.5, 6.2; paper \u00a7\u00a74, 7.5"
+    },
+    {
+      "scene": "InvertedConvention",
+      "source": "Theory v2 \u00a75.6; paper \u00a710; PyTorch Dropout documentation"
+    },
+    {
+      "scene": "LinearIdentity",
+      "source": "Theory v2 \u00a7\u00a76.4\u20136.5; paper \u00a79.1"
+    },
+    {
+      "scene": "PublishedEvidence",
+      "source": "Theory v2 \u00a7\u00a79.3\u20139.6; paper Table 9 and \u00a76"
+    },
+    {
+      "scene": "PracticalLimits",
+      "source": "Theory v2 \u00a7\u00a77.4, 12; paper \u00a7\u00a77.3\u20137.5, 11"
+    },
+    {
+      "scene": "ProposedSchedule",
+      "source": "Theory v2 \u00a713; proposed experiment, not a measured result"
+    },
+    {
+      "scene": "Takeaways",
+      "source": "Theory v2 \u00a714; paper \u00a7\u00a71, 4, 9, 11"
+    }
+  ]
+}

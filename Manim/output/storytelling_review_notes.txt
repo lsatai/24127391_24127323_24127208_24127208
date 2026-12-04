@@ -1,0 +1,43 @@
+DROPOUT VIDEO v5: CONTENT AND VISUAL REVIEW
+Source: output/documents/Dropout_Theory_EN_v2.docx
+Style reference: https://www.youtube.com/watch?v=YeCJTfX8xYc
+Original Manim construction throughout; the reference informs visual pacing and comparison layouts.
+The 52 narration texts and all slower-voice WAV clips are unchanged from v4.
+Footer citations are removed; narration captions and the final reference card remain.
+
+CHAPTER ALIGNMENT
+01 Opening — Theory v2 §§1–2; paper §§1–2
+02 Overfitting — Theory v2 §2; paper §1
+03 CoAdaptation — Theory v2 §§2.3, 6.3; paper §§2, 7.1
+04 BernoulliMasks — Theory v2 §§5.1–5.3; paper §§4–5
+05 MaskExample — Theory v2 §5.4; original numerical example
+06 SharedEnsemble — Theory v2 §6.1; paper §1
+07 TestTimeScaling — Theory v2 §§5.5, 6.2; paper §§4, 7.5
+08 InvertedConvention — Theory v2 §5.6; paper §10; PyTorch Dropout documentation
+09 LinearIdentity — Theory v2 §§6.4–6.5; paper §9.1
+10 PublishedEvidence — Theory v2 §§9.3–9.6; paper Table 9 and §6
+11 PracticalLimits — Theory v2 §§7.4, 12; paper §§7.3–7.5, 11
+12 ProposedSchedule — Theory v2 §13; proposed experiment, not a measured result
+13 Takeaways — Theory v2 §14; paper §§1, 4, 9, 11
+
+ILLUSTRATIONS AND MATHEMATICAL SCOPE
+Opening curves, validation curves and the email-clue diagram are schematic, not measured results.
+Masking example h=(2,1,3,4), r=(1,0,1,0), output=(2,0,3,0) follows Theory v2 section 5.4.
+Alternative masks illustrate variable counts, not a guarantee of exactly np active units.
+The eight binary patterns illustrate n=3; their plotted probabilities are computed using p^s(1-p)^(3-s).
+The local average illustration uses p=0.5. Matching it does not make deep model averaging exact.
+The ReLU counterexample uses Z=-1 or +1 with equal probability: E[ReLU(Z)]=0.5, ReLU(E[Z])=0.
+Linear ridge identity assumes a linear model, squared loss, independent masks and a common retention probability.
+Table 9 values are 1.62%, 1.35%, 1.25%, 1.05%; these are published author results.
+The reduction is 0.57 percentage points and about 35.2% relative error reduction.
+The 2–3x training-time graphic summarizes the paper observation, not a new timing measurement.
+The p schedule 0.9 to 0.5 is an illustrative choice for the group hypothesis, not an improved result.
+Controls include no Dropout and fixed p; compare validation error, time to target and seeds under comparable budgets.
+Both requested y labels are retained: Test error (%) and Keep probability p.
+
+V6 SENTENCE SUBTITLES
+Narration and animation timing remain unchanged from v5.
+140 reviewed sentence/clause cues replace the 148 character-count chunks.
+At most two lines; technical terms and spoken decimals are not split between lines.
+Native 16 kHz SAPI word onsets are cross-checked against resampled offsets and byte-identical 24 kHz WAVs.
+The final subtitle pass covers only the existing bottom caption band.

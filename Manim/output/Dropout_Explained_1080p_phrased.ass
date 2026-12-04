@@ -1,0 +1,153 @@
+﻿[Script Info]
+ScriptType: v4.00+
+PlayResX: 1920
+PlayResY: 1080
+WrapStyle: 2
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Arial,52.000,&H00E3EDF2,&H00E3EDF2,&H00130C08,&H00130C08,0,0,0,0,100,100,0,0,1,0.4,0,2,96,96,28,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.33,0:00:06.00,Default,,0,0,0,,Imagine a neural network that remembers\Nits training examples perfectly, yet struggles with new ones.
+Dialogue: 0,0:00:06.04,0:00:09.74,Default,,0,0,0,,Learning the training set is\Nnot the same as learning to generalize.
+Dialogue: 0,0:00:09.96,0:00:14.55,Default,,0,0,0,,In their 2014 paper,\NSrivastava and colleagues introduce Dropout:
+Dialogue: 0,0:00:14.59,0:00:17.12,Default,,0,0,0,,temporarily remove random units during training,
+Dialogue: 0,0:00:17.15,0:00:20.53,Default,,0,0,0,,so the network learns without always relying on everyone.
+Dialogue: 0,0:00:20.76,0:00:23.71,Default,,0,0,0,,We will follow the idea from overfitting to random masks,
+Dialogue: 0,0:00:23.74,0:00:28.88,Default,,0,0,0,,then explain test time scaling, the evidence in the paper,\Nand the limits of the method.
+Dialogue: 0,0:00:29.63,0:00:32.86,Default,,0,0,0,,Start with a training set and a separate validation set.
+Dialogue: 0,0:00:32.89,0:00:35.44,Default,,0,0,0,,Training error measures fit to familiar examples;
+Dialogue: 0,0:00:35.48,0:00:39.91,Default,,0,0,0,,validation error checks performance\Non examples not used for weight updates.
+Dialogue: 0,0:00:40.16,0:00:42.83,Default,,0,0,0,,At first, both errors may fall.
+Dialogue: 0,0:00:42.87,0:00:47.19,Default,,0,0,0,,Later, training error keeps improving\Nwhile validation error rises.
+Dialogue: 0,0:00:47.22,0:00:52.23,Default,,0,0,0,,This schematic curve illustrates overfitting;\Nit is not a measured experimental result.
+Dialogue: 0,0:00:52.46,0:00:58.24,Default,,0,0,0,,A large network can exploit useful structure,\Nbut it can also memorize accidental correlations.
+Dialogue: 0,0:00:58.27,0:01:04.30,Default,,0,0,0,,For example, a spam classifier might\Nrely too heavily on one familiar combination of clues.
+Dialogue: 0,0:01:04.53,0:01:07.92,Default,,0,0,0,,Regularization tries to make that solution less fragile.
+Dialogue: 0,0:01:07.96,0:01:13.22,Default,,0,0,0,,Dropout does this by changing which units are available\Neach time a training example is processed.
+Dialogue: 0,0:01:14.00,0:01:17.17,Default,,0,0,0,,In an ordinary network, units learn together.
+Dialogue: 0,0:01:17.20,0:01:22.37,Default,,0,0,0,,One unit may become useful\Nmainly because particular partners compensate for its mistakes.
+Dialogue: 0,0:01:22.41,0:01:25.59,Default,,0,0,0,,The paper calls this excessive co-adaptation.
+Dialogue: 0,0:01:25.83,0:01:31.07,Default,,0,0,0,,If those partners are always present,\Nthe network can settle on a very specific collaboration.
+Dialogue: 0,0:01:31.10,0:01:36.08,Default,,0,0,0,,Such a collaboration may fit training examples\Nwithout transferring reliably to new data.
+Dialogue: 0,0:01:36.30,0:01:38.53,Default,,0,0,0,,Now make the team unpredictable.
+Dialogue: 0,0:01:38.57,0:01:42.23,Default,,0,0,0,,A unit cannot assume its favorite partners\Nwill always be available.
+Dialogue: 0,0:01:42.26,0:01:46.41,Default,,0,0,0,,It must contribute under\Nmany different combinations of surrounding units.
+Dialogue: 0,0:01:46.63,0:01:50.66,Default,,0,0,0,,This is an intuition, not a proof\Nthat features become independent.
+Dialogue: 0,0:01:50.69,0:01:57.10,Default,,0,0,0,,Dropout still allows useful cooperation;\Nit discourages depending too strongly on one fixed configuration.
+Dialogue: 0,0:01:57.86,0:02:00.92,Default,,0,0,0,,For each unit, sample a Bernoulli mask.
+Dialogue: 0,0:02:00.95,0:02:04.84,Default,,0,0,0,,The value is one with probability p, and zero otherwise.
+Dialogue: 0,0:02:04.88,0:02:08.72,Default,,0,0,0,,Throughout the paper, p is the probability of keeping a unit.
+Dialogue: 0,0:02:08.96,0:02:12.06,Default,,0,0,0,,Multiply each activation by its mask value.
+Dialogue: 0,0:02:12.09,0:02:14.39,Default,,0,0,0,,A one preserves the activation.
+Dialogue: 0,0:02:14.43,0:02:18.60,Default,,0,0,0,,A zero blocks that unit's contribution\Nto the next layer for this pass.
+Dialogue: 0,0:02:18.83,0:02:21.32,Default,,0,0,0,,The remaining units form a thinned network.
+Dialogue: 0,0:02:21.36,0:02:25.55,Default,,0,0,0,,In the paper, a new mask is sampled\Nfor every presentation of every example,
+Dialogue: 0,0:02:25.59,0:02:28.73,Default,,0,0,0,,including separate masks within the same mini-batch.
+Dialogue: 0,0:02:28.96,0:02:32.48,Default,,0,0,0,,Backpropagation uses the same mask as the forward pass.
+Dialogue: 0,0:02:32.52,0:02:35.92,Default,,0,0,0,,Dropped branches contribute\Nno data-loss gradient for that example,
+Dialogue: 0,0:02:35.95,0:02:40.12,Default,,0,0,0,,while other examples and optimizer state\Ncan still change shared weights.
+Dialogue: 0,0:02:40.36,0:02:42.26,Default,,0,0,0,,The removal is temporary.
+Dialogue: 0,0:02:42.30,0:02:44.74,Default,,0,0,0,,No parameter is permanently deleted.
+Dialogue: 0,0:02:44.78,0:02:50.47,Default,,0,0,0,,On the next pass, a previously missing unit may return,\Nand a different unit may be dropped.
+Dialogue: 0,0:02:51.23,0:02:55.20,Default,,0,0,0,,Take four activations: two, one, three, and four.
+Dialogue: 0,0:02:55.24,0:02:59.77,Default,,0,0,0,,Suppose the sampled mask is one, zero, one, zero.
+Dialogue: 0,0:02:59.80,0:03:04.73,Default,,0,0,0,,Elementwise multiplication leaves two, zero, three, zero.
+Dialogue: 0,0:03:04.96,0:03:09.40,Default,,0,0,0,,With a retention probability of one half,\Ntwo units survive on average.
+Dialogue: 0,0:03:09.44,0:03:12.52,Default,,0,0,0,,That does not mean exactly two survive every time.
+Dialogue: 0,0:03:12.55,0:03:15.12,Default,,0,0,0,,The count changes from mask to mask.
+Dialogue: 0,0:03:15.36,0:03:17.99,Default,,0,0,0,,Mask entries are sampled independently.
+Dialogue: 0,0:03:18.03,0:03:20.30,Default,,0,0,0,,This describes the randomness of the masks;
+Dialogue: 0,0:03:20.33,0:03:25.90,Default,,0,0,0,,it does not require the input features or learned activations\Nthemselves to be statistically independent.
+Dialogue: 0,0:03:26.66,0:03:32.48,Default,,0,0,0,,If n units can each be kept or dropped,\Nthere are up to two to the power n binary mask configurations.
+Dialogue: 0,0:03:32.51,0:03:36.07,Default,,0,0,0,,Even a small layer offers many possible subnetworks.
+Dialogue: 0,0:03:36.30,0:03:39.37,Default,,0,0,0,,But we do not build and train every network separately.
+Dialogue: 0,0:03:39.41,0:03:42.68,Default,,0,0,0,,All these configurations reuse the same parameters.
+Dialogue: 0,0:03:42.71,0:03:46.21,Default,,0,0,0,,An update to a shared weight can affect many subnetworks.
+Dialogue: 0,0:03:46.43,0:03:52.06,Default,,0,0,0,,This connects Dropout to model combination,\Nwhile avoiding storage for many independent networks.
+Dialogue: 0,0:03:52.09,0:03:57.29,Default,,0,0,0,,It is related to an ensemble,\Nbut it is not ordinary bagging or exact Bayesian averaging.
+Dialogue: 0,0:03:57.53,0:04:02.60,Default,,0,0,0,,The mask configurations are equally likely only\Nwhen every retention probability is one half.
+Dialogue: 0,0:04:02.64,0:04:07.38,Default,,0,0,0,,More generally, a configuration's probability\Ndepends on which units survive.
+Dialogue: 0,0:04:08.63,0:04:13.04,Default,,0,0,0,,Averaging an enormous collection of subnetworks\Nat prediction time would be expensive.
+Dialogue: 0,0:04:13.08,0:04:17.48,Default,,0,0,0,,The paper instead uses the full network,\Nwith no random units removed.
+Dialogue: 0,0:04:17.73,0:04:23.60,Default,,0,0,0,,Under the paper's convention, multiply each unit's\Noutgoing weights by its training retention probability.
+Dialogue: 0,0:04:23.64,0:04:27.77,Default,,0,0,0,,If p is one half, an outgoing weight becomes half as large.
+Dialogue: 0,0:04:28.00,0:04:31.45,Default,,0,0,0,,Why scale? Hold an activation fixed.
+Dialogue: 0,0:04:31.48,0:04:34.90,Default,,0,0,0,,Its masked value is either the original value or zero.
+Dialogue: 0,0:04:34.93,0:04:40.44,Default,,0,0,0,,Its expectation is p times that activation,\Nso scaling preserves this local average.
+Dialogue: 0,0:04:40.66,0:04:43.37,Default,,0,0,0,,There is an important boundary to this argument.
+Dialogue: 0,0:04:43.40,0:04:47.32,Default,,0,0,0,,Passing an expectation through\Na nonlinear function is generally invalid.
+Dialogue: 0,0:04:47.36,0:04:52.22,Default,,0,0,0,,Weight scaling is therefore only\Napproximate model averaging for a deep nonlinear network.
+Dialogue: 0,0:04:52.46,0:04:55.58,Default,,0,0,0,,For fixed features feeding directly into a softmax layer,
+Dialogue: 0,0:04:55.62,0:04:59.47,Default,,0,0,0,,an exact normalized geometric-mean interpretation is possible.
+Dialogue: 0,0:04:59.50,0:05:04.14,Default,,0,0,0,,That special case does not make\Narithmetic averaging exact for every deep network.
+Dialogue: 0,0:05:04.90,0:05:07.88,Default,,0,0,0,,Many libraries use inverted Dropout instead.
+Dialogue: 0,0:05:07.91,0:05:14.05,Default,,0,0,0,,Retained activations are divided by p during training,\Nso their conditional expectation stays unchanged.
+Dialogue: 0,0:05:14.09,0:05:16.82,Default,,0,0,0,,Test time then needs no extra scaling.
+Dialogue: 0,0:05:17.06,0:05:22.88,Default,,0,0,0,,For our example, inverted Dropout changes\Nthe surviving values from two and three to four and six.
+Dialogue: 0,0:05:22.92,0:05:26.70,Default,,0,0,0,,This compensates for the occasions\Nwhen those activations are zero.
+Dialogue: 0,0:05:26.93,0:05:28.74,Default,,0,0,0,,Be careful with names.
+Dialogue: 0,0:05:28.77,0:05:34.59,Default,,0,0,0,,The paper uses p for retention,\Nwhile PyTorch's Dropout argument is the probability of dropping.
+Dialogue: 0,0:05:34.63,0:05:38.48,Default,,0,0,0,,Keeping eighty percent means\Npassing zero point two to PyTorch.
+Dialogue: 0,0:05:38.70,0:05:41.03,Default,,0,0,0,,Use one convention consistently.
+Dialogue: 0,0:05:41.07,0:05:44.48,Default,,0,0,0,,Do not scale again at test time after inverted Dropout.
+Dialogue: 0,0:05:44.52,0:05:50.44,Default,,0,0,0,,Equivalent training parameterizations also require\Nappropriate initialization and learning rate adjustments.
+Dialogue: 0,0:05:51.20,0:05:53.51,Default,,0,0,0,,There is one setting we can analyze exactly:
+Dialogue: 0,0:05:53.54,0:05:57.32,Default,,0,0,0,,linear regression with squared loss\Nand independent input masks.
+Dialogue: 0,0:05:57.35,0:06:00.53,Default,,0,0,0,,We minimize the expected loss over those masks.
+Dialogue: 0,0:06:00.76,0:06:06.91,Default,,0,0,0,,For each prediction, expected squared error equals\Nsquared error of the mean prediction plus prediction variance.
+Dialogue: 0,0:06:06.95,0:06:10.20,Default,,0,0,0,,Bernoulli masks make that extra variance computable.
+Dialogue: 0,0:06:10.43,0:06:14.80,Default,,0,0,0,,The resulting objective contains a data fitting term\Nand a quadratic weight penalty.
+Dialogue: 0,0:06:14.84,0:06:19.86,Default,,0,0,0,,The diagonal matrix Gamma contains the square root\Nof each feature column's sum of squares.
+Dialogue: 0,0:06:20.10,0:06:24.70,Default,,0,0,0,,Absorb p into the weights,\Nand the penalty coefficient becomes one minus p divided by p.
+Dialogue: 0,0:06:24.73,0:06:29.08,Default,,0,0,0,,Smaller p means stronger regularization\Nin this specific linear setting.
+Dialogue: 0,0:06:29.33,0:06:34.37,Default,,0,0,0,,This is an exact identity for linear regression,\Nsquared loss, and independent masks.
+Dialogue: 0,0:06:34.41,0:06:39.21,Default,,0,0,0,,It is not a theorem saying that Dropout\Nin every deep network is simply ordinary L2.
+Dialogue: 0,0:06:40.00,0:06:42.19,Default,,0,0,0,,Consider Table nine of the paper.
+Dialogue: 0,0:06:42.23,0:06:46.09,Default,,0,0,0,,The authors compare regularizers\Non the same ReLU architecture for MNIST,
+Dialogue: 0,0:06:46.12,0:06:49.41,Default,,0,0,0,,with hyperparameters selected using validation data.
+Dialogue: 0,0:06:49.44,0:06:52.04,Default,,0,0,0,,Lower classification error is better.
+Dialogue: 0,0:06:52.26,0:06:55.19,Default,,0,0,0,,L2 gives one point six two percent error.
+Dialogue: 0,0:06:55.22,0:06:57.83,Default,,0,0,0,,Max norm gives one point three five.
+Dialogue: 0,0:06:57.87,0:07:00.40,Default,,0,0,0,,Dropout with L2 gives one point two five,
+Dialogue: 0,0:07:00.43,0:07:03.91,Default,,0,0,0,,and Dropout with max norm gives one point zero five.
+Dialogue: 0,0:07:04.13,0:07:10.06,Default,,0,0,0,,Compared with the L2 reference, that last result\Nreduces error by zero point five seven percentage points,
+Dialogue: 0,0:07:10.09,0:07:12.58,Default,,0,0,0,,about thirty five percent relatively.
+Dialogue: 0,0:07:12.61,0:07:16.06,Default,,0,0,0,,These are the authors' results, not our reproduction.
+Dialogue: 0,0:07:16.30,0:07:20.83,Default,,0,0,0,,The paper also studies images,\Nspeech, text, and biological data.
+Dialogue: 0,0:07:20.86,0:07:24.12,Default,,0,0,0,,Its broader evidence supports usefulness\Nacross several settings,
+Dialogue: 0,0:07:24.15,0:07:28.11,Default,,0,0,0,,without proving that Dropout is best\Nfor every task or architecture.
+Dialogue: 0,0:07:28.86,0:07:32.47,Default,,0,0,0,,First, retention probability interacts with width.
+Dialogue: 0,0:07:32.50,0:07:36.37,Default,,0,0,0,,A layer with n units has n times p active units on average.
+Dialogue: 0,0:07:36.41,0:07:39.89,Default,,0,0,0,,Too much dropping in a narrow network can cause underfitting.
+Dialogue: 0,0:07:40.13,0:07:43.94,Default,,0,0,0,,Second, Dropout does not create new labeled information.
+Dialogue: 0,0:07:43.98,0:07:47.72,Default,,0,0,0,,In the paper's tiny MNIST subsets\Nof one hundred and five hundred examples,
+Dialogue: 0,0:07:47.76,0:07:50.03,Default,,0,0,0,,it did not improve performance.
+Dialogue: 0,0:07:50.26,0:07:53.53,Default,,0,0,0,,Third, noisy updates can slow convergence.
+Dialogue: 0,0:07:53.57,0:07:58.15,Default,,0,0,0,,The paper reports roughly two to three times\Nlonger training for the same architecture.
+Dialogue: 0,0:07:58.18,0:08:02.11,Default,,0,0,0,,This is an observation, not a universal timing guarantee.
+Dialogue: 0,0:08:02.33,0:08:05.38,Default,,0,0,0,,Finally, test time scaling is an approximation,
+Dialogue: 0,0:08:05.42,0:08:10.58,Default,,0,0,0,,and success on ordinary test data does not\Nguarantee robustness to every distribution shift.
+Dialogue: 0,0:08:10.62,0:08:14.28,Default,,0,0,0,,Evaluate the configuration and conditions you actually need.
+Dialogue: 0,0:08:15.03,0:08:18.60,Default,,0,0,0,,Our theory report proposes investigating a retention schedule.
+Dialogue: 0,0:08:18.63,0:08:23.04,Default,,0,0,0,,Start with a relatively high keeping probability,\Nthen gradually reduce it.
+Dialogue: 0,0:08:23.08,0:08:27.57,Default,,0,0,0,,The goal is easier early optimization\Nfollowed by stronger regularization.
+Dialogue: 0,0:08:27.80,0:08:32.45,Default,,0,0,0,,This plotted schedule is only an illustrative choice,\Nnot a measured improvement.
+Dialogue: 0,0:08:32.48,0:08:35.45,Default,,0,0,0,,Use inverted Dropout with the current retention probability,
+Dialogue: 0,0:08:35.49,0:08:39.43,Default,,0,0,0,,and compare against a properly tuned\Nfixed-probability baseline.
+Dialogue: 0,0:08:39.66,0:08:45.61,Default,,0,0,0,,Measure validation error, time to a target,\Nand variation across seeds under comparable budgets.
+Dialogue: 0,0:08:45.65,0:08:50.79,Default,,0,0,0,,The schedule could help,\Nbut it could also delay regularization or destabilize training.
+Dialogue: 0,0:08:51.56,0:08:55.50,Default,,0,0,0,,Dropout changes the training team,\Nnot the stored architecture.
+Dialogue: 0,0:08:55.54,0:09:02.35,Default,,0,0,0,,Random masks encourage useful features across many contexts,\Nwhile all subnetworks share one set of parameters.
+Dialogue: 0,0:09:02.60,0:09:05.54,Default,,0,0,0,,Choose a scaling convention and keep it consistent.
+Dialogue: 0,0:09:05.58,0:09:09.46,Default,,0,0,0,,Use validation to select retention probability and model size.
+Dialogue: 0,0:09:09.49,0:09:14.51,Default,,0,0,0,,Treat published results as evidence with conditions,\Nrather than universal guarantees.
+Dialogue: 0,0:09:14.73,0:09:16.33,Default,,0,0,0,,The central lesson is simple:
+Dialogue: 0,0:09:16.36,0:09:21.39,Default,,0,0,0,,a network can become more reliable when it learns\Nto work without always having every unit available.
+Dialogue: 0,0:09:21.42,0:09:24.33,Default,,0,0,0,,Generalization matters more than memorization.
+Dialogue: 0,0:09:24.56,0:09:29.30,Default,,0,0,0,,This explanation follows our revised\Ntheory report and the original JMLR paper.
+Dialogue: 0,0:09:29.34,0:09:32.47,Default,,0,0,0,,All diagrams and animations were created in Manim.
+Dialogue: 0,0:09:32.51,0:09:35.53,Default,,0,0,0,,The narration uses a synthesized English voice.

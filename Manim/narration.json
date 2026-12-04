@@ -1,0 +1,127 @@
+{
+  "title": "Dropout — Learning Without Relying on Everyone",
+  "language": "en-US",
+  "voice": "Microsoft Zira Desktop",
+  "speech_rate": 1,
+  "source_document": "../output/documents/Dropout_Theory_EN_v2.docx",
+  "paper": "https://jmlr.org/papers/v15/srivastava14a.html",
+  "chapters": [
+    {
+      "id": "01", "scene": "Opening", "title": "A network that learns too much", "source": "Theory v2 §§1–2; paper §§1–2",
+      "beats": [
+        {"id": "01a", "text": "Imagine a neural network that remembers its training examples perfectly, yet struggles with new ones. Learning the training set is not the same as learning to generalize."},
+        {"id": "01b", "text": "In their 2014 paper, Srivastava and colleagues introduce Dropout: temporarily remove random units during training, so the network learns without always relying on everyone."},
+        {"id": "01c", "text": "We will follow the idea from overfitting to random masks, then explain test time scaling, the evidence in the paper, and the limits of the method."}
+      ]
+    },
+    {
+      "id": "02", "scene": "Overfitting", "title": "Training error is only half the story", "source": "Theory v2 §2; paper §1",
+      "beats": [
+        {"id": "02a", "text": "Start with a training set and a separate validation set. Training error measures fit to familiar examples; validation error checks performance on examples not used for weight updates."},
+        {"id": "02b", "text": "At first, both errors may fall. Later, training error keeps improving while validation error rises. This schematic curve illustrates overfitting; it is not a measured experimental result."},
+        {"id": "02c", "text": "A large network can exploit useful structure, but it can also memorize accidental correlations. For example, a spam classifier might rely too heavily on one familiar combination of clues."},
+        {"id": "02d", "text": "Regularization tries to make that solution less fragile. Dropout does this by changing which units are available each time a training example is processed."}
+      ]
+    },
+    {
+      "id": "03", "scene": "CoAdaptation", "title": "When teammates depend too much on each other", "source": "Theory v2 §§2.3, 6.3; paper §§2, 7.1",
+      "beats": [
+        {"id": "03a", "text": "In an ordinary network, units learn together. One unit may become useful mainly because particular partners compensate for its mistakes. The paper calls this excessive co-adaptation."},
+        {"id": "03b", "text": "If those partners are always present, the network can settle on a very specific collaboration. Such a collaboration may fit training examples without transferring reliably to new data."},
+        {"id": "03c", "text": "Now make the team unpredictable. A unit cannot assume its favorite partners will always be available. It must contribute under many different combinations of surrounding units."},
+        {"id": "03d", "text": "This is an intuition, not a proof that features become independent. Dropout still allows useful cooperation; it discourages depending too strongly on one fixed configuration."}
+      ]
+    },
+    {
+      "id": "04", "scene": "BernoulliMasks", "title": "One random decision for each unit", "source": "Theory v2 §§5.1–5.3; paper §§4–5",
+      "beats": [
+        {"id": "04a", "text": "For each unit, sample a Bernoulli mask. The value is one with probability p, and zero otherwise. Throughout the paper, p is the probability of keeping a unit."},
+        {"id": "04b", "text": "Multiply each activation by its mask value. A one preserves the activation. A zero blocks that unit's contribution to the next layer for this pass."},
+        {"id": "04c", "text": "The remaining units form a thinned network. In the paper, a new mask is sampled for every presentation of every example, including separate masks within the same mini-batch."},
+        {"id": "04d", "text": "Backpropagation uses the same mask as the forward pass. Dropped branches contribute no data-loss gradient for that example, while other examples and optimizer state can still change shared weights."},
+        {"id": "04e", "text": "The removal is temporary. No parameter is permanently deleted. On the next pass, a previously missing unit may return, and a different unit may be dropped."}
+      ]
+    },
+    {
+      "id": "05", "scene": "MaskExample", "title": "A mask you can calculate by hand", "source": "Theory v2 §5.4; original numerical example",
+      "beats": [
+        {"id": "05a", "text": "Take four activations: two, one, three, and four. Suppose the sampled mask is one, zero, one, zero. Elementwise multiplication leaves two, zero, three, zero."},
+        {"id": "05b", "text": "With a retention probability of one half, two units survive on average. That does not mean exactly two survive every time. The count changes from mask to mask."},
+        {"id": "05c", "text": "Mask entries are sampled independently. This describes the randomness of the masks; it does not require the input features or learned activations themselves to be statistically independent."}
+      ]
+    },
+    {
+      "id": "06", "scene": "SharedEnsemble", "title": "Many configurations one set of weights", "source": "Theory v2 §6.1; paper §1",
+      "beats": [
+        {"id": "06a", "text": "If n units can each be kept or dropped, there are up to two to the power n binary mask configurations. Even a small layer offers many possible subnetworks."},
+        {"id": "06b", "text": "But we do not build and train every network separately. All these configurations reuse the same parameters. An update to a shared weight can affect many subnetworks."},
+        {"id": "06c", "text": "This connects Dropout to model combination, while avoiding storage for many independent networks. It is related to an ensemble, but it is not ordinary bagging or exact Bayesian averaging."},
+        {"id": "06d", "text": "The mask configurations are equally likely only when every retention probability is one half. More generally, a configuration's probability depends on which units survive."}
+      ]
+    },
+    {
+      "id": "07", "scene": "TestTimeScaling", "title": "From random training to one prediction", "source": "Theory v2 §§5.5, 6.2; paper §§4, 7.5",
+      "beats": [
+        {"id": "07a", "text": "Averaging an enormous collection of subnetworks at prediction time would be expensive. The paper instead uses the full network, with no random units removed."},
+        {"id": "07b", "text": "Under the paper's convention, multiply each unit's outgoing weights by its training retention probability. If p is one half, an outgoing weight becomes half as large."},
+        {"id": "07c", "text": "Why scale? Hold an activation fixed. Its masked value is either the original value or zero. Its expectation is p times that activation, so scaling preserves this local average."},
+        {"id": "07d", "text": "There is an important boundary to this argument. Passing an expectation through a nonlinear function is generally invalid. Weight scaling is therefore only approximate model averaging for a deep nonlinear network."},
+        {"id": "07e", "text": "For fixed features feeding directly into a softmax layer, an exact normalized geometric-mean interpretation is possible. That special case does not make arithmetic averaging exact for every deep network."}
+      ]
+    },
+    {
+      "id": "08", "scene": "InvertedConvention", "title": "Two conventions do not mix them", "source": "Theory v2 §5.6; paper §10; PyTorch Dropout documentation",
+      "beats": [
+        {"id": "08a", "text": "Many libraries use inverted Dropout instead. Retained activations are divided by p during training, so their conditional expectation stays unchanged. Test time then needs no extra scaling."},
+        {"id": "08b", "text": "For our example, inverted Dropout changes the surviving values from two and three to four and six. This compensates for the occasions when those activations are zero."},
+        {"id": "08c", "text": "Be careful with names. The paper uses p for retention, while PyTorch's Dropout argument is the probability of dropping. Keeping eighty percent means passing zero point two to PyTorch."},
+        {"id": "08d", "text": "Use one convention consistently. Do not scale again at test time after inverted Dropout. Equivalent training parameterizations also require appropriate initialization and learning rate adjustments."}
+      ]
+    },
+    {
+      "id": "09", "scene": "LinearIdentity", "title": "An exact connection to ridge regression", "source": "Theory v2 §§6.4–6.5; paper §9.1",
+      "beats": [
+        {"id": "09a", "text": "There is one setting we can analyze exactly: linear regression with squared loss and independent input masks. We minimize the expected loss over those masks."},
+        {"id": "09b", "text": "For each prediction, expected squared error equals squared error of the mean prediction plus prediction variance. Bernoulli masks make that extra variance computable."},
+        {"id": "09c", "text": "The resulting objective contains a data fitting term and a quadratic weight penalty. The diagonal matrix Gamma contains the square root of each feature column's sum of squares."},
+        {"id": "09d", "text": "Absorb p into the weights, and the penalty coefficient becomes one minus p divided by p. Smaller p means stronger regularization in this specific linear setting."},
+        {"id": "09e", "text": "This is an exact identity for linear regression, squared loss, and independent masks. It is not a theorem saying that Dropout in every deep network is simply ordinary L2."}
+      ]
+    },
+    {
+      "id": "10", "scene": "PublishedEvidence", "title": "What the paper actually measures", "source": "Theory v2 §§9.3–9.6; paper Table 9 and §6",
+      "beats": [
+        {"id": "10a", "text": "Consider Table nine of the paper. The authors compare regularizers on the same ReLU architecture for MNIST, with hyperparameters selected using validation data. Lower classification error is better."},
+        {"id": "10b", "text": "L2 gives one point six two percent error. Max norm gives one point three five. Dropout with L2 gives one point two five, and Dropout with max norm gives one point zero five."},
+        {"id": "10c", "text": "Compared with the L2 reference, that last result reduces error by zero point five seven percentage points, about thirty five percent relatively. These are the authors' results, not our reproduction."},
+        {"id": "10d", "text": "The paper also studies images, speech, text, and biological data. Its broader evidence supports usefulness across several settings, without proving that Dropout is best for every task or architecture."}
+      ]
+    },
+    {
+      "id": "11", "scene": "PracticalLimits", "title": "Regularization comes with tradeoffs", "source": "Theory v2 §§7.4, 12; paper §§7.3–7.5, 11",
+      "beats": [
+        {"id": "11a", "text": "First, retention probability interacts with width. A layer with n units has n times p active units on average. Too much dropping in a narrow network can cause underfitting."},
+        {"id": "11b", "text": "Second, Dropout does not create new labeled information. In the paper's tiny MNIST subsets of one hundred and five hundred examples, it did not improve performance."},
+        {"id": "11c", "text": "Third, noisy updates can slow convergence. The paper reports roughly two to three times longer training for the same architecture. This is an observation, not a universal timing guarantee."},
+        {"id": "11d", "text": "Finally, test time scaling is an approximation, and success on ordinary test data does not guarantee robustness to every distribution shift. Evaluate the configuration and conditions you actually need."}
+      ]
+    },
+    {
+      "id": "12", "scene": "ProposedSchedule", "title": "A hypothesis to test", "source": "Theory v2 §13; proposed experiment, not a measured result",
+      "beats": [
+        {"id": "12a", "text": "Our theory report proposes investigating a retention schedule. Start with a relatively high keeping probability, then gradually reduce it. The goal is easier early optimization followed by stronger regularization."},
+        {"id": "12b", "text": "This plotted schedule is only an illustrative choice, not a measured improvement. Use inverted Dropout with the current retention probability, and compare against a properly tuned fixed-probability baseline."},
+        {"id": "12c", "text": "Measure validation error, time to a target, and variation across seeds under comparable budgets. The schedule could help, but it could also delay regularization or destabilize training."}
+      ]
+    },
+    {
+      "id": "13", "scene": "Takeaways", "title": "What to remember", "source": "Theory v2 §14; paper §§1, 4, 9, 11",
+      "beats": [
+        {"id": "13a", "text": "Dropout changes the training team, not the stored architecture. Random masks encourage useful features across many contexts, while all subnetworks share one set of parameters."},
+        {"id": "13b", "text": "Choose a scaling convention and keep it consistent. Use validation to select retention probability and model size. Treat published results as evidence with conditions, rather than universal guarantees."},
+        {"id": "13c", "text": "The central lesson is simple: a network can become more reliable when it learns to work without always having every unit available. Generalization matters more than memorization."},
+        {"id": "13d", "text": "This explanation follows our revised theory report and the original JMLR paper. All diagrams and animations were created in Manim. The narration uses a synthesized English voice."}
+      ]
+    }
+  ]
+}
