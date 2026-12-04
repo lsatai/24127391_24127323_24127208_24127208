@@ -13,9 +13,10 @@ comparison at reduced compute scale, with sensitivity analyses on MNIST.
 - [Directory layout](#directory-layout)
 - [Install and verify](#install-and-verify)
 - [Run the full MNIST workflow](#run-the-full-mnist-workflow)
+- [Run the full CIFAR-10 workflow](#run-the-full-cifar-10-workflow)
 - [Single-config launcher and analyses](#single-config-launcher-and-analyses)
 - [Outputs and reproducibility](#outputs-and-reproducibility)
-- [Combining MNIST and CIFAR code](#combining-mnist-and-cifar-code)
+- [Integrated MNIST and CIFAR code](#integrated-mnist-and-cifar-code)
 - [Environment and datasets](#environment-and-datasets)
 - [Experiment protocol](#experiment-protocol)
 - [Implementation assumptions and deviations](#implementation-assumptions-and-deviations)
@@ -25,15 +26,13 @@ comparison at reduced compute scale, with sensitivity analyses on MNIST.
 
 ## Project status
 
-The MNIST dropout layers, MLP, training/tuning pipeline, supplementary analyses,
-tests and result exports are implemented together in this repository. Verification
-recorded 30 passing tests and 97.44% validation accuracy on the smaller sanity
-model. These are software checks, not final paper-reproduction results.
-Full-budget tuning, multi-seed finals and full supplementary sweeps remain unrun.
-
-This checkout contains CIFAR configurations but no CIFAR ConvNet or GCN/ZCA data
-pipeline yet. CIFAR configs currently raise `NotImplementedError`. The planning
-reference later in this README describes intended work, not completed features.
+Both the MNIST (MLP) and CIFAR-10 (ConvNet) pipelines, models, data adapters,
+training loops, and reporting workflows are fully implemented and software-verified.
+Verification recorded 40 passing unit and workflow tests across numerical properties,
+exact $p=1$ baseline equivalence, GCN, ZCA whitening, and execution isolation.
+Sanity checks verify that single batches overfit to near-zero loss on both datasets.
+These are software verification checks; full-scale GPU runs for the final paper tables
+(Table 9 for MNIST, Table 4 for CIFAR) are ready to be run on GPU sessions.
 
 ## Directory layout
 
@@ -43,39 +42,43 @@ MNIST and CIFAR belong in the same repository.
 ```text
 Intro2ML---Dropout-Reproduction/
   README.md                     # Consolidated project documentation
-  requirements-mnist.txt        # Dependencies verified for MNIST
-  requirements.txt              # Original setup environment freeze
-  AGENTS.md                     # Instructions for coding tools
+  requirements.txt              # Environment dependencies
+  AGENTS.md                     # Commit conventions and agent guidelines
   configs/
     mnist_*.yaml                # Five regularization arms and sanity config
-    cifar10_*.yaml              # CIFAR configs; implementation still pending
+    cifar10_*.yaml              # Three CIFAR regularization arms (none, fc, all)
   dropout_lab/
     layers.py                   # Reusable dropout, max-norm and MC mode
-    models.py                   # MNIST MLP and model construction
-    mnist_data.py               # MNIST loading and saved train/validation split
-    train.py                    # SGD, schedules, checkpoints and resume
+    models.py                   # Unified model factory (MLP and ConvNet)
+    cifar_models.py             # 3 Conv + 2 FC ConvNet architecture
+    mnist_data.py               # MNIST loading and saved 50K/10K split
+    cifar_data.py               # CIFAR-10 loading, GCN, ZCA whitening, 45K/5K split
+    train.py                    # SGD, schedules, checkpoints, resume, loader routing
     tune.py                     # MNIST equal-budget random search
+    cifar_tune.py               # CIFAR equal-budget random search and finals
     eval.py                     # Classification and MC evaluation
   experiments/
-    run.py                      # YAML launcher connected to MNIST training
-    run_all.py                  # Full MNIST pipeline
+    run.py                      # Single-config YAML launcher (MNIST & CIFAR)
+    run_all.py                  # Full MNIST pipeline (tune, finals, sweeps, report)
+    run_cifar.py                # Full CIFAR pipeline (tune, finals, report)
     sanity.py                   # MNIST batch-overfit / p=1 / accuracy checks
-    theory_check.py             # Linear-regression dropout identity
+    cifar_sanity.py             # CIFAR batch-overfit / p=1 / timing checks
+    theory_check.py             # Linear-regression dropout identity (Section 9.1)
     supplementary.py           # Retention, size, momentum and MC analyses
-    report.py                   # Tables, gates, plots and CSV exports
+    report.py                   # Comparison tables, gates, plots and CSV exports
     verify_workflow.py          # Small real-data integration check
-  tests/                        # Numerical and workflow tests
+  tests/                        # Numerical and workflow tests (MNIST & CIFAR)
+    test_core.py                # Layer mathematical and gradient properties
+    test_workflow.py            # MNIST training/resume/final test isolation
+    test_cifar.py               # ConvNet forward, max-norm, GCN and ZCA
+    test_cifar_workflow.py      # CIFAR tuning, manifests and test isolation
   Scripts/dataDownload.py       # Download MNIST and CIFAR datasets
   docs/
     MNIST_VERIFICATION.json     # Recorded measurements and actual versions
-    ...                         # Original PDF/Word reference documents
-  data/                         # Generated raw datasets, ignored by Git
-  splits/                       # Generated split indices, ignored by Git
+  splits/                       # Generated split indices & preprocessed data
   checkpoints/                  # Generated model/optimizer/RNG states
   logs/                         # Per-epoch CSVs
-  results/                      # Per-run JSONs and exported comparisons
-  verification/                 # Small integration outputs, not final results
-  headline/                     # Optional Table 10 runs, created when requested
+  results/                      # Per-run JSONs, manifests and exported comparisons
 ```
 
 ## Install and verify
@@ -141,6 +144,37 @@ python experiments/run_all.py --output-root /content/drive/MyDrive/dropout_mnist
 Overrides such as `--epochs 40 --trials 4 --seeds 1 2 3` change the protocol;
 record them in the report. Never change hyperparameters after viewing final test
 errors. No final accuracy is promised by the software verification checks.
+
+## Run the full CIFAR-10 workflow
+
+The CIFAR track (Member B) reproduces Table 4 of the paper using the 3 Conv + 2 FC
+ConvNet architecture, Global Contrast Normalization (GCN), and ZCA whitening.
+Defaults are 6 validation-only trials per arm, 30 proxy epochs, 80 final epochs,
+and 3 final seeds per arm (`none`, `dropout_fc`, `dropout_all`).
+
+```bash
+# Fast smoke verification (GCN, ZCA, exact p=1, batch overfit, report export)
+python experiments/run_cifar.py --smoke
+
+# Full end-to-end CIFAR workflow (tune -> finals -> report)
+python experiments/run_cifar.py
+
+# Or run stages independently:
+python experiments/run_cifar.py --stages tune
+python experiments/run_cifar.py --stages finals report
+```
+
+In Google Colab or Kaggle, pass `--output-root` pointing to persistent Google Drive storage:
+
+```bash
+python experiments/run_cifar.py --output-root /content/drive/MyDrive/dropout_cifar
+```
+
+Outputs:
+- `results/cifar_tuning_trials.json`: validation error and config for every random trial.
+- `results/cifar_selection.json`: validation-selected winning configs for the 3 arms.
+- `results/exports/cifar_comparison.md` & `.csv`: side-by-side comparison with Srivastava et al. Table 4.
+- `results/exports/cifar_gates.json`: gate status checking ordering (`none > dropout_fc > dropout_all`) and $\ge 1.5$ pp dropout margin.
 
 ## Single-config launcher and analyses
 
@@ -210,26 +244,14 @@ experiments, the original-code comparison, contribution declarations and final
 report/video packaging. The verification section below states what has and has not been executed for MNIST. Codex assisted with implementation, tests and documentation;
 include that use in the final AI declaration.
 
-## Combining MNIST and CIFAR code
+## Integrated MNIST and CIFAR code
 
-The MNIST implementation is already integrated into the existing local repository.
-There is no separate author folder to copy into it. If using a source ZIP on
-another checkout, extract its contents directly into the repository root so that
-`dropout_lab/layers.py` sits beside `configs/` and `experiments/`. Compare shared
-files first if the destination contains newer teammate changes.
-
-The original YAML launcher `experiments/run.py` now calls the MNIST trainer rather
-than saving stub metrics. The MNIST configs add explicit protocol fields; the
-original CIFAR configs and dataset-download script are retained.
-
-To extend the repository with CIFAR, add dataset-specific ConvNet and preprocessing
-modules (for example `cifar_models.py` and `cifar_data.py`) inside `dropout_lab/`.
-Reuse `layers.Dropout`, `max_norm_` and compatible evaluation functions. The current
-`train.fit` explicitly loads MNIST, so a ConvNet alone is insufficient: add CIFAR
-loader/trainer routing by the YAML `dataset` field, or use a separate CIFAR launcher.
-Preserve MNIST routing and tests. Do not overwrite the MLP factory with a CIFAR-only
-implementation. The suggested CIFAR filenames are extension points, not existing
-features. Reconcile dependency versions after both workflows are tested.
+Both MNIST and CIFAR-10 tracks are fully integrated into the shared repository architecture:
+- Shared layers: `dropout_lab/layers.py` implements paper-convention `Dropout` with keep probability $p$, modern inverted dropout, and `max_norm_` weight projection across both `Linear` and `Conv2d` layers.
+- Model factory: `dropout_lab/models.py` routes to `MLP` for MNIST and `ConvNet` for CIFAR-10.
+- Dataset routing: `dropout_lab/train.py` dynamically routes `training_loaders` and `test_loader` to either `mnist_data.py` (50K/10K split) or `cifar_data.py` (45K/5K split, GCN, and ZCA whitening).
+- Unified launchers: `experiments/run.py` launches any MNIST or CIFAR YAML config directly; `experiments/run_all.py` manages the MNIST reproduction; `experiments/run_cifar.py` manages the CIFAR reproduction.
+- Consolidated results: `experiments/report.py` aggregates final runs and outputs side-by-side comparison tables against both Table 9 (MNIST) and Table 4 (CIFAR).
 
 ## Environment and datasets
 
@@ -246,7 +268,7 @@ checks. The original dependency freeze is preserved in `requirements.txt`.
 | Dataset | Library/source | Training / test size | Status |
 |---|---|---:|---|
 | MNIST | torchvision `datasets.MNIST` | 60,000 / 10,000 | Loader implemented; 50K/10K train/validation split |
-| CIFAR-10 | torchvision `datasets.CIFAR10`, original Krizhevsky archive | 50,000 / 10,000 | Download utility/configs present; ConvNet/preprocessing pending |
+| CIFAR-10 | torchvision `datasets.CIFAR10`, original Krizhevsky archive | 50,000 / 10,000 | GCN + ZCA preprocessed; 45K/5K split; ConvNet verified |
 | CIFAR-100 | torchvision `datasets.CIFAR100`, original Krizhevsky archive | 50,000 / 10,000 | Optional planned extension |
 
 `python Scripts/dataDownload.py` downloads all three datasets to `data/`. To obtain

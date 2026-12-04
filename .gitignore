@@ -52,3 +52,5 @@ verification/
 headline/
 splits/
 .pytest_cache/
+
+docs/
