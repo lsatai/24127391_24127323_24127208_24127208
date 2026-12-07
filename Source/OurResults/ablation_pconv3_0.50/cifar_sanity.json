@@ -1,0 +1,43 @@
+{
+  "p1_exact": true,
+  "single_batch_loss": 0.0004308588395360857,
+  "validation_accuracy": 0.1412,
+  "mean_train_epoch_seconds": 1.1128726666666655,
+  "parameter_count": 851530,
+  "split": {
+    "path": "D:\\HCMUS\\intro2ML\\project\\Intro2ML---Dropout-Reproduction\\splits\\cifar10_seed1729_val5000.npz",
+    "seed": 1729,
+    "sha256": "d0c9fb71b685c5d50523adc8bed4b8f8cc20ea2cd9a1274711b2dc3ac70cc21c",
+    "train_count": 45000,
+    "val_count": 5000,
+    "overlap": 0,
+    "train_class_counts": [
+      4503,
+      4487,
+      4497,
+      4516,
+      4485,
+      4523,
+      4486,
+      4491,
+      4507,
+      4505
+    ],
+    "val_class_counts": [
+      497,
+      513,
+      503,
+      484,
+      515,
+      477,
+      514,
+      509,
+      493,
+      495
+    ]
+  },
+  "test_accessed": false,
+  "baseline_run": "37eb500270fb7211",
+  "architecture_deviation": "Compact sanity ConvNet: [32, 64, 128] + [256, 256]",
+  "passed": true
+}

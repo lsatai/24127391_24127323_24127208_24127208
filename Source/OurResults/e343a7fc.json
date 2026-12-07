@@ -1,0 +1,39 @@
+{
+  "fingerprint": "e343a7fc",
+  "config": {
+    "dataset": "mnist",
+    "model": "mlp",
+    "architecture": [
+      784,
+      1024,
+      1024,
+      2048,
+      10
+    ],
+    "activation": "relu",
+    "arm": "none",
+    "dropout": false,
+    "dropout_p_hidden": 1.0,
+    "dropout_p_input": 1.0,
+    "max_norm": false,
+    "max_norm_c": null,
+    "l2_lambda": 0.0,
+    "seed": 1,
+    "epochs": 70,
+    "batch_size": 128,
+    "learning_rate": 0.1,
+    "lr_schedule": "decay",
+    "momentum": 0.95,
+    "device": "cpu"
+  },
+  "results": {
+    "test_loss": 0.0,
+    "test_accuracy": 0.0,
+    "status": "stub"
+  },
+  "csv_log": "D:\\HCMUS\\intro2ML\\project\\Intro2ML---Dropout-Reproduction\\logs\\e343a7fc.csv",
+  "started_at": "2026-11-18T08:26:59.034937+00:00",
+  "seed": 1,
+  "device": "cpu",
+  "pytorch_version": "2.15.0+cpu"
+}

@@ -1,0 +1,169 @@
+{
+  "dataset": "cifar10",
+  "selection_rule": "lowest last-epoch validation error; ties broken by trial index",
+  "search_seed": 31415,
+  "test_accessed": false,
+  "trials_per_arm": 6,
+  "proxy_epochs": 30,
+  "winners": {
+    "none": {
+      "config": {
+        "dataset": "cifar10",
+        "model": "convnet",
+        "architecture": {
+          "conv_filters": [
+            96,
+            128,
+            256
+          ],
+          "conv_kernel": 5,
+          "conv_stride": 1,
+          "pool_kernel": 3,
+          "pool_stride": 2,
+          "fc_units": [
+            2048,
+            2048
+          ]
+        },
+        "activation": "relu",
+        "arm": "none",
+        "dropout": false,
+        "dropout_p_input": 1.0,
+        "dropout_p_conv": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "dropout_p_fc": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "max_norm": false,
+        "max_norm_c": 4.0,
+        "l2_lambda": 0.0,
+        "seed": 1,
+        "epochs": 30,
+        "batch_size": 128,
+        "learning_rate": 0.022096499110238397,
+        "lr_schedule": "decay",
+        "momentum": 0.95,
+        "preprocessing": "gcn_zca",
+        "phase": "tune",
+        "lr_decay_epochs": 15.0,
+        "momentum_start": 0.5,
+        "momentum_ramp_epochs": 10
+      },
+      "run_id": "e310311271abfb80",
+      "validation_error_pct": 16.180000000000007,
+      "trial": 4,
+      "trial_budget": 6
+    },
+    "dropout_fc": {
+      "config": {
+        "dataset": "cifar10",
+        "model": "convnet",
+        "architecture": {
+          "conv_filters": [
+            96,
+            128,
+            256
+          ],
+          "conv_kernel": 5,
+          "conv_stride": 1,
+          "pool_kernel": 3,
+          "pool_stride": 2,
+          "fc_units": [
+            2048,
+            2048
+          ]
+        },
+        "activation": "relu",
+        "arm": "dropout_fc",
+        "dropout": true,
+        "dropout_p_input": 1.0,
+        "dropout_p_conv": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "dropout_p_fc": [
+          0.5,
+          0.5,
+          0.5
+        ],
+        "max_norm": true,
+        "max_norm_c": 4.0,
+        "l2_lambda": 0.0,
+        "seed": 1,
+        "epochs": 30,
+        "batch_size": 128,
+        "learning_rate": 0.06304159541149512,
+        "lr_schedule": "decay",
+        "momentum": 0.95,
+        "preprocessing": "gcn_zca",
+        "phase": "tune",
+        "lr_decay_epochs": 10.0,
+        "momentum_start": 0.5,
+        "momentum_ramp_epochs": 10
+      },
+      "run_id": "737b88b08bcbc745",
+      "validation_error_pct": 17.679999999999996,
+      "trial": 0,
+      "trial_budget": 6
+    },
+    "dropout_all": {
+      "config": {
+        "dataset": "cifar10",
+        "model": "convnet",
+        "architecture": {
+          "conv_filters": [
+            96,
+            128,
+            256
+          ],
+          "conv_kernel": 5,
+          "conv_stride": 1,
+          "pool_kernel": 3,
+          "pool_stride": 2,
+          "fc_units": [
+            2048,
+            2048
+          ]
+        },
+        "activation": "relu",
+        "arm": "dropout_all",
+        "dropout": true,
+        "dropout_p_input": 0.9,
+        "dropout_p_conv": [
+          0.75,
+          0.75,
+          0.5
+        ],
+        "dropout_p_fc": [
+          0.5,
+          0.5,
+          0.5
+        ],
+        "max_norm": true,
+        "max_norm_c": 4.0,
+        "l2_lambda": 0.0,
+        "seed": 1,
+        "epochs": 30,
+        "batch_size": 128,
+        "learning_rate": 0.06304159541149512,
+        "lr_schedule": "decay",
+        "momentum": 0.95,
+        "preprocessing": "gcn_zca",
+        "phase": "tune",
+        "lr_decay_epochs": 10.0,
+        "momentum_start": 0.5,
+        "momentum_ramp_epochs": 10
+      },
+      "run_id": "609b33982849bcec",
+      "validation_error_pct": 15.900000000000002,
+      "trial": 0,
+      "trial_budget": 6
+    }
+  }
+}

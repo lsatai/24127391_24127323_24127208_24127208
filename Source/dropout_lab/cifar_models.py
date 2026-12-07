@@ -1,13 +1,3 @@
-"""CIFAR-10 ConvNet with per-layer Dropout (paper Section 6.2 and Appendix B.2).
-
-Architecture:
-- 3 convolutional layers: 96, 128, 256 filters, 5x5 kernels, stride 1.
-- Each conv layer followed by ReLU and 3x3 max-pooling with stride 2.
-- 2 fully connected layers: 2048 units each, ReLU.
-- Output linear layer: 10 units (or num_classes).
-- Retention probabilities p = (0.9, 0.75, 0.75, 0.5, 0.5, 0.5) from input to top.
-"""
-
 import torch
 from torch import nn
 from .layers import Dropout

@@ -1,0 +1,16 @@
+{
+  "table9": {
+    "status": "fail",
+    "required_seeds_per_arm": 5,
+    "available_arms": [
+      "dropout_l2",
+      "dropout_maxnorm",
+      "l2",
+      "maxnorm",
+      "none"
+    ],
+    "tolerance_pp": 0.3,
+    "ordering_pass": false,
+    "tolerance_pass": true
+  }
+}

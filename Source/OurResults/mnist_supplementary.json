@@ -1,0 +1,604 @@
+[
+  {
+    "analysis": "retention",
+    "value": 0.2,
+    "seed": 1,
+    "run_id": "8fe0071d5b66fead",
+    "test_accessed": false,
+    "train_error_pct": 1.0580000000000034,
+    "validation_error_pct": 2.1599999999999953
+  },
+  {
+    "analysis": "retention",
+    "value": 0.4,
+    "seed": 1,
+    "run_id": "575deb46666e696d",
+    "test_accessed": false,
+    "train_error_pct": 0.13199999999999878,
+    "validation_error_pct": 1.5700000000000047
+  },
+  {
+    "analysis": "retention",
+    "value": 0.5,
+    "seed": 1,
+    "run_id": "89d5985edb3d7eb8",
+    "test_accessed": false,
+    "train_error_pct": 0.043999999999999595,
+    "validation_error_pct": 1.3700000000000045
+  },
+  {
+    "analysis": "retention",
+    "value": 0.6,
+    "seed": 1,
+    "run_id": "e57702ab1a445a5d",
+    "test_accessed": false,
+    "train_error_pct": 0.007999999999996898,
+    "validation_error_pct": 1.3700000000000045
+  },
+  {
+    "analysis": "retention",
+    "value": 0.8,
+    "seed": 1,
+    "run_id": "92108c5db9a90e79",
+    "test_accessed": false,
+    "train_error_pct": 0.002000000000002,
+    "validation_error_pct": 1.3299999999999979
+  },
+  {
+    "analysis": "retention",
+    "value": 1.0,
+    "seed": 1,
+    "run_id": "df57cd0777978bcd",
+    "test_accessed": false,
+    "train_error_pct": 0.0,
+    "validation_error_pct": 1.4000000000000012
+  },
+  {
+    "analysis": "size_baseline",
+    "value": 100,
+    "seed": 1,
+    "run_id": "d83f1ccc05a35ecd",
+    "test_accessed": false,
+    "train_error_pct": 1.0000000000000009,
+    "validation_error_pct": 35.49
+  },
+  {
+    "analysis": "size_dropout",
+    "value": 100,
+    "seed": 1,
+    "run_id": "d6ef9bbd5e92c325",
+    "test_accessed": false,
+    "train_error_pct": 86.0,
+    "validation_error_pct": 89.91
+  },
+  {
+    "analysis": "size_baseline",
+    "value": 500,
+    "seed": 1,
+    "run_id": "ffc447b5cbc38408",
+    "test_accessed": false,
+    "train_error_pct": 0.0,
+    "validation_error_pct": 14.580000000000004
+  },
+  {
+    "analysis": "size_dropout",
+    "value": 500,
+    "seed": 1,
+    "run_id": "4c62f50af2748bcc",
+    "test_accessed": false,
+    "train_error_pct": 20.999999999999996,
+    "validation_error_pct": 33.76
+  },
+  {
+    "analysis": "size_baseline",
+    "value": 1000,
+    "seed": 1,
+    "run_id": "8e494b5de517cc86",
+    "test_accessed": false,
+    "train_error_pct": 0.0,
+    "validation_error_pct": 10.250000000000004
+  },
+  {
+    "analysis": "size_dropout",
+    "value": 1000,
+    "seed": 1,
+    "run_id": "74c94199f5e4761d",
+    "test_accessed": false,
+    "train_error_pct": 0.10000000000000009,
+    "validation_error_pct": 10.519999999999996
+  },
+  {
+    "analysis": "size_baseline",
+    "value": 5000,
+    "seed": 1,
+    "run_id": "31e9b290aeecff72",
+    "test_accessed": false,
+    "train_error_pct": 0.0,
+    "validation_error_pct": 4.959999999999997
+  },
+  {
+    "analysis": "size_dropout",
+    "value": 5000,
+    "seed": 1,
+    "run_id": "b72f5281029d3311",
+    "test_accessed": false,
+    "train_error_pct": 0.039999999999995595,
+    "validation_error_pct": 3.9200000000000013
+  },
+  {
+    "analysis": "size_baseline",
+    "value": 10000,
+    "seed": 1,
+    "run_id": "189496b3f4140ba7",
+    "test_accessed": false,
+    "train_error_pct": 0.0,
+    "validation_error_pct": 3.300000000000003
+  },
+  {
+    "analysis": "size_dropout",
+    "value": 10000,
+    "seed": 1,
+    "run_id": "a1043340caad51cc",
+    "test_accessed": false,
+    "train_error_pct": 0.029999999999996696,
+    "validation_error_pct": 2.9900000000000038
+  },
+  {
+    "analysis": "size_baseline",
+    "value": 50000,
+    "seed": 1,
+    "run_id": "9d83aaf83aa59421",
+    "test_accessed": false,
+    "train_error_pct": 0.0,
+    "validation_error_pct": 1.6199999999999992
+  },
+  {
+    "analysis": "size_dropout",
+    "value": 50000,
+    "seed": 1,
+    "run_id": "742b7ba938c9cd77",
+    "test_accessed": false,
+    "train_error_pct": 0.043999999999999595,
+    "validation_error_pct": 1.3700000000000045
+  },
+  {
+    "analysis": "momentum_ramp",
+    "value": 0,
+    "seed": 1,
+    "run_id": "beec9c61f4a7d316",
+    "test_accessed": false,
+    "train_error_pct": 6.986000000000003,
+    "validation_error_pct": 7.250000000000001
+  },
+  {
+    "analysis": "momentum_ramp",
+    "value": 10,
+    "seed": 1,
+    "run_id": "c5be1ede48d0c43e",
+    "test_accessed": false,
+    "train_error_pct": 0.043999999999999595,
+    "validation_error_pct": 1.3700000000000045
+  },
+  {
+    "analysis": "mc_checkpoint",
+    "value": 0,
+    "seed": 1,
+    "run_id": "00dde71f64e9e8e0",
+    "test_accessed": false,
+    "train_error_pct": 0.043999999999999595,
+    "validation_error_pct": 1.3700000000000045
+  },
+  {
+    "analysis": "mc_arithmetic",
+    "value": 0,
+    "seed": 1,
+    "run_id": "00dde71f64e9e8e0",
+    "test_accessed": false,
+    "validation_error_pct": 1.3700000000000045
+  },
+  {
+    "analysis": "mc_arithmetic",
+    "value": 1,
+    "seed": 1,
+    "run_id": "00dde71f64e9e8e0",
+    "test_accessed": false,
+    "validation_error_pct": 2.300000000000002
+  },
+  {
+    "analysis": "mc_arithmetic",
+    "value": 5,
+    "seed": 1,
+    "run_id": "00dde71f64e9e8e0",
+    "test_accessed": false,
+    "validation_error_pct": 1.5599999999999947
+  },
+  {
+    "analysis": "mc_arithmetic",
+    "value": 10,
+    "seed": 1,
+    "run_id": "00dde71f64e9e8e0",
+    "test_accessed": false,
+    "validation_error_pct": 1.5599999999999947
+  },
+  {
+    "analysis": "mc_arithmetic",
+    "value": 20,
+    "seed": 1,
+    "run_id": "00dde71f64e9e8e0",
+    "test_accessed": false,
+    "validation_error_pct": 1.4000000000000012
+  },
+  {
+    "analysis": "mc_arithmetic",
+    "value": 50,
+    "seed": 1,
+    "run_id": "00dde71f64e9e8e0",
+    "test_accessed": false,
+    "validation_error_pct": 1.4399999999999968
+  },
+  {
+    "analysis": "mc_arithmetic",
+    "value": 100,
+    "seed": 1,
+    "run_id": "00dde71f64e9e8e0",
+    "test_accessed": false,
+    "validation_error_pct": 1.4100000000000001
+  },
+  {
+    "analysis": "mc_geometric",
+    "value": 0,
+    "seed": 1,
+    "run_id": "00dde71f64e9e8e0",
+    "test_accessed": false,
+    "validation_error_pct": 1.3700000000000045
+  },
+  {
+    "analysis": "mc_geometric",
+    "value": 1,
+    "seed": 1,
+    "run_id": "00dde71f64e9e8e0",
+    "test_accessed": false,
+    "validation_error_pct": 2.300000000000002
+  },
+  {
+    "analysis": "mc_geometric",
+    "value": 5,
+    "seed": 1,
+    "run_id": "00dde71f64e9e8e0",
+    "test_accessed": false,
+    "validation_error_pct": 1.5599999999999947
+  },
+  {
+    "analysis": "mc_geometric",
+    "value": 10,
+    "seed": 1,
+    "run_id": "00dde71f64e9e8e0",
+    "test_accessed": false,
+    "validation_error_pct": 1.419999999999999
+  },
+  {
+    "analysis": "mc_geometric",
+    "value": 20,
+    "seed": 1,
+    "run_id": "00dde71f64e9e8e0",
+    "test_accessed": false,
+    "validation_error_pct": 1.3900000000000023
+  },
+  {
+    "analysis": "mc_geometric",
+    "value": 50,
+    "seed": 1,
+    "run_id": "00dde71f64e9e8e0",
+    "test_accessed": false,
+    "validation_error_pct": 1.419999999999999
+  },
+  {
+    "analysis": "mc_geometric",
+    "value": 100,
+    "seed": 1,
+    "run_id": "00dde71f64e9e8e0",
+    "test_accessed": false,
+    "validation_error_pct": 1.4000000000000012
+  },
+  {
+    "analysis": "retention",
+    "value": 0.2,
+    "seed": 2,
+    "run_id": "c8d4b09a5abfa412",
+    "test_accessed": false,
+    "train_error_pct": 1.0739999999999972,
+    "validation_error_pct": 2.200000000000002
+  },
+  {
+    "analysis": "retention",
+    "value": 0.4,
+    "seed": 2,
+    "run_id": "92b2fa13197f21d8",
+    "test_accessed": false,
+    "train_error_pct": 0.11400000000000299,
+    "validation_error_pct": 1.4900000000000024
+  },
+  {
+    "analysis": "retention",
+    "value": 0.5,
+    "seed": 2,
+    "run_id": "9890be14af452815",
+    "test_accessed": false,
+    "train_error_pct": 0.039999999999995595,
+    "validation_error_pct": 1.3900000000000023
+  },
+  {
+    "analysis": "retention",
+    "value": 0.6,
+    "seed": 2,
+    "run_id": "c08d79b6f8fcfdc6",
+    "test_accessed": false,
+    "train_error_pct": 0.0160000000000049,
+    "validation_error_pct": 1.429999999999998
+  },
+  {
+    "analysis": "retention",
+    "value": 0.8,
+    "seed": 2,
+    "run_id": "0a3afc8fb33d51fe",
+    "test_accessed": false,
+    "train_error_pct": 0.004000000000004,
+    "validation_error_pct": 1.3399999999999967
+  },
+  {
+    "analysis": "retention",
+    "value": 1.0,
+    "seed": 2,
+    "run_id": "56ae68f952340212",
+    "test_accessed": false,
+    "train_error_pct": 0.0,
+    "validation_error_pct": 1.2800000000000034
+  },
+  {
+    "analysis": "size_baseline",
+    "value": 100,
+    "seed": 2,
+    "run_id": "a5bf9245f17f411d",
+    "test_accessed": false,
+    "train_error_pct": 0.0,
+    "validation_error_pct": 37.11
+  },
+  {
+    "analysis": "size_dropout",
+    "value": 100,
+    "seed": 2,
+    "run_id": "4a4eb5ca20907bda",
+    "test_accessed": false,
+    "train_error_pct": 86.0,
+    "validation_error_pct": 89.91
+  },
+  {
+    "analysis": "size_baseline",
+    "value": 500,
+    "seed": 2,
+    "run_id": "cc251b578f841a51",
+    "test_accessed": false,
+    "train_error_pct": 0.0,
+    "validation_error_pct": 14.959999999999996
+  },
+  {
+    "analysis": "size_dropout",
+    "value": 500,
+    "seed": 2,
+    "run_id": "f58865cd560152d3",
+    "test_accessed": false,
+    "train_error_pct": 20.399999999999995,
+    "validation_error_pct": 30.800000000000004
+  },
+  {
+    "analysis": "size_baseline",
+    "value": 1000,
+    "seed": 2,
+    "run_id": "9f2db6f13636ae34",
+    "test_accessed": false,
+    "train_error_pct": 0.0,
+    "validation_error_pct": 10.729999999999995
+  },
+  {
+    "analysis": "size_dropout",
+    "value": 1000,
+    "seed": 2,
+    "run_id": "32486a6c872b2d67",
+    "test_accessed": false,
+    "train_error_pct": 0.10000000000000009,
+    "validation_error_pct": 10.109999999999996
+  },
+  {
+    "analysis": "size_baseline",
+    "value": 5000,
+    "seed": 2,
+    "run_id": "2606835490468648",
+    "test_accessed": false,
+    "train_error_pct": 0.0,
+    "validation_error_pct": 4.8699999999999966
+  },
+  {
+    "analysis": "size_dropout",
+    "value": 5000,
+    "seed": 2,
+    "run_id": "29c65004afd60b17",
+    "test_accessed": false,
+    "train_error_pct": 0.0,
+    "validation_error_pct": 3.8699999999999957
+  },
+  {
+    "analysis": "size_baseline",
+    "value": 10000,
+    "seed": 2,
+    "run_id": "55179f76e8553162",
+    "test_accessed": false,
+    "train_error_pct": 0.0,
+    "validation_error_pct": 3.4499999999999975
+  },
+  {
+    "analysis": "size_dropout",
+    "value": 10000,
+    "seed": 2,
+    "run_id": "f9ca7783ddc405f9",
+    "test_accessed": false,
+    "train_error_pct": 0.019999999999997797,
+    "validation_error_pct": 3.1100000000000017
+  },
+  {
+    "analysis": "size_baseline",
+    "value": 50000,
+    "seed": 2,
+    "run_id": "7be4e83c6ccf8a9e",
+    "test_accessed": false,
+    "train_error_pct": 0.0,
+    "validation_error_pct": 1.5100000000000002
+  },
+  {
+    "analysis": "size_dropout",
+    "value": 50000,
+    "seed": 2,
+    "run_id": "5214f2feee6db275",
+    "test_accessed": false,
+    "train_error_pct": 0.039999999999995595,
+    "validation_error_pct": 1.3900000000000023
+  },
+  {
+    "analysis": "momentum_ramp",
+    "value": 0,
+    "seed": 2,
+    "run_id": "ece455af56af3581",
+    "test_accessed": false,
+    "train_error_pct": 5.986000000000002,
+    "validation_error_pct": 6.9200000000000035
+  },
+  {
+    "analysis": "momentum_ramp",
+    "value": 10,
+    "seed": 2,
+    "run_id": "54f4b181587d8410",
+    "test_accessed": false,
+    "train_error_pct": 0.039999999999995595,
+    "validation_error_pct": 1.3900000000000023
+  },
+  {
+    "analysis": "mc_checkpoint",
+    "value": 0,
+    "seed": 2,
+    "run_id": "b2799debd7915039",
+    "test_accessed": false,
+    "train_error_pct": 0.039999999999995595,
+    "validation_error_pct": 1.3900000000000023
+  },
+  {
+    "analysis": "mc_arithmetic",
+    "value": 0,
+    "seed": 2,
+    "run_id": "b2799debd7915039",
+    "test_accessed": false,
+    "validation_error_pct": 1.3900000000000023
+  },
+  {
+    "analysis": "mc_arithmetic",
+    "value": 1,
+    "seed": 2,
+    "run_id": "b2799debd7915039",
+    "test_accessed": false,
+    "validation_error_pct": 2.410000000000001
+  },
+  {
+    "analysis": "mc_arithmetic",
+    "value": 5,
+    "seed": 2,
+    "run_id": "b2799debd7915039",
+    "test_accessed": false,
+    "validation_error_pct": 1.649999999999996
+  },
+  {
+    "analysis": "mc_arithmetic",
+    "value": 10,
+    "seed": 2,
+    "run_id": "b2799debd7915039",
+    "test_accessed": false,
+    "validation_error_pct": 1.5199999999999991
+  },
+  {
+    "analysis": "mc_arithmetic",
+    "value": 20,
+    "seed": 2,
+    "run_id": "b2799debd7915039",
+    "test_accessed": false,
+    "validation_error_pct": 1.4499999999999957
+  },
+  {
+    "analysis": "mc_arithmetic",
+    "value": 50,
+    "seed": 2,
+    "run_id": "b2799debd7915039",
+    "test_accessed": false,
+    "validation_error_pct": 1.4700000000000046
+  },
+  {
+    "analysis": "mc_arithmetic",
+    "value": 100,
+    "seed": 2,
+    "run_id": "b2799debd7915039",
+    "test_accessed": false,
+    "validation_error_pct": 1.429999999999998
+  },
+  {
+    "analysis": "mc_geometric",
+    "value": 0,
+    "seed": 2,
+    "run_id": "b2799debd7915039",
+    "test_accessed": false,
+    "validation_error_pct": 1.3900000000000023
+  },
+  {
+    "analysis": "mc_geometric",
+    "value": 1,
+    "seed": 2,
+    "run_id": "b2799debd7915039",
+    "test_accessed": false,
+    "validation_error_pct": 2.410000000000001
+  },
+  {
+    "analysis": "mc_geometric",
+    "value": 5,
+    "seed": 2,
+    "run_id": "b2799debd7915039",
+    "test_accessed": false,
+    "validation_error_pct": 1.6199999999999992
+  },
+  {
+    "analysis": "mc_geometric",
+    "value": 10,
+    "seed": 2,
+    "run_id": "b2799debd7915039",
+    "test_accessed": false,
+    "validation_error_pct": 1.5000000000000013
+  },
+  {
+    "analysis": "mc_geometric",
+    "value": 20,
+    "seed": 2,
+    "run_id": "b2799debd7915039",
+    "test_accessed": false,
+    "validation_error_pct": 1.4599999999999946
+  },
+  {
+    "analysis": "mc_geometric",
+    "value": 50,
+    "seed": 2,
+    "run_id": "b2799debd7915039",
+    "test_accessed": false,
+    "validation_error_pct": 1.4599999999999946
+  },
+  {
+    "analysis": "mc_geometric",
+    "value": 100,
+    "seed": 2,
+    "run_id": "b2799debd7915039",
+    "test_accessed": false,
+    "validation_error_pct": 1.4800000000000035
+  }
+]

@@ -1,12 +1,3 @@
-"""CIFAR-10 data adapter with GCN (Global Contrast Normalization) and ZCA whitening.
-
-Paper Appendix B.2:
-- 50K train / 10K test; 5K held out for validation (45K train / 5K val).
-- Each image preprocessed by subtracting the mean of each channel (GCN).
-- Whitened using ZCA (whitening transform fitted strictly on the training partition).
-- No data augmentation.
-"""
-
 from pathlib import Path
 import hashlib
 import numpy as np
@@ -51,30 +42,12 @@ def split_indices(labels, directory, seed=1729, val_size=5000):
 
 
 def apply_gcn(images):
-    """Per-image, per-channel mean subtraction.
-
-    Parameters
-    ----------
-    images : torch.Tensor of shape (N, 3, 32, 32) in float32
-    """
     # Channel mean per image: shape (N, 3, 1, 1)
     mean = images.mean(dim=(2, 3), keepdim=True)
     return images - mean
 
 
 def fit_zca(train_images_flat, epsilon=1e-4):
-    """Compute ZCA whitening transform from centered/GCN training images.
-
-    Parameters
-    ----------
-    train_images_flat : torch.Tensor of shape (N_train, 3072)
-    epsilon : float, regularization added to eigenvalues
-
-    Returns
-    -------
-    mean_vec : torch.Tensor of shape (1, 3072)
-    w_zca : torch.Tensor of shape (3072, 3072)
-    """
     mean_vec = train_images_flat.mean(dim=0, keepdim=True)
     centered = train_images_flat - mean_vec
     n = centered.shape[0]

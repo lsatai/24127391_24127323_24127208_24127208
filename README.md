@@ -16,6 +16,7 @@ The repository reproduces the paper's core comparisons on **MNIST** (MLP, Table 
     ├── configs/               # YAML experiment configurations (MNIST & CIFAR-10)
     ├── dropout_lab/           # Core models, layers, data loaders, training & tuning
     ├── experiments/           # Pipeline launchers, sanity checks, report exports
+    ├── OurResults/            # Our code results after running
     └── Scripts/               # Dataset download utility (dataDownload.py)
 ```
 

@@ -1,0 +1,1010 @@
+[
+  {
+    "dataset": "cifar10",
+    "arm": "none",
+    "trial": 0,
+    "run_id": "d008f899cc66fd54",
+    "config": {
+      "dataset": "cifar10",
+      "model": "convnet",
+      "architecture": {
+        "conv_filters": [
+          96,
+          128,
+          256
+        ],
+        "conv_kernel": 5,
+        "conv_stride": 1,
+        "pool_kernel": 3,
+        "pool_stride": 2,
+        "fc_units": [
+          2048,
+          2048
+        ]
+      },
+      "activation": "relu",
+      "arm": "none",
+      "dropout": false,
+      "dropout_p_input": 1.0,
+      "dropout_p_conv": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "dropout_p_fc": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "max_norm": false,
+      "max_norm_c": 4.0,
+      "l2_lambda": 0.0,
+      "seed": 1,
+      "epochs": 30,
+      "batch_size": 128,
+      "learning_rate": 0.012578451960007127,
+      "lr_schedule": "decay",
+      "momentum": 0.95,
+      "preprocessing": "gcn_zca",
+      "phase": "tune",
+      "lr_decay_epochs": 10.0,
+      "momentum_start": 0.5,
+      "momentum_ramp_epochs": 10
+    },
+    "test_accessed": false,
+    "status": "complete",
+    "validation_error_pct": 16.74
+  },
+  {
+    "dataset": "cifar10",
+    "arm": "none",
+    "trial": 1,
+    "run_id": "1399d98f55ea0a12",
+    "config": {
+      "dataset": "cifar10",
+      "model": "convnet",
+      "architecture": {
+        "conv_filters": [
+          96,
+          128,
+          256
+        ],
+        "conv_kernel": 5,
+        "conv_stride": 1,
+        "pool_kernel": 3,
+        "pool_stride": 2,
+        "fc_units": [
+          2048,
+          2048
+        ]
+      },
+      "activation": "relu",
+      "arm": "none",
+      "dropout": false,
+      "dropout_p_input": 1.0,
+      "dropout_p_conv": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "dropout_p_fc": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "max_norm": false,
+      "max_norm_c": 4.0,
+      "l2_lambda": 0.0,
+      "seed": 1,
+      "epochs": 30,
+      "batch_size": 128,
+      "learning_rate": 0.034246222210042886,
+      "lr_schedule": "decay",
+      "momentum": 0.95,
+      "preprocessing": "gcn_zca",
+      "phase": "tune",
+      "lr_decay_epochs": 10.0,
+      "momentum_start": 0.5,
+      "momentum_ramp_epochs": 10
+    },
+    "test_accessed": false,
+    "status": "complete",
+    "validation_error_pct": 16.979999999999997
+  },
+  {
+    "dataset": "cifar10",
+    "arm": "none",
+    "trial": 2,
+    "run_id": "ecf4dc50d26822ed",
+    "config": {
+      "dataset": "cifar10",
+      "model": "convnet",
+      "architecture": {
+        "conv_filters": [
+          96,
+          128,
+          256
+        ],
+        "conv_kernel": 5,
+        "conv_stride": 1,
+        "pool_kernel": 3,
+        "pool_stride": 2,
+        "fc_units": [
+          2048,
+          2048
+        ]
+      },
+      "activation": "relu",
+      "arm": "none",
+      "dropout": false,
+      "dropout_p_input": 1.0,
+      "dropout_p_conv": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "dropout_p_fc": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "max_norm": false,
+      "max_norm_c": 4.0,
+      "l2_lambda": 0.0,
+      "seed": 1,
+      "epochs": 30,
+      "batch_size": 128,
+      "learning_rate": 0.03198017408095542,
+      "lr_schedule": "decay",
+      "momentum": 0.95,
+      "preprocessing": "gcn_zca",
+      "phase": "tune",
+      "lr_decay_epochs": 10.0,
+      "momentum_start": 0.5,
+      "momentum_ramp_epochs": 10
+    },
+    "test_accessed": false,
+    "status": "complete",
+    "validation_error_pct": 16.200000000000003
+  },
+  {
+    "dataset": "cifar10",
+    "arm": "none",
+    "trial": 3,
+    "run_id": "dba7e3e96863e781",
+    "config": {
+      "dataset": "cifar10",
+      "model": "convnet",
+      "architecture": {
+        "conv_filters": [
+          96,
+          128,
+          256
+        ],
+        "conv_kernel": 5,
+        "conv_stride": 1,
+        "pool_kernel": 3,
+        "pool_stride": 2,
+        "fc_units": [
+          2048,
+          2048
+        ]
+      },
+      "activation": "relu",
+      "arm": "none",
+      "dropout": false,
+      "dropout_p_input": 1.0,
+      "dropout_p_conv": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "dropout_p_fc": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "max_norm": false,
+      "max_norm_c": 4.0,
+      "l2_lambda": 0.0,
+      "seed": 1,
+      "epochs": 30,
+      "batch_size": 128,
+      "learning_rate": 0.048057501408295095,
+      "lr_schedule": "decay",
+      "momentum": 0.95,
+      "preprocessing": "gcn_zca",
+      "phase": "tune",
+      "lr_decay_epochs": 10.0,
+      "momentum_start": 0.5,
+      "momentum_ramp_epochs": 10
+    },
+    "test_accessed": false,
+    "status": "complete",
+    "validation_error_pct": 18.379999999999995
+  },
+  {
+    "dataset": "cifar10",
+    "arm": "none",
+    "trial": 4,
+    "run_id": "e310311271abfb80",
+    "config": {
+      "dataset": "cifar10",
+      "model": "convnet",
+      "architecture": {
+        "conv_filters": [
+          96,
+          128,
+          256
+        ],
+        "conv_kernel": 5,
+        "conv_stride": 1,
+        "pool_kernel": 3,
+        "pool_stride": 2,
+        "fc_units": [
+          2048,
+          2048
+        ]
+      },
+      "activation": "relu",
+      "arm": "none",
+      "dropout": false,
+      "dropout_p_input": 1.0,
+      "dropout_p_conv": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "dropout_p_fc": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "max_norm": false,
+      "max_norm_c": 4.0,
+      "l2_lambda": 0.0,
+      "seed": 1,
+      "epochs": 30,
+      "batch_size": 128,
+      "learning_rate": 0.022096499110238397,
+      "lr_schedule": "decay",
+      "momentum": 0.95,
+      "preprocessing": "gcn_zca",
+      "phase": "tune",
+      "lr_decay_epochs": 15.0,
+      "momentum_start": 0.5,
+      "momentum_ramp_epochs": 10
+    },
+    "test_accessed": false,
+    "status": "complete",
+    "validation_error_pct": 16.84
+  },
+  {
+    "dataset": "cifar10",
+    "arm": "none",
+    "trial": 5,
+    "run_id": "73f32ed434b0e4da",
+    "config": {
+      "dataset": "cifar10",
+      "model": "convnet",
+      "architecture": {
+        "conv_filters": [
+          96,
+          128,
+          256
+        ],
+        "conv_kernel": 5,
+        "conv_stride": 1,
+        "pool_kernel": 3,
+        "pool_stride": 2,
+        "fc_units": [
+          2048,
+          2048
+        ]
+      },
+      "activation": "relu",
+      "arm": "none",
+      "dropout": false,
+      "dropout_p_input": 1.0,
+      "dropout_p_conv": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "dropout_p_fc": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "max_norm": false,
+      "max_norm_c": 4.0,
+      "l2_lambda": 0.0,
+      "seed": 1,
+      "epochs": 30,
+      "batch_size": 128,
+      "learning_rate": 0.030607236926271035,
+      "lr_schedule": "decay",
+      "momentum": 0.95,
+      "preprocessing": "gcn_zca",
+      "phase": "tune",
+      "lr_decay_epochs": 10.0,
+      "momentum_start": 0.5,
+      "momentum_ramp_epochs": 10
+    },
+    "test_accessed": false,
+    "status": "complete",
+    "validation_error_pct": 16.34
+  },
+  {
+    "dataset": "cifar10",
+    "arm": "dropout_fc",
+    "trial": 0,
+    "run_id": "737b88b08bcbc745",
+    "config": {
+      "dataset": "cifar10",
+      "model": "convnet",
+      "architecture": {
+        "conv_filters": [
+          96,
+          128,
+          256
+        ],
+        "conv_kernel": 5,
+        "conv_stride": 1,
+        "pool_kernel": 3,
+        "pool_stride": 2,
+        "fc_units": [
+          2048,
+          2048
+        ]
+      },
+      "activation": "relu",
+      "arm": "dropout_fc",
+      "dropout": true,
+      "dropout_p_input": 1.0,
+      "dropout_p_conv": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "dropout_p_fc": [
+        0.5,
+        0.5,
+        0.5
+      ],
+      "max_norm": true,
+      "max_norm_c": 4.0,
+      "l2_lambda": 0.0,
+      "seed": 1,
+      "epochs": 30,
+      "batch_size": 128,
+      "learning_rate": 0.06304159541149512,
+      "lr_schedule": "decay",
+      "momentum": 0.95,
+      "preprocessing": "gcn_zca",
+      "phase": "tune",
+      "lr_decay_epochs": 10.0,
+      "momentum_start": 0.5,
+      "momentum_ramp_epochs": 10
+    },
+    "test_accessed": false,
+    "status": "complete",
+    "validation_error_pct": 17.000000000000004
+  },
+  {
+    "dataset": "cifar10",
+    "arm": "dropout_fc",
+    "trial": 1,
+    "run_id": "a48c021c0578b637",
+    "config": {
+      "dataset": "cifar10",
+      "model": "convnet",
+      "architecture": {
+        "conv_filters": [
+          96,
+          128,
+          256
+        ],
+        "conv_kernel": 5,
+        "conv_stride": 1,
+        "pool_kernel": 3,
+        "pool_stride": 2,
+        "fc_units": [
+          2048,
+          2048
+        ]
+      },
+      "activation": "relu",
+      "arm": "dropout_fc",
+      "dropout": true,
+      "dropout_p_input": 1.0,
+      "dropout_p_conv": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "dropout_p_fc": [
+        0.5,
+        0.5,
+        0.5
+      ],
+      "max_norm": true,
+      "max_norm_c": 4.0,
+      "l2_lambda": 0.0,
+      "seed": 1,
+      "epochs": 30,
+      "batch_size": 128,
+      "learning_rate": 0.1716376937163625,
+      "lr_schedule": "decay",
+      "momentum": 0.95,
+      "preprocessing": "gcn_zca",
+      "phase": "tune",
+      "lr_decay_epochs": 10.0,
+      "momentum_start": 0.5,
+      "momentum_ramp_epochs": 10
+    },
+    "test_accessed": false,
+    "status": "complete",
+    "validation_error_pct": 38.92
+  },
+  {
+    "dataset": "cifar10",
+    "arm": "dropout_fc",
+    "trial": 2,
+    "run_id": "5509c9a562ebc227",
+    "config": {
+      "dataset": "cifar10",
+      "model": "convnet",
+      "architecture": {
+        "conv_filters": [
+          96,
+          128,
+          256
+        ],
+        "conv_kernel": 5,
+        "conv_stride": 1,
+        "pool_kernel": 3,
+        "pool_stride": 2,
+        "fc_units": [
+          2048,
+          2048
+        ]
+      },
+      "activation": "relu",
+      "arm": "dropout_fc",
+      "dropout": true,
+      "dropout_p_input": 1.0,
+      "dropout_p_conv": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "dropout_p_fc": [
+        0.5,
+        0.5,
+        0.5
+      ],
+      "max_norm": true,
+      "max_norm_c": 4.0,
+      "l2_lambda": 0.0,
+      "seed": 1,
+      "epochs": 30,
+      "batch_size": 128,
+      "learning_rate": 0.16028054978552642,
+      "lr_schedule": "decay",
+      "momentum": 0.95,
+      "preprocessing": "gcn_zca",
+      "phase": "tune",
+      "lr_decay_epochs": 10.0,
+      "momentum_start": 0.5,
+      "momentum_ramp_epochs": 10
+    },
+    "test_accessed": false,
+    "status": "complete",
+    "validation_error_pct": 35.96
+  },
+  {
+    "dataset": "cifar10",
+    "arm": "dropout_fc",
+    "trial": 3,
+    "run_id": "522948c6a9a0f922",
+    "config": {
+      "dataset": "cifar10",
+      "model": "convnet",
+      "architecture": {
+        "conv_filters": [
+          96,
+          128,
+          256
+        ],
+        "conv_kernel": 5,
+        "conv_stride": 1,
+        "pool_kernel": 3,
+        "pool_stride": 2,
+        "fc_units": [
+          2048,
+          2048
+        ]
+      },
+      "activation": "relu",
+      "arm": "dropout_fc",
+      "dropout": true,
+      "dropout_p_input": 1.0,
+      "dropout_p_conv": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "dropout_p_fc": [
+        0.5,
+        0.5,
+        0.5
+      ],
+      "max_norm": true,
+      "max_norm_c": 4.0,
+      "l2_lambda": 0.0,
+      "seed": 1,
+      "epochs": 30,
+      "batch_size": 128,
+      "learning_rate": 0.2408580618586217,
+      "lr_schedule": "decay",
+      "momentum": 0.95,
+      "preprocessing": "gcn_zca",
+      "phase": "tune",
+      "lr_decay_epochs": 10.0,
+      "momentum_start": 0.5,
+      "momentum_ramp_epochs": 10
+    },
+    "test_accessed": false,
+    "status": "complete",
+    "validation_error_pct": 51.879999999999995
+  },
+  {
+    "dataset": "cifar10",
+    "arm": "dropout_fc",
+    "trial": 4,
+    "run_id": "fbfd68bf0ab57b67",
+    "config": {
+      "dataset": "cifar10",
+      "model": "convnet",
+      "architecture": {
+        "conv_filters": [
+          96,
+          128,
+          256
+        ],
+        "conv_kernel": 5,
+        "conv_stride": 1,
+        "pool_kernel": 3,
+        "pool_stride": 2,
+        "fc_units": [
+          2048,
+          2048
+        ]
+      },
+      "activation": "relu",
+      "arm": "dropout_fc",
+      "dropout": true,
+      "dropout_p_input": 1.0,
+      "dropout_p_conv": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "dropout_p_fc": [
+        0.5,
+        0.5,
+        0.5
+      ],
+      "max_norm": true,
+      "max_norm_c": 4.0,
+      "l2_lambda": 0.0,
+      "seed": 1,
+      "epochs": 30,
+      "batch_size": 128,
+      "learning_rate": 0.11074483261907873,
+      "lr_schedule": "decay",
+      "momentum": 0.95,
+      "preprocessing": "gcn_zca",
+      "phase": "tune",
+      "lr_decay_epochs": 15.0,
+      "momentum_start": 0.5,
+      "momentum_ramp_epochs": 10
+    },
+    "test_accessed": false,
+    "status": "complete",
+    "validation_error_pct": 29.12
+  },
+  {
+    "dataset": "cifar10",
+    "arm": "dropout_fc",
+    "trial": 5,
+    "run_id": "56dd310bd8be1e99",
+    "config": {
+      "dataset": "cifar10",
+      "model": "convnet",
+      "architecture": {
+        "conv_filters": [
+          96,
+          128,
+          256
+        ],
+        "conv_kernel": 5,
+        "conv_stride": 1,
+        "pool_kernel": 3,
+        "pool_stride": 2,
+        "fc_units": [
+          2048,
+          2048
+        ]
+      },
+      "activation": "relu",
+      "arm": "dropout_fc",
+      "dropout": true,
+      "dropout_p_input": 1.0,
+      "dropout_p_conv": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "dropout_p_fc": [
+        0.5,
+        0.5,
+        0.5
+      ],
+      "max_norm": true,
+      "max_norm_c": 4.0,
+      "l2_lambda": 0.0,
+      "seed": 1,
+      "epochs": 30,
+      "batch_size": 128,
+      "learning_rate": 0.15339956404052277,
+      "lr_schedule": "decay",
+      "momentum": 0.95,
+      "preprocessing": "gcn_zca",
+      "phase": "tune",
+      "lr_decay_epochs": 10.0,
+      "momentum_start": 0.5,
+      "momentum_ramp_epochs": 10
+    },
+    "test_accessed": false,
+    "status": "complete",
+    "validation_error_pct": 34.040000000000006
+  },
+  {
+    "dataset": "cifar10",
+    "arm": "dropout_all",
+    "trial": 0,
+    "run_id": "16a7cd55f9a8b575",
+    "config": {
+      "dataset": "cifar10",
+      "model": "convnet",
+      "architecture": {
+        "conv_filters": [
+          96,
+          128,
+          256
+        ],
+        "conv_kernel": 5,
+        "conv_stride": 1,
+        "pool_kernel": 3,
+        "pool_stride": 2,
+        "fc_units": [
+          2048,
+          2048
+        ]
+      },
+      "activation": "relu",
+      "arm": "dropout_all",
+      "dropout": true,
+      "dropout_p_input": 0.9,
+      "dropout_p_conv": [
+        0.9,
+        0.75,
+        0.75
+      ],
+      "dropout_p_fc": [
+        0.5,
+        0.5,
+        0.5
+      ],
+      "max_norm": true,
+      "max_norm_c": 4.0,
+      "l2_lambda": 0.0,
+      "seed": 1,
+      "epochs": 30,
+      "batch_size": 128,
+      "learning_rate": 0.06304159541149512,
+      "lr_schedule": "decay",
+      "momentum": 0.95,
+      "preprocessing": "gcn_zca",
+      "phase": "tune",
+      "lr_decay_epochs": 10.0,
+      "momentum_start": 0.5,
+      "momentum_ramp_epochs": 10
+    },
+    "test_accessed": false,
+    "status": "complete",
+    "validation_error_pct": 15.839999999999998
+  },
+  {
+    "dataset": "cifar10",
+    "arm": "dropout_all",
+    "trial": 1,
+    "run_id": "8cdbc8a037ab2093",
+    "config": {
+      "dataset": "cifar10",
+      "model": "convnet",
+      "architecture": {
+        "conv_filters": [
+          96,
+          128,
+          256
+        ],
+        "conv_kernel": 5,
+        "conv_stride": 1,
+        "pool_kernel": 3,
+        "pool_stride": 2,
+        "fc_units": [
+          2048,
+          2048
+        ]
+      },
+      "activation": "relu",
+      "arm": "dropout_all",
+      "dropout": true,
+      "dropout_p_input": 0.9,
+      "dropout_p_conv": [
+        0.9,
+        0.75,
+        0.75
+      ],
+      "dropout_p_fc": [
+        0.5,
+        0.5,
+        0.5
+      ],
+      "max_norm": true,
+      "max_norm_c": 4.0,
+      "l2_lambda": 0.0,
+      "seed": 1,
+      "epochs": 30,
+      "batch_size": 128,
+      "learning_rate": 0.1716376937163625,
+      "lr_schedule": "decay",
+      "momentum": 0.95,
+      "preprocessing": "gcn_zca",
+      "phase": "tune",
+      "lr_decay_epochs": 10.0,
+      "momentum_start": 0.5,
+      "momentum_ramp_epochs": 10
+    },
+    "test_accessed": false,
+    "status": "complete",
+    "validation_error_pct": 31.599999999999994
+  },
+  {
+    "dataset": "cifar10",
+    "arm": "dropout_all",
+    "trial": 2,
+    "run_id": "e959caac7177ea0e",
+    "config": {
+      "dataset": "cifar10",
+      "model": "convnet",
+      "architecture": {
+        "conv_filters": [
+          96,
+          128,
+          256
+        ],
+        "conv_kernel": 5,
+        "conv_stride": 1,
+        "pool_kernel": 3,
+        "pool_stride": 2,
+        "fc_units": [
+          2048,
+          2048
+        ]
+      },
+      "activation": "relu",
+      "arm": "dropout_all",
+      "dropout": true,
+      "dropout_p_input": 0.9,
+      "dropout_p_conv": [
+        0.9,
+        0.75,
+        0.75
+      ],
+      "dropout_p_fc": [
+        0.5,
+        0.5,
+        0.5
+      ],
+      "max_norm": true,
+      "max_norm_c": 4.0,
+      "l2_lambda": 0.0,
+      "seed": 1,
+      "epochs": 30,
+      "batch_size": 128,
+      "learning_rate": 0.16028054978552642,
+      "lr_schedule": "decay",
+      "momentum": 0.95,
+      "preprocessing": "gcn_zca",
+      "phase": "tune",
+      "lr_decay_epochs": 10.0,
+      "momentum_start": 0.5,
+      "momentum_ramp_epochs": 10
+    },
+    "test_accessed": false,
+    "status": "complete",
+    "validation_error_pct": 29.079999999999995
+  },
+  {
+    "dataset": "cifar10",
+    "arm": "dropout_all",
+    "trial": 3,
+    "run_id": "c2880a56960014bc",
+    "config": {
+      "dataset": "cifar10",
+      "model": "convnet",
+      "architecture": {
+        "conv_filters": [
+          96,
+          128,
+          256
+        ],
+        "conv_kernel": 5,
+        "conv_stride": 1,
+        "pool_kernel": 3,
+        "pool_stride": 2,
+        "fc_units": [
+          2048,
+          2048
+        ]
+      },
+      "activation": "relu",
+      "arm": "dropout_all",
+      "dropout": true,
+      "dropout_p_input": 0.9,
+      "dropout_p_conv": [
+        0.9,
+        0.75,
+        0.75
+      ],
+      "dropout_p_fc": [
+        0.5,
+        0.5,
+        0.5
+      ],
+      "max_norm": true,
+      "max_norm_c": 4.0,
+      "l2_lambda": 0.0,
+      "seed": 1,
+      "epochs": 30,
+      "batch_size": 128,
+      "learning_rate": 0.2408580618586217,
+      "lr_schedule": "decay",
+      "momentum": 0.95,
+      "preprocessing": "gcn_zca",
+      "phase": "tune",
+      "lr_decay_epochs": 10.0,
+      "momentum_start": 0.5,
+      "momentum_ramp_epochs": 10
+    },
+    "test_accessed": false,
+    "status": "complete",
+    "validation_error_pct": 48.919999999999995
+  },
+  {
+    "dataset": "cifar10",
+    "arm": "dropout_all",
+    "trial": 4,
+    "run_id": "d6a3823908089fd7",
+    "config": {
+      "dataset": "cifar10",
+      "model": "convnet",
+      "architecture": {
+        "conv_filters": [
+          96,
+          128,
+          256
+        ],
+        "conv_kernel": 5,
+        "conv_stride": 1,
+        "pool_kernel": 3,
+        "pool_stride": 2,
+        "fc_units": [
+          2048,
+          2048
+        ]
+      },
+      "activation": "relu",
+      "arm": "dropout_all",
+      "dropout": true,
+      "dropout_p_input": 0.9,
+      "dropout_p_conv": [
+        0.9,
+        0.75,
+        0.75
+      ],
+      "dropout_p_fc": [
+        0.5,
+        0.5,
+        0.5
+      ],
+      "max_norm": true,
+      "max_norm_c": 4.0,
+      "l2_lambda": 0.0,
+      "seed": 1,
+      "epochs": 30,
+      "batch_size": 128,
+      "learning_rate": 0.11074483261907873,
+      "lr_schedule": "decay",
+      "momentum": 0.95,
+      "preprocessing": "gcn_zca",
+      "phase": "tune",
+      "lr_decay_epochs": 15.0,
+      "momentum_start": 0.5,
+      "momentum_ramp_epochs": 10
+    },
+    "test_accessed": false,
+    "status": "complete",
+    "validation_error_pct": 24.72
+  },
+  {
+    "dataset": "cifar10",
+    "arm": "dropout_all",
+    "trial": 5,
+    "run_id": "37ec32f000f45dc5",
+    "config": {
+      "dataset": "cifar10",
+      "model": "convnet",
+      "architecture": {
+        "conv_filters": [
+          96,
+          128,
+          256
+        ],
+        "conv_kernel": 5,
+        "conv_stride": 1,
+        "pool_kernel": 3,
+        "pool_stride": 2,
+        "fc_units": [
+          2048,
+          2048
+        ]
+      },
+      "activation": "relu",
+      "arm": "dropout_all",
+      "dropout": true,
+      "dropout_p_input": 0.9,
+      "dropout_p_conv": [
+        0.9,
+        0.75,
+        0.75
+      ],
+      "dropout_p_fc": [
+        0.5,
+        0.5,
+        0.5
+      ],
+      "max_norm": true,
+      "max_norm_c": 4.0,
+      "l2_lambda": 0.0,
+      "seed": 1,
+      "epochs": 30,
+      "batch_size": 128,
+      "learning_rate": 0.15339956404052277,
+      "lr_schedule": "decay",
+      "momentum": 0.95,
+      "preprocessing": "gcn_zca",
+      "phase": "tune",
+      "lr_decay_epochs": 10.0,
+      "momentum_start": 0.5,
+      "momentum_ramp_epochs": 10
+    },
+    "test_accessed": false,
+    "status": "complete",
+    "validation_error_pct": 26.5
+  }
+]

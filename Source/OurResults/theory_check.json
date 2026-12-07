@@ -1,0 +1,11 @@
+{
+  "seed": 7,
+  "samples": 20000,
+  "keep_p": 0.6,
+  "expected_objective": 9747.384705620361,
+  "mc_objective": 9735.7270533029,
+  "mc_standard_error": 17.52215930084645,
+  "objective_z_score": 0.6653091161485825,
+  "minimizer_relative_l2_error": 0.009085993067914848,
+  "passed": true
+}

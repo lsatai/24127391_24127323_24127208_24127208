@@ -1,0 +1,62 @@
+[
+  {
+    "group": "table9",
+    "arm": "dropout_l2",
+    "n": 5,
+    "seeds": "3,4,2,5,1",
+    "mean_error_pct": 1.2039999999999984,
+    "std_error_pct": 0.04774934554525233,
+    "paper_error_pct": 1.25,
+    "absolute_deviation_pp": -0.046000000000001595,
+    "relative_deviation_pct": -3.6800000000001276,
+    "run_ids": "0e739b330270d2fb,217a7ff685598c72,7166914b09bef72e,7a47805ab546a03b,7cc7aab3a02aceab"
+  },
+  {
+    "group": "table9",
+    "arm": "dropout_maxnorm",
+    "n": 5,
+    "seeds": "2,1,5,4,3",
+    "mean_error_pct": 1.2239999999999984,
+    "std_error_pct": 0.06767569726275405,
+    "paper_error_pct": 1.05,
+    "absolute_deviation_pp": 0.17399999999999838,
+    "relative_deviation_pct": 16.571428571428417,
+    "run_ids": "17fd6f2477bf55cd,334fbfb78a9adcd8,4098fac070d58b2a,6abee7866cc74b4d,a9ef898bfb01e958"
+  },
+  {
+    "group": "table9",
+    "arm": "l2",
+    "n": 5,
+    "seeds": "3,1,4,5,2",
+    "mean_error_pct": 1.3379999999999992,
+    "std_error_pct": 0.07726577508832726,
+    "paper_error_pct": 1.62,
+    "absolute_deviation_pp": -0.2820000000000009,
+    "relative_deviation_pct": -17.40740740740746,
+    "run_ids": "2ccc6644bd6127f6,36252109c725225d,40a17fc51ea70114,9ce244eab93e9131,f66253c3eb0705c4"
+  },
+  {
+    "group": "table9",
+    "arm": "maxnorm",
+    "n": 5,
+    "seeds": "3,2,5,4,1",
+    "mean_error_pct": 1.327999999999998,
+    "std_error_pct": 0.014832396974189692,
+    "paper_error_pct": 1.35,
+    "absolute_deviation_pp": -0.022000000000002018,
+    "relative_deviation_pct": -1.629629629629779,
+    "run_ids": "0c3b7e659ee3fb4d,1c57a7c5abef67b1,5c54385c699d4497,bc5244d371e2191b,c56f4c4f996622c9"
+  },
+  {
+    "group": "table9",
+    "arm": "none",
+    "n": 5,
+    "seeds": "4,3,2,1,5",
+    "mean_error_pct": 1.3200000000000012,
+    "std_error_pct": 0.04949747468305736,
+    "paper_error_pct": null,
+    "absolute_deviation_pp": null,
+    "relative_deviation_pct": null,
+    "run_ids": "0ed4d012b605a92f,144443de5326e0f6,c3e97fb9c6b5a826,d33e27b5b935bcbb,ffd69a9edcf8b5f2"
+  }
+]

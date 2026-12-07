@@ -1,0 +1,15 @@
+{
+  "table4": {
+    "status": "pass",
+    "required_seeds_per_arm": 3,
+    "available_arms": [
+      "dropout_all",
+      "dropout_fc",
+      "none"
+    ],
+    "tolerance_pp": 2.0,
+    "ordering_pass": true,
+    "margin_pass": true,
+    "tolerance_pass": true
+  }
+}

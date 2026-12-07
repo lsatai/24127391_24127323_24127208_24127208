@@ -45,7 +45,7 @@ def cifar_arm_config(base, arm):
         cfg.update(
             dropout=True,
             dropout_p_input=0.9,
-            dropout_p_conv=[0.75, 0.75, 0.5],
+            dropout_p_conv=[0.9, 0.75, 0.75],
             dropout_p_fc=[0.5, 0.5, 0.5],
             max_norm=True,
             max_norm_c=4.0,
@@ -129,7 +129,6 @@ def cifar_tune(base, root, trials=6, epochs=30, arms=CIFAR_ARMS, search_seed=314
 
 
 def cifar_final_runs(selection, root, epochs=80, seeds=range(1, 4), group="table4"):
-    """Retrain winning configurations on all 50K images and evaluate test set once per run."""
     root = Path(root)
     outputs = []
     for arm, winner in selection["winners"].items():

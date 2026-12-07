@@ -1,4 +1,3 @@
-"""Paper Sections 3-4: Bernoulli dropout and incoming-weight constraints."""
 from contextlib import contextmanager
 import math
 
@@ -7,13 +6,6 @@ from torch import nn
 
 
 class Dropout(nn.Module):
-    """Elementwise, per-example dropout using KEEP probability p.
-
-    paper: training x*r; evaluation p*x. Before a Linear/Conv layer,
-    W(p*x)+b == (p*W)x+b: this implements weight scaling without mutating
-    parameters or scaling biases. inverted: training x*r/p; evaluation x.
-    """
-
     def __init__(self, p=0.5, convention="paper"):
         super().__init__()
         if not math.isfinite(p) or not 0 < p <= 1:
@@ -37,11 +29,6 @@ class Dropout(nn.Module):
 
 @torch.no_grad()
 def max_norm_(model, c):
-    """Project each output unit/filter's incoming weights; exclude biases.
-
-    Linear [out,in] and Conv [out,in,kH,kW] both flatten from dimension 1.
-    Call after EVERY optimizer.step(), including the output layer.
-    """
     if not math.isfinite(c) or c <= 0:
         raise ValueError("max-norm c must be positive and finite")
     for layer in model.modules():
@@ -54,10 +41,6 @@ def max_norm_(model, c):
 
 @contextmanager
 def mc_dropout(model):
-    """Sample dropout only; keep all other modules (e.g. batchnorm) in eval.
-
-    Restore every module's original flag even if evaluation raises.
-    """
     states = [(m, m.training) for m in model.modules()]
     try:
         model.eval()

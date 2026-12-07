@@ -17,7 +17,7 @@ activation: relu
 arm: dropout_all
 dropout: true
 dropout_p_input: 0.9
-dropout_p_conv: [0.75, 0.75, 0.5]    # per conv layer keep probability
+dropout_p_conv: [0.9, 0.75, 0.75]    # drop_conv2=p_conv[1]=0.75, drop_conv3=p_conv[2]=0.75
 dropout_p_fc: [0.5, 0.5]             # per FC layer keep probability
 max_norm: true
 max_norm_c: 4.0
