@@ -1,0 +1,332 @@
+[
+  {
+    "text": "First",
+    "start": 0.1,
+    "end": 0.6
+  },
+  {
+    "text": "the",
+    "start": 0.742875,
+    "end": 0.826208
+  },
+  {
+    "text": "problem",
+    "start": 0.838083,
+    "end": 1.207124
+  },
+  {
+    "text": "These",
+    "start": 1.55,
+    "end": 1.823791
+  },
+  {
+    "text": "dots",
+    "start": 1.835708,
+    "end": 2.097624
+  },
+  {
+    "text": "are",
+    "start": 2.109541,
+    "end": 2.169082
+  },
+  {
+    "text": "training",
+    "start": 2.180958,
+    "end": 2.538083
+  },
+  {
+    "text": "examples",
+    "start": 2.55,
+    "end": 3.157125
+  },
+  {
+    "text": "A",
+    "start": 3.502375,
+    "end": 3.657125
+  },
+  {
+    "text": "flexible",
+    "start": 3.669041,
+    "end": 4.169041
+  },
+  {
+    "text": "model",
+    "start": 4.180958,
+    "end": 4.526208
+  },
+  {
+    "text": "can",
+    "start": 4.538083,
+    "end": 4.692833
+  },
+  {
+    "text": "twist",
+    "start": 4.70475,
+    "end": 5.026166
+  },
+  {
+    "text": "itself",
+    "start": 5.038083,
+    "end": 5.383333
+  },
+  {
+    "text": "to",
+    "start": 5.39525,
+    "end": 5.478583
+  },
+  {
+    "text": "match",
+    "start": 5.490458,
+    "end": 5.847583
+  },
+  {
+    "text": "almost",
+    "start": 5.859541,
+    "end": 6.216666
+  },
+  {
+    "text": "every",
+    "start": 6.335708,
+    "end": 6.561916
+  },
+  {
+    "text": "dot",
+    "start": 6.573791,
+    "end": 6.883332
+  },
+  {
+    "text": "including",
+    "start": 7.192875,
+    "end": 7.609541
+  },
+  {
+    "text": "accidental",
+    "start": 7.621416,
+    "end": 8.109499
+  },
+  {
+    "text": "noise",
+    "start": 8.121416,
+    "end": 8.526166
+  },
+  {
+    "text": "Its",
+    "start": 8.871416,
+    "end": 9.073791
+  },
+  {
+    "text": "training",
+    "start": 9.085708,
+    "end": 9.442833
+  },
+  {
+    "text": "error",
+    "start": 9.45475,
+    "end": 9.669041
+  },
+  {
+    "text": "looks",
+    "start": 9.680958,
+    "end": 9.883333
+  },
+  {
+    "text": "wonderful",
+    "start": 9.89525,
+    "end": 10.371458
+  },
+  {
+    "text": "But",
+    "start": 10.716666,
+    "end": 10.883332
+  },
+  {
+    "text": "a",
+    "start": 10.89525,
+    "end": 10.919041
+  },
+  {
+    "text": "new",
+    "start": 10.930958,
+    "end": 11.097624
+  },
+  {
+    "text": "example",
+    "start": 11.109541,
+    "end": 11.538124
+  },
+  {
+    "text": "may",
+    "start": 11.55,
+    "end": 11.716666
+  },
+  {
+    "text": "land",
+    "start": 11.728583,
+    "end": 12.026208
+  },
+  {
+    "text": "somewhere",
+    "start": 12.038083,
+    "end": 12.323791
+  },
+  {
+    "text": "the",
+    "start": 12.335708,
+    "end": 12.395249
+  },
+  {
+    "text": "model",
+    "start": 12.407125,
+    "end": 12.811875
+  },
+  {
+    "text": "behaves",
+    "start": 12.823791,
+    "end": 13.145207
+  },
+  {
+    "text": "strangely",
+    "start": 13.157125,
+    "end": 13.728541
+  },
+  {
+    "text": "That",
+    "start": 14.073791,
+    "end": 14.276166
+  },
+  {
+    "text": "is",
+    "start": 14.288083,
+    "end": 14.395208
+  },
+  {
+    "text": "overfitting",
+    "start": 14.407125,
+    "end": 15.002375
+  },
+  {
+    "text": "learning",
+    "start": 15.371416,
+    "end": 15.645207
+  },
+  {
+    "text": "details",
+    "start": 15.657125,
+    "end": 16.169041
+  },
+  {
+    "text": "of",
+    "start": 16.180958,
+    "end": 16.252374
+  },
+  {
+    "text": "the",
+    "start": 16.264291,
+    "end": 16.323832
+  },
+  {
+    "text": "sample",
+    "start": 16.335708,
+    "end": 16.740458
+  },
+  {
+    "text": "that",
+    "start": 16.752375,
+    "end": 16.883333
+  },
+  {
+    "text": "do",
+    "start": 16.89525,
+    "end": 17.038125
+  },
+  {
+    "text": "not",
+    "start": 17.05,
+    "end": 17.311916
+  },
+  {
+    "text": "reliably",
+    "start": 17.323791,
+    "end": 17.835707
+  },
+  {
+    "text": "carry",
+    "start": 17.847625,
+    "end": 18.20475
+  },
+  {
+    "text": "over",
+    "start": 18.216666,
+    "end": 18.407124
+  },
+  {
+    "text": "to",
+    "start": 18.419041,
+    "end": 18.490457
+  },
+  {
+    "text": "new",
+    "start": 18.502375,
+    "end": 18.657125
+  },
+  {
+    "text": "data",
+    "start": 18.669041,
+    "end": 19.026166
+  },
+  {
+    "text": "The",
+    "start": 19.371416,
+    "end": 19.549999
+  },
+  {
+    "text": "goal",
+    "start": 19.561916,
+    "end": 19.823832
+  },
+  {
+    "text": "is",
+    "start": 19.835708,
+    "end": 19.978583
+  },
+  {
+    "text": "useful",
+    "start": 19.990458,
+    "end": 20.323791
+  },
+  {
+    "text": "predictions",
+    "start": 20.335708,
+    "end": 20.871416
+  },
+  {
+    "text": "beyond",
+    "start": 20.883333,
+    "end": 21.276208
+  },
+  {
+    "text": "the",
+    "start": 21.288083,
+    "end": 21.359499
+  },
+  {
+    "text": "examples",
+    "start": 21.371416,
+    "end": 21.895207
+  },
+  {
+    "text": "we",
+    "start": 21.907125,
+    "end": 22.061875
+  },
+  {
+    "text": "already",
+    "start": 22.073791,
+    "end": 22.407124
+  },
+  {
+    "text": "know",
+    "start": 22.419041,
+    "end": 22.704749
+  }
+]

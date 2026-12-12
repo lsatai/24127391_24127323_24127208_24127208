@@ -1,0 +1,377 @@
+[
+  {
+    "text": "Dropout",
+    "start": 0.1,
+    "end": 0.659541
+  },
+  {
+    "text": "asks",
+    "start": 0.671416,
+    "end": 0.957124
+  },
+  {
+    "text": "a",
+    "start": 0.969041,
+    "end": 1.004749
+  },
+  {
+    "text": "network",
+    "start": 1.016666,
+    "end": 1.469041
+  },
+  {
+    "text": "to",
+    "start": 1.480958,
+    "end": 1.540499
+  },
+  {
+    "text": "solve",
+    "start": 1.552375,
+    "end": 1.838083
+  },
+  {
+    "text": "the",
+    "start": 1.85,
+    "end": 1.909541
+  },
+  {
+    "text": "problem",
+    "start": 1.921416,
+    "end": 2.326166
+  },
+  {
+    "text": "with",
+    "start": 2.35,
+    "end": 2.492875
+  },
+  {
+    "text": "changing",
+    "start": 2.50475,
+    "end": 2.9095
+  },
+  {
+    "text": "subsets",
+    "start": 2.921416,
+    "end": 3.397624
+  },
+  {
+    "text": "of",
+    "start": 3.409541,
+    "end": 3.469082
+  },
+  {
+    "text": "its",
+    "start": 3.480958,
+    "end": 3.599999
+  },
+  {
+    "text": "features",
+    "start": 3.611916,
+    "end": 4.135707
+  },
+  {
+    "text": "We",
+    "start": 4.478583,
+    "end": 4.657166
+  },
+  {
+    "text": "sample",
+    "start": 4.669041,
+    "end": 5.014291
+  },
+  {
+    "text": "a",
+    "start": 5.026208,
+    "end": 5.061916
+  },
+  {
+    "text": "mask",
+    "start": 5.073791,
+    "end": 5.561874
+  },
+  {
+    "text": "train",
+    "start": 5.680958,
+    "end": 5.930958
+  },
+  {
+    "text": "the",
+    "start": 5.942875,
+    "end": 6.002416
+  },
+  {
+    "text": "surviving",
+    "start": 6.014291,
+    "end": 6.478582
+  },
+  {
+    "text": "paths",
+    "start": 6.490458,
+    "end": 6.942833
+  },
+  {
+    "text": "and",
+    "start": 7.157125,
+    "end": 7.252375
+  },
+  {
+    "text": "share",
+    "start": 7.264291,
+    "end": 7.526207
+  },
+  {
+    "text": "what",
+    "start": 7.538083,
+    "end": 7.645208
+  },
+  {
+    "text": "they",
+    "start": 7.657125,
+    "end": 7.752375
+  },
+  {
+    "text": "learn",
+    "start": 7.764291,
+    "end": 8.026207
+  },
+  {
+    "text": "through",
+    "start": 8.038083,
+    "end": 8.216666
+  },
+  {
+    "text": "one",
+    "start": 8.228583,
+    "end": 8.419041
+  },
+  {
+    "text": "set",
+    "start": 8.430958,
+    "end": 8.597624
+  },
+  {
+    "text": "of",
+    "start": 8.609541,
+    "end": 8.704791
+  },
+  {
+    "text": "weights",
+    "start": 8.716666,
+    "end": 9.145249
+  },
+  {
+    "text": "At",
+    "start": 9.490458,
+    "end": 9.669041
+  },
+  {
+    "text": "test",
+    "start": 9.680958,
+    "end": 9.895249
+  },
+  {
+    "text": "time",
+    "start": 9.907125,
+    "end": 10.228541
+  },
+  {
+    "text": "the",
+    "start": 10.419041,
+    "end": 10.514291
+  },
+  {
+    "text": "full",
+    "start": 10.526208,
+    "end": 10.788124
+  },
+  {
+    "text": "team",
+    "start": 10.8,
+    "end": 11.002375
+  },
+  {
+    "text": "returns",
+    "start": 11.014291,
+    "end": 11.442874
+  },
+  {
+    "text": "with",
+    "start": 11.45475,
+    "end": 11.573791
+  },
+  {
+    "text": "consistent",
+    "start": 11.585708,
+    "end": 12.085708
+  },
+  {
+    "text": "scaling",
+    "start": 12.097625,
+    "end": 12.526208
+  },
+  {
+    "text": "The",
+    "start": 12.871416,
+    "end": 13.073791
+  },
+  {
+    "text": "aim",
+    "start": 13.085708,
+    "end": 13.264291
+  },
+  {
+    "text": "is",
+    "start": 13.276208,
+    "end": 13.395249
+  },
+  {
+    "text": "better",
+    "start": 13.407125,
+    "end": 13.633333
+  },
+  {
+    "text": "generalization",
+    "start": 13.64525,
+    "end": 14.442875
+  },
+  {
+    "text": "by",
+    "start": 14.45475,
+    "end": 14.6095
+  },
+  {
+    "text": "reducing",
+    "start": 14.621416,
+    "end": 15.109499
+  },
+  {
+    "text": "fragile",
+    "start": 15.121416,
+    "end": 15.561874
+  },
+  {
+    "text": "dependence",
+    "start": 15.573791,
+    "end": 16.061874
+  },
+  {
+    "text": "on",
+    "start": 16.073791,
+    "end": 16.192832
+  },
+  {
+    "text": "particular",
+    "start": 16.20475,
+    "end": 16.740458
+  },
+  {
+    "text": "partners",
+    "start": 16.752375,
+    "end": 17.311916
+  },
+  {
+    "text": "Removing",
+    "start": 17.657125,
+    "end": 18.145208
+  },
+  {
+    "text": "information",
+    "start": 18.157125,
+    "end": 18.728541
+  },
+  {
+    "text": "during",
+    "start": 18.740458,
+    "end": 18.966666
+  },
+  {
+    "text": "training",
+    "start": 18.978583,
+    "end": 19.430958
+  },
+  {
+    "text": "can",
+    "start": 19.45475,
+    "end": 19.597625
+  },
+  {
+    "text": "help",
+    "start": 19.609541,
+    "end": 19.835749
+  },
+  {
+    "text": "the",
+    "start": 19.847625,
+    "end": 19.919041
+  },
+  {
+    "text": "network",
+    "start": 19.930958,
+    "end": 20.383333
+  },
+  {
+    "text": "learn",
+    "start": 20.419041,
+    "end": 20.597624
+  },
+  {
+    "text": "a",
+    "start": 20.609541,
+    "end": 20.657166
+  },
+  {
+    "text": "solution",
+    "start": 20.669041,
+    "end": 21.157124
+  },
+  {
+    "text": "that",
+    "start": 21.169041,
+    "end": 21.311916
+  },
+  {
+    "text": "relies",
+    "start": 21.323791,
+    "end": 21.823791
+  },
+  {
+    "text": "less",
+    "start": 21.835708,
+    "end": 22.121416
+  },
+  {
+    "text": "on",
+    "start": 22.133333,
+    "end": 22.288083
+  },
+  {
+    "text": "accidental",
+    "start": 22.311916,
+    "end": 22.930957
+  },
+  {
+    "text": "details",
+    "start": 22.942875,
+    "end": 23.466666
+  },
+  {
+    "text": "of",
+    "start": 23.478583,
+    "end": 23.526208
+  },
+  {
+    "text": "the",
+    "start": 23.538083,
+    "end": 23.597624
+  },
+  {
+    "text": "training",
+    "start": 23.609541,
+    "end": 23.978582
+  },
+  {
+    "text": "set",
+    "start": 23.990458,
+    "end": 24.335708
+  }
+]

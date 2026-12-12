@@ -1,130 +1,146 @@
-# Môi trường Manim cho đồ án Dropout
+# Dropout: why removing neurons can help
 
-Thư mục này chứa môi trường Manim và video giải thích dựa trên bản `Dropout_Theory_EN_v2.docx`. Cảnh `SetupCheck` chỉ dùng kiểm tra cài đặt. Video chính gồm 13 cảnh, lời thuyết minh tiếng Anh và phụ đề.
+An original English Manim explainer based on **Srivastava et al. (2014)**. Revised runtime: approximately **8 minutes 19 seconds**, at **1920×1080 / 30 fps**.
 
-## Video chính thức
+This revision uses typeset mathematical notation and transparent subtitle backgrounds. Slide counters, citation footers, and the closing reference chapter have been removed as requested. The training/evaluation formulas have a separate row below the network. References remain in this README and the upload description.
 
-Bản v5 dùng bố cục nền tối, màu nhấn vàng và xanh, so sánh song song, cùng các bước minh họa khớp từng đoạn lời đọc. Nội dung lời dẫn và 52 đoạn âm thanh chậm được giữ từ bản đã rà soát. Dòng chú thích nhỏ đã bỏ trong toàn bộ video. Bản đồ nội dung và phạm vi các ví dụ nằm trong `output/storytelling_review_notes.txt`.
+## Watch and edit
+```
+Manim/
+├── dropout.py               # Manim diagrams and animations; all visuals generated in code.
+├── build.py                 # Voice generation, timed captions, rendering, audio assembly,
+│                            # and final video muxing.
+├── storyboard.json          # Editable narration, chapter titles, visuals, and source locators.
+├── narration.md             # Readable narration with chapter timestamps.
+├── dropout.srt              # Standalone subtitle text and timestamps.
+├── dropout.ass              # Styled subtitles used for the final video layer.
+├── math_assets.py           # Generates Computer Modern vector formulas from TeX notation.
+│                            # Uses Matplotlib mathtext for uncached formulas.
+│                            # Optional: DROPOUT_USE_LATEX=1 enables Manim MathTex
+│                            # with a configured LaTeX/dvisvgm installation.
+├── dropout_core.py          # Runnable NumPy demonstration of inverted dropout;
+│                            # a teaching example, not a paper reproduction experiment.
+├── timing.json              # Synchronized chapter and subtitle timing.
+└── assets/
+    ├── *.mp3                # Reusable narration recordings.
+    ├── *.words.json         # Word-boundary timestamps.
+    └── math/
+        ├── *.svg            # Cached vector formulas; no system TeX installation needed.
+        └── *.json           # TeX notation used to generate each formula.
+```
+## Rebuild
 
-Video sau khi build nằm tại `Manim\output\Dropout_Explained_1080p.mp4`. Phụ đề có sẵn trên hình, đồng thời được cung cấp dưới dạng track có thể bật/tắt trong MP4 và file SRT riêng. Track phụ đề có thể tắt; phần chữ đã render trên hình vẫn hiển thị.
+Use Python 3.11–3.13. The project was tested with Python 3.13 and Manim Community 0.19.0. No separate LaTeX or FFmpeg installation is needed for the supplied project.
 
-Từ thư mục `D:\HocTapHCMUS\ML\final`, render toàn bộ 1080p ở 30 fps:
+### Set up the Python environment
+
+Run these commands once:
 
 ```powershell
-powershell -NoProfile -ExecutionPolicy Bypass -File .\Manim\render_film.ps1 -Mode final -OpenVideo
+python -m venv .venv
+.venv/Scripts/python -m pip install -r requirements.txt
 ```
 
-Render bản xem trước nhanh ở 480p:
+In VS Code, press **Ctrl+Shift+P**, choose **Python: Select Interpreter**, and select the Python interpreter inside `.venv`.
+
+The commands below explicitly use that environment, so activating it is optional.
+
+
+To reuse the included narration and generate the final 1080p video:
 
 ```powershell
-powershell -NoProfile -ExecutionPolicy Bypass -File .\Manim\render_film.ps1 -Mode preview -OpenVideo
+.venv/Scripts/python build.py --skip-audio
 ```
 
-Video dùng số liệu được công bố trong paper, được giới thiệu trong lời dẫn. Đồ thị overfitting là hình minh họa; lịch xác suất giữ ở cảnh 12 là giả thuyết cần kiểm chứng. Các dòng chú thích nguồn nhỏ phía trên phụ đề đã được bỏ trong toàn bộ video theo yêu cầu; nguồn vẫn lưu trong narration.json và gói mã nguồn.
+The builder converts the included MP3 recordings to WAV, prepares the captions and timing, renders the Manim animation, and combines everything into:
 
-Các nguồn chính là bản lý thuyết v2, paper Srivastava và cộng sự (JMLR 2014), cùng tài liệu PyTorch về quy ước Dropout. Lời dẫn làm rõ độc lập của mặt nạ không phải giả định độc lập của dữ liệu, và weight scaling trong mạng sâu là phép xấp xỉ.
+```text
+dropout_revised_1080p.mp4
+```
 
-## Sửa nội dung và lời đọc
+After installing the dependencies, this command works without contacting the speech service.
 
-Bản v6 dùng 140 đoạn phụ đề ngắt theo câu và cụm ý trong `subtitles.json`. Tối đa hai dòng, giữ liền số thập phân và thuật ngữ. Mốc từng từ nằm trong `audio/word_timings.json`; chúng được kiểm tra bằng âm thanh tổng hợp giống hệt WAV đang dùng. `retime_subtitles.py` phủ lại vùng phụ đề và giữ nguyên âm thanh cùng thời gian hoạt hình. Build toàn bộ tự chạy bước này sau khi ghép cảnh.
+### Other build options
 
-Nếu đổi nội dung, giọng hoặc tốc độ đọc, cập nhật `subtitles.json` cho khớp lời dẫn, tạo lại WAV, rồi chạy:
+Build a complete preview at 480p and 15 fps:
 
 ```powershell
-powershell -NoProfile -ExecutionPolicy Bypass -File .\Manim\align_voice.ps1
+.venv/Scripts/python build.py --preview --skip-audio
 ```
 
-Để chỉ xuất lại phụ đề trên video hiện tại:
+Prepare the saved narration, subtitle files, and timing without rendering:
 
 ```powershell
-.\Manim\.venv\Scripts\python.exe .\Manim\retime_subtitles.py
+.venv/Scripts/python build.py --audio-only --skip-audio
 ```
 
-- `dropout.py`: toàn bộ 13 cảnh và các hình tự dựng từ primitive Manim.
-- `narration.json`: lời dẫn tiếng Anh, thứ tự cảnh, nguồn và giọng đọc.
-- `audio/*.wav`: lời đọc từng đoạn, được chèn theo đúng thời điểm trong cảnh.
-- `generate_voice.ps1`: tạo lại WAV bằng giọng Microsoft Zira Desktop cài trên Windows, không gửi nội dung tới dịch vụ bên ngoài.
-- `build_video.py`: render, ghép cảnh, tạo SRT và nhúng track phụ đề.
-- `qa_video.py`: kiểm tra metadata, thời lượng, thứ tự phụ đề và trích ảnh kiểm tra.
-- `output/narration_script_en.txt`: bản lời dẫn dễ đọc.
-- `output/film_manifest_1080p.json`: thời điểm các chương và phụ đề.
+### Regenerate the AI narration
 
-Sau khi sửa `narration.json`, tạo lại giọng đọc:
+After editing the narration in `storyboard.json`, delete the corresponding numbered `.wav` and `.words.json` files from `assets/`.
+
+For example, if you edited the first chapter, delete:
+
+```text
+assets/00.wav
+assets/00.words.json
+```
+
+Then run:
 
 ```powershell
-powershell -NoProfile -ExecutionPolicy Bypass -File .\Manim\generate_voice.ps1 -Force
+.venv/Scripts/python build.py
 ```
 
-Giữ nguyên mã ID của từng đoạn nếu không sửa lời gọi tương ứng trong `dropout.py`. Có thể thay WAV bằng giọng tự thu của nhóm, giữ đúng tên file; thời lượng được đọc tự động khi render lại.
+This regenerates missing recordings and builds the complete video. It requires internet access and sends the narration text to Microsoft Edge TTS.
 
-Render riêng một cảnh:
+The default voice is `en-US-AndrewNeural`, with a speaking rate of `+5%`. To change these settings, clear the affected cached recordings and timings first, then run:
 
 ```powershell
-.\Manim\.venv\Scripts\python.exe .\Manim\build_video.py --quality h --scenes BernoulliMasks --workers 1
+.venv/Scripts/python build.py --voice en-US-AndrewNeural --rate "+0%"
 ```
 
-Các WAV đã lưu cho phép render mà không cần bộ tổng hợp giọng nói Windows; chỉ bước tạo lại giọng bằng PowerShell phụ thuộc Windows. Cần cài LaTeX, dvisvgm và font Arial hoặc điều chỉnh font trong code trên máy khác.
+The builder checks that the total duration remains between 5 and 10 minutes.
 
-Nhóm cần xem lại video, khai báo sử dụng AI và giọng tổng hợp trong báo cáo. Nếu đăng công khai theo đề bài, thêm `#fithcmus #machinelearning #ai #ml` và nộp URL thật của video. Script không tự đăng tải hoặc tạo URL giả.
+### Use your own voice
 
-## Render cảnh kiểm tra
+Replace the numbered chapter recordings with **mono PCM WAV files at 48 kHz**. For each recording, provide a matching `.words.json` file containing word timestamps:
 
-Mở PowerShell tại `D:\HocTapHCMUS\ML\final` và chạy:
+```json
+[
+  {
+    "text": "Imagine",
+    "start": 0.0,
+    "end": 0.45
+  }
+]
+```
+
+The timestamps are measured in seconds relative to the start of that chapter’s recording.
+
+Then rebuild:
 
 ```powershell
-.\Manim\render.ps1
+.venv/Scripts/python build.py --skip-audio
 ```
 
-Video xuất ra tại `Manim\media\videos\check_setup\480p15\SetupCheck.mp4`.
+The builder updates the chapter durations and captions, rerenders the animation, and assembles the final video. It generates `.srt` subtitles and styled `.ass` captions, then uses FFmpeg to burn the captions into the video with a transparent background.
 
-Render thử rồi mở video:
+## Accuracy and source mapping
 
-```powershell
-.\Manim\render.ps1 -Preview
-```
+- **Problem and intuition:** paper Sections 1–2. The team analogy and synthetic regression dots are original explanatory illustrations.
+- **Masks, independence, per-example sampling, forward pass:** Sections 4–5. `p` consistently means **keep probability**.
+- **Shared-weight ensemble viewpoint and original test scaling:** Section 1, Figure 2, and Section 7.5. Diagrams are original redrawings of the idea. Scaling preserves an individual linear contribution in expectation; it is not an exact average through an arbitrary deep nonlinear network.
+- **Inverted dropout:** an equivalent implementation convention, clearly distinguished from the paper's primary train/test scaling convention. It moves the expectation correction to training.
+- **L2, noise and model averaging:** Sections 1, 3 and 9. The linear-regression connection is restricted to the paper's special setting.
+- **Results:** Section 6.1.1, Table 2: standard logistic network 1.60%; dropout logistic network 1.35%; ReLU dropout with max-norm, 3×1024 hidden units, 1.06%. The first two models have different architectures. The video states this caveat and does not present their difference as an isolated causal estimate.
+- **Hyperparameters:** Appendix A.1 and A.4. Keep probabilities of 0.5 and 0.8 are historical starting points, not universal recommendations.
+- **Training cost and limits:** Section 11 and Appendix A. The reported 2–3× training time is attributed to the authors' setting.
 
-Xuất 1080p:
+Primary reference:
 
-```powershell
-.\Manim\render.ps1 -Quality h
-```
+Nitish Srivastava, Geoffrey Hinton, Alex Krizhevsky, Ilya Sutskever, and Ruslan Salakhutdinov. **Dropout: A Simple Way to Prevent Neural Networks from Overfitting.** Journal of Machine Learning Research 15(56), 1929–1958, 2014. https://jmlr.org/papers/v15/srivastava14a.html
 
-Chạy cảnh khác khi đã có code:
-
-```powershell
-.\Manim\render.ps1 -SceneFile dropout.py -Scene DropoutIntro -Quality h
-```
-
-Nếu PowerShell chặn chạy script, có thể dùng lệnh chỉ áp dụng cho tiến trình hiện tại, không thay đổi chính sách toàn hệ thống:
-
-```powershell
-powershell -NoProfile -ExecutionPolicy Bypass -File .\Manim\render.ps1
-```
-
-## Sử dụng trực tiếp trong terminal
-
-Không cần kích hoạt môi trường để chạy script `render.ps1`. Nếu muốn dùng CLI trực tiếp:
-
-```powershell
-cd Manim
-python -m uv run manim -ql check_setup.py SetupCheck
-```
-
-Sau khi cài MiKTeX, mở terminal mới để nhận PATH mới. Script `render.ps1` tự thêm đường dẫn MiKTeX chuẩn cho tiến trình hiện tại.
-
-## Khôi phục môi trường Python
-
-`pyproject.toml` khai báo phụ thuộc và `uv.lock` cố định phiên bản. Môi trường có thể cài lại từ thư mục đồ án bằng:
-
-```powershell
-python -m pip install --user uv
-python -m uv sync --project Manim --locked
-```
-
-Hoặc dùng `requirements.txt` trong một virtual environment Python 3.12 mới. MiKTeX là phần mềm riêng, không được cài bằng pip. Để dựng công thức với `MathTex`, máy cần có `latex` và `dvisvgm`. Kiểm tra bằng:
-
-```powershell
-python -m uv run --project Manim manim checkhealth
-```
-
-Tham khảo: [hướng dẫn cài Manim chính thức](https://docs.manim.community/en/stable/installation/uv.html) và [MiKTeX](https://miktex.org/download).
+Requested teaching-style references:
+- 3Blue1Brown, *But what is a neural network?* https://youtu.be/aircAruvnKk
+- 3Blue1Brown, *Gradient descent, how neural networks learn.* https://youtu.be/IHZwWFHWa-w
+- 3Blue1Brown, *Backpropagation, intuitively.* https://youtu.be/Ilg3gGewQ5U

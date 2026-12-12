@@ -1,0 +1,352 @@
+[
+  {
+    "text": "Suppose",
+    "start": 0.1,
+    "end": 0.528583
+  },
+  {
+    "text": "the",
+    "start": 0.540458,
+    "end": 0.635708
+  },
+  {
+    "text": "activations",
+    "start": 0.647625,
+    "end": 1.302375
+  },
+  {
+    "text": "are",
+    "start": 1.314291,
+    "end": 1.433332
+  },
+  {
+    "text": "two",
+    "start": 1.44525,
+    "end": 1.826208
+  },
+  {
+    "text": "four",
+    "start": 2.135708,
+    "end": 2.433333
+  },
+  {
+    "text": "six",
+    "start": 2.742875,
+    "end": 3.183333
+  },
+  {
+    "text": "and",
+    "start": 3.25475,
+    "end": 3.4095
+  },
+  {
+    "text": "eight",
+    "start": 3.421416,
+    "end": 3.683332
+  },
+  {
+    "text": "A",
+    "start": 4.026208,
+    "end": 4.180958
+  },
+  {
+    "text": "sampled",
+    "start": 4.192875,
+    "end": 4.561916
+  },
+  {
+    "text": "mask",
+    "start": 4.573791,
+    "end": 4.859499
+  },
+  {
+    "text": "of",
+    "start": 4.871416,
+    "end": 4.966666
+  },
+  {
+    "text": "one",
+    "start": 4.978583,
+    "end": 5.216666
+  },
+  {
+    "text": "zero",
+    "start": 5.561916,
+    "end": 5.930957
+  },
+  {
+    "text": "one",
+    "start": 6.252375,
+    "end": 6.526166
+  },
+  {
+    "text": "zero",
+    "start": 6.871416,
+    "end": 7.169041
+  },
+  {
+    "text": "leaves",
+    "start": 7.180958,
+    "end": 7.466666
+  },
+  {
+    "text": "two",
+    "start": 7.478583,
+    "end": 7.823833
+  },
+  {
+    "text": "zero",
+    "start": 8.264291,
+    "end": 8.645249
+  },
+  {
+    "text": "six",
+    "start": 8.978583,
+    "end": 9.442874
+  },
+  {
+    "text": "zero",
+    "start": 9.514291,
+    "end": 9.907166
+  },
+  {
+    "text": "On",
+    "start": 10.252375,
+    "end": 10.442833
+  },
+  {
+    "text": "another",
+    "start": 10.45475,
+    "end": 10.716666
+  },
+  {
+    "text": "pass",
+    "start": 10.728583,
+    "end": 11.169041
+  },
+  {
+    "text": "a",
+    "start": 11.323791,
+    "end": 11.383332
+  },
+  {
+    "text": "different",
+    "start": 11.39525,
+    "end": 11.704791
+  },
+  {
+    "text": "mask",
+    "start": 11.716666,
+    "end": 12.038082
+  },
+  {
+    "text": "gives",
+    "start": 12.05,
+    "end": 12.216666
+  },
+  {
+    "text": "a",
+    "start": 12.228583,
+    "end": 12.288124
+  },
+  {
+    "text": "different",
+    "start": 12.3,
+    "end": 12.597625
+  },
+  {
+    "text": "result",
+    "start": 12.609541,
+    "end": 13.014291
+  },
+  {
+    "text": "With",
+    "start": 13.359541,
+    "end": 13.561916
+  },
+  {
+    "text": "keep",
+    "start": 13.573791,
+    "end": 13.788082
+  },
+  {
+    "text": "probability",
+    "start": 13.8,
+    "end": 14.371416
+  },
+  {
+    "text": "one",
+    "start": 14.383333,
+    "end": 14.538083
+  },
+  {
+    "text": "half",
+    "start": 14.55,
+    "end": 14.883333
+  },
+  {
+    "text": "each",
+    "start": 15.073791,
+    "end": 15.216666
+  },
+  {
+    "text": "activation",
+    "start": 15.228583,
+    "end": 15.788124
+  },
+  {
+    "text": "survives",
+    "start": 15.8,
+    "end": 16.288083
+  },
+  {
+    "text": "half",
+    "start": 16.3,
+    "end": 16.478583
+  },
+  {
+    "text": "the",
+    "start": 16.490458,
+    "end": 16.561874
+  },
+  {
+    "text": "time",
+    "start": 16.573791,
+    "end": 16.835707
+  },
+  {
+    "text": "on",
+    "start": 16.847625,
+    "end": 16.966666
+  },
+  {
+    "text": "average",
+    "start": 16.978583,
+    "end": 17.454791
+  },
+  {
+    "text": "The",
+    "start": 17.8,
+    "end": 17.966666
+  },
+  {
+    "text": "expected",
+    "start": 17.978583,
+    "end": 18.478583
+  },
+  {
+    "text": "masked",
+    "start": 18.490458,
+    "end": 18.799999
+  },
+  {
+    "text": "vector",
+    "start": 18.811916,
+    "end": 19.157166
+  },
+  {
+    "text": "is",
+    "start": 19.169041,
+    "end": 19.299999
+  },
+  {
+    "text": "therefore",
+    "start": 19.311916,
+    "end": 19.716666
+  },
+  {
+    "text": "one",
+    "start": 19.728583,
+    "end": 19.990499
+  },
+  {
+    "text": "two",
+    "start": 20.20475,
+    "end": 20.514291
+  },
+  {
+    "text": "three",
+    "start": 20.585708,
+    "end": 20.990458
+  },
+  {
+    "text": "four",
+    "start": 21.014291,
+    "end": 21.395249
+  },
+  {
+    "text": "That",
+    "start": 21.740458,
+    "end": 21.954749
+  },
+  {
+    "text": "change",
+    "start": 21.966666,
+    "end": 22.276207
+  },
+  {
+    "text": "in",
+    "start": 22.288083,
+    "end": 22.371416
+  },
+  {
+    "text": "scale",
+    "start": 22.383333,
+    "end": 22.752374
+  },
+  {
+    "text": "will",
+    "start": 22.764291,
+    "end": 22.907166
+  },
+  {
+    "text": "matter",
+    "start": 22.919041,
+    "end": 23.252374
+  },
+  {
+    "text": "when",
+    "start": 23.276208,
+    "end": 23.383333
+  },
+  {
+    "text": "training",
+    "start": 23.39525,
+    "end": 23.788125
+  },
+  {
+    "text": "ends",
+    "start": 23.8,
+    "end": 24.157125
+  },
+  {
+    "text": "and",
+    "start": 24.169041,
+    "end": 24.299999
+  },
+  {
+    "text": "we",
+    "start": 24.311916,
+    "end": 24.430957
+  },
+  {
+    "text": "bring",
+    "start": 24.442875,
+    "end": 24.680958
+  },
+  {
+    "text": "every",
+    "start": 24.692875,
+    "end": 24.907166
+  },
+  {
+    "text": "neuron",
+    "start": 24.919041,
+    "end": 25.264291
+  },
+  {
+    "text": "back",
+    "start": 25.276208,
+    "end": 25.609541
+  }
+]

@@ -1,0 +1,357 @@
+[
+  {
+    "text": "Let",
+    "start": 0.1,
+    "end": 0.35
+  },
+  {
+    "text": "h",
+    "start": 0.397625,
+    "end": 0.5405
+  },
+  {
+    "text": "be",
+    "start": 0.552375,
+    "end": 0.6595
+  },
+  {
+    "text": "a",
+    "start": 0.671416,
+    "end": 0.730957
+  },
+  {
+    "text": "vector",
+    "start": 0.742875,
+    "end": 1.076208
+  },
+  {
+    "text": "of",
+    "start": 1.088083,
+    "end": 1.171416
+  },
+  {
+    "text": "activations",
+    "start": 1.183333,
+    "end": 1.980958
+  },
+  {
+    "text": "and",
+    "start": 2.159541,
+    "end": 2.278582
+  },
+  {
+    "text": "let",
+    "start": 2.290458,
+    "end": 2.445208
+  },
+  {
+    "text": "p",
+    "start": 2.457125,
+    "end": 2.623791
+  },
+  {
+    "text": "be",
+    "start": 2.635708,
+    "end": 2.742833
+  },
+  {
+    "text": "the",
+    "start": 2.75475,
+    "end": 2.838083
+  },
+  {
+    "text": "probability",
+    "start": 2.85,
+    "end": 3.564291
+  },
+  {
+    "text": "of",
+    "start": 3.576208,
+    "end": 3.659541
+  },
+  {
+    "text": "keeping",
+    "start": 3.671416,
+    "end": 4.016666
+  },
+  {
+    "text": "a",
+    "start": 4.028583,
+    "end": 4.064291
+  },
+  {
+    "text": "unit",
+    "start": 4.076208,
+    "end": 4.433333
+  },
+  {
+    "text": "For",
+    "start": 4.776208,
+    "end": 5.014291
+  },
+  {
+    "text": "each",
+    "start": 5.026208,
+    "end": 5.216666
+  },
+  {
+    "text": "activation",
+    "start": 5.228583,
+    "end": 5.835708
+  },
+  {
+    "text": "sample",
+    "start": 6.14525,
+    "end": 6.502375
+  },
+  {
+    "text": "a",
+    "start": 6.514291,
+    "end": 6.549999
+  },
+  {
+    "text": "mask",
+    "start": 6.561916,
+    "end": 6.871457
+  },
+  {
+    "text": "value",
+    "start": 6.883333,
+    "end": 7.240458
+  },
+  {
+    "text": "m",
+    "start": 7.252375,
+    "end": 7.466666
+  },
+  {
+    "text": "one",
+    "start": 7.788083,
+    "end": 7.895208
+  },
+  {
+    "text": "with",
+    "start": 7.907125,
+    "end": 8.026166
+  },
+  {
+    "text": "probability",
+    "start": 8.038083,
+    "end": 8.669041
+  },
+  {
+    "text": "p",
+    "start": 8.680958,
+    "end": 8.942874
+  },
+  {
+    "text": "zero",
+    "start": 9.264291,
+    "end": 9.645249
+  },
+  {
+    "text": "otherwise",
+    "start": 9.657125,
+    "end": 10.276166
+  },
+  {
+    "text": "Multiply",
+    "start": 10.621416,
+    "end": 11.180957
+  },
+  {
+    "text": "the",
+    "start": 11.192875,
+    "end": 11.3
+  },
+  {
+    "text": "two",
+    "start": 11.311916,
+    "end": 11.561916
+  },
+  {
+    "text": "vectors",
+    "start": 11.573791,
+    "end": 12.002374
+  },
+  {
+    "text": "element",
+    "start": 12.014291,
+    "end": 12.371416
+  },
+  {
+    "text": "by",
+    "start": 12.383333,
+    "end": 12.538083
+  },
+  {
+    "text": "element",
+    "start": 12.55,
+    "end": 12.990458
+  },
+  {
+    "text": "That",
+    "start": 13.335708,
+    "end": 13.538083
+  },
+  {
+    "text": "is",
+    "start": 13.55,
+    "end": 13.633333
+  },
+  {
+    "text": "the",
+    "start": 13.64525,
+    "end": 13.7405
+  },
+  {
+    "text": "original",
+    "start": 13.752375,
+    "end": 14.264291
+  },
+  {
+    "text": "dropout",
+    "start": 14.276208,
+    "end": 14.788124
+  },
+  {
+    "text": "rule",
+    "start": 14.8,
+    "end": 15.085708
+  },
+  {
+    "text": "Here",
+    "start": 15.430958,
+    "end": 15.716666
+  },
+  {
+    "text": "keep",
+    "start": 16.002375,
+    "end": 16.192833
+  },
+  {
+    "text": "probability",
+    "start": 16.20475,
+    "end": 16.776166
+  },
+  {
+    "text": "means",
+    "start": 16.788083,
+    "end": 17.014291
+  },
+  {
+    "text": "exactly",
+    "start": 17.026208,
+    "end": 17.526208
+  },
+  {
+    "text": "that",
+    "start": 17.538083,
+    "end": 17.811874
+  },
+  {
+    "text": "A",
+    "start": 18.157125,
+    "end": 18.3
+  },
+  {
+    "text": "software",
+    "start": 18.311916,
+    "end": 18.752374
+  },
+  {
+    "text": "argument",
+    "start": 18.764291,
+    "end": 19.192874
+  },
+  {
+    "text": "named",
+    "start": 19.20475,
+    "end": 19.466666
+  },
+  {
+    "text": "dropout",
+    "start": 19.478583,
+    "end": 20.014291
+  },
+  {
+    "text": "probability",
+    "start": 20.026208,
+    "end": 20.788124
+  },
+  {
+    "text": "often",
+    "start": 20.835708,
+    "end": 21.121416
+  },
+  {
+    "text": "means",
+    "start": 21.133333,
+    "end": 21.347624
+  },
+  {
+    "text": "the",
+    "start": 21.359541,
+    "end": 21.490499
+  },
+  {
+    "text": "opposite",
+    "start": 21.514291,
+    "end": 21.978582
+  },
+  {
+    "text": "the",
+    "start": 22.323791,
+    "end": 22.407124
+  },
+  {
+    "text": "probability",
+    "start": 22.419041,
+    "end": 23.157124
+  },
+  {
+    "text": "of",
+    "start": 23.169041,
+    "end": 23.264291
+  },
+  {
+    "text": "dropping",
+    "start": 23.276208,
+    "end": 23.680958
+  },
+  {
+    "text": "a",
+    "start": 23.692875,
+    "end": 23.728583
+  },
+  {
+    "text": "unit",
+    "start": 23.740458,
+    "end": 24.121416
+  },
+  {
+    "text": "which",
+    "start": 24.466666,
+    "end": 24.597624
+  },
+  {
+    "text": "is",
+    "start": 24.609541,
+    "end": 24.692874
+  },
+  {
+    "text": "one",
+    "start": 24.70475,
+    "end": 24.907125
+  },
+  {
+    "text": "minus",
+    "start": 24.919041,
+    "end": 25.216666
+  },
+  {
+    "text": "p",
+    "start": 25.228583,
+    "end": 25.514291
+  }
+]

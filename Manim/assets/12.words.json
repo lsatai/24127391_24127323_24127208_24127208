@@ -1,0 +1,372 @@
+[
+  {
+    "text": "L2",
+    "start": 0.1,
+    "end": 0.564291
+  },
+  {
+    "text": "regularization",
+    "start": 0.576208,
+    "end": 1.445249
+  },
+  {
+    "text": "discourages",
+    "start": 1.457125,
+    "end": 2.028541
+  },
+  {
+    "text": "large",
+    "start": 2.040458,
+    "end": 2.338083
+  },
+  {
+    "text": "weights",
+    "start": 2.35,
+    "end": 2.778583
+  },
+  {
+    "text": "Early",
+    "start": 3.121416,
+    "end": 3.442832
+  },
+  {
+    "text": "stopping",
+    "start": 3.45475,
+    "end": 3.8595
+  },
+  {
+    "text": "uses",
+    "start": 3.871416,
+    "end": 4.169041
+  },
+  {
+    "text": "validation",
+    "start": 4.180958,
+    "end": 4.764291
+  },
+  {
+    "text": "performance",
+    "start": 4.776208,
+    "end": 5.288124
+  },
+  {
+    "text": "to",
+    "start": 5.3,
+    "end": 5.371416
+  },
+  {
+    "text": "decide",
+    "start": 5.383333,
+    "end": 5.835708
+  },
+  {
+    "text": "when",
+    "start": 5.847625,
+    "end": 5.930958
+  },
+  {
+    "text": "to",
+    "start": 5.942875,
+    "end": 5.9905
+  },
+  {
+    "text": "stop",
+    "start": 6.002375,
+    "end": 6.276166
+  },
+  {
+    "text": "training",
+    "start": 6.288083,
+    "end": 6.680958
+  },
+  {
+    "text": "Dropout",
+    "start": 7.026208,
+    "end": 7.609541
+  },
+  {
+    "text": "instead",
+    "start": 7.621416,
+    "end": 8.002374
+  },
+  {
+    "text": "perturbs",
+    "start": 8.014291,
+    "end": 8.490499
+  },
+  {
+    "text": "which",
+    "start": 8.502375,
+    "end": 8.657125
+  },
+  {
+    "text": "activations",
+    "start": 8.692875,
+    "end": 9.371458
+  },
+  {
+    "text": "are",
+    "start": 9.383333,
+    "end": 9.526208
+  },
+  {
+    "text": "available",
+    "start": 9.538083,
+    "end": 10.014291
+  },
+  {
+    "text": "during",
+    "start": 10.026208,
+    "end": 10.228583
+  },
+  {
+    "text": "training",
+    "start": 10.240458,
+    "end": 10.657124
+  },
+  {
+    "text": "These",
+    "start": 11.002375,
+    "end": 11.264291
+  },
+  {
+    "text": "tools",
+    "start": 11.276208,
+    "end": 11.573833
+  },
+  {
+    "text": "can",
+    "start": 11.585708,
+    "end": 11.728583
+  },
+  {
+    "text": "complement",
+    "start": 11.740458,
+    "end": 12.228541
+  },
+  {
+    "text": "one",
+    "start": 12.240458,
+    "end": 12.347583
+  },
+  {
+    "text": "another",
+    "start": 12.359541,
+    "end": 12.752416
+  },
+  {
+    "text": "A",
+    "start": 13.097625,
+    "end": 13.252375
+  },
+  {
+    "text": "conventional",
+    "start": 13.264291,
+    "end": 13.847624
+  },
+  {
+    "text": "ensemble",
+    "start": 13.859541,
+    "end": 14.383332
+  },
+  {
+    "text": "trains",
+    "start": 14.39525,
+    "end": 14.788125
+  },
+  {
+    "text": "several",
+    "start": 14.8,
+    "end": 15.192875
+  },
+  {
+    "text": "models",
+    "start": 15.20475,
+    "end": 15.680958
+  },
+  {
+    "text": "and",
+    "start": 15.692875,
+    "end": 15.788125
+  },
+  {
+    "text": "combines",
+    "start": 15.8,
+    "end": 16.359541
+  },
+  {
+    "text": "their",
+    "start": 16.371416,
+    "end": 16.490457
+  },
+  {
+    "text": "predictions",
+    "start": 16.502375,
+    "end": 17.121416
+  },
+  {
+    "text": "which",
+    "start": 17.359541,
+    "end": 17.514291
+  },
+  {
+    "text": "costs",
+    "start": 17.526208,
+    "end": 17.895249
+  },
+  {
+    "text": "additional",
+    "start": 17.907125,
+    "end": 18.347583
+  },
+  {
+    "text": "storage",
+    "start": 18.359541,
+    "end": 18.811916
+  },
+  {
+    "text": "and",
+    "start": 18.835708,
+    "end": 18.930958
+  },
+  {
+    "text": "inference",
+    "start": 18.942875,
+    "end": 19.4905
+  },
+  {
+    "text": "Dropout",
+    "start": 19.835708,
+    "end": 20.371416
+  },
+  {
+    "text": "shares",
+    "start": 20.383333,
+    "end": 20.669041
+  },
+  {
+    "text": "parameters",
+    "start": 20.680958,
+    "end": 21.383333
+  },
+  {
+    "text": "and",
+    "start": 21.39525,
+    "end": 21.514291
+  },
+  {
+    "text": "uses",
+    "start": 21.526208,
+    "end": 21.859541
+  },
+  {
+    "text": "one",
+    "start": 21.871416,
+    "end": 22.061874
+  },
+  {
+    "text": "full",
+    "start": 22.073791,
+    "end": 22.335707
+  },
+  {
+    "text": "network",
+    "start": 22.347625,
+    "end": 22.752375
+  },
+  {
+    "text": "at",
+    "start": 22.811916,
+    "end": 22.883332
+  },
+  {
+    "text": "test",
+    "start": 22.89525,
+    "end": 23.133333
+  },
+  {
+    "text": "time",
+    "start": 23.14525,
+    "end": 23.407166
+  },
+  {
+    "text": "In",
+    "start": 23.752375,
+    "end": 23.930958
+  },
+  {
+    "text": "special",
+    "start": 23.942875,
+    "end": 24.311916
+  },
+  {
+    "text": "linear",
+    "start": 24.323791,
+    "end": 24.609499
+  },
+  {
+    "text": "settings",
+    "start": 24.621416,
+    "end": 25.145207
+  },
+  {
+    "text": "the",
+    "start": 25.252375,
+    "end": 25.347625
+  },
+  {
+    "text": "paper",
+    "start": 25.359541,
+    "end": 25.752416
+  },
+  {
+    "text": "also",
+    "start": 25.764291,
+    "end": 26.073832
+  },
+  {
+    "text": "connects",
+    "start": 26.085708,
+    "end": 26.454749
+  },
+  {
+    "text": "marginalized",
+    "start": 26.466666,
+    "end": 27.204749
+  },
+  {
+    "text": "dropout",
+    "start": 27.216666,
+    "end": 27.740457
+  },
+  {
+    "text": "to",
+    "start": 27.752375,
+    "end": 27.883333
+  },
+  {
+    "text": "a",
+    "start": 27.89525,
+    "end": 27.978583
+  },
+  {
+    "text": "data-dependent",
+    "start": 27.990458,
+    "end": 28.621416
+  },
+  {
+    "text": "form",
+    "start": 28.633333,
+    "end": 28.871416
+  },
+  {
+    "text": "of",
+    "start": 28.883333,
+    "end": 28.978583
+  },
+  {
+    "text": "L2",
+    "start": 28.990458,
+    "end": 29.466666
+  }
+]

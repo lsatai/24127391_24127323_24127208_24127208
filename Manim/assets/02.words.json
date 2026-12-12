@@ -1,0 +1,347 @@
+[
+  {
+    "text": "Think",
+    "start": 0.1,
+    "end": 0.373791
+  },
+  {
+    "text": "of",
+    "start": 0.385708,
+    "end": 0.445249
+  },
+  {
+    "text": "an",
+    "start": 0.457125,
+    "end": 0.552375
+  },
+  {
+    "text": "image",
+    "start": 0.564291,
+    "end": 0.814291
+  },
+  {
+    "text": "classifier",
+    "start": 0.826208,
+    "end": 1.552416
+  },
+  {
+    "text": "Earlier",
+    "start": 1.89525,
+    "end": 2.335708
+  },
+  {
+    "text": "neurons",
+    "start": 2.347625,
+    "end": 2.764291
+  },
+  {
+    "text": "might",
+    "start": 2.776208,
+    "end": 2.990499
+  },
+  {
+    "text": "respond",
+    "start": 3.002375,
+    "end": 3.383333
+  },
+  {
+    "text": "to",
+    "start": 3.39525,
+    "end": 3.442875
+  },
+  {
+    "text": "simple",
+    "start": 3.45475,
+    "end": 3.8
+  },
+  {
+    "text": "edges",
+    "start": 3.811916,
+    "end": 4.216666
+  },
+  {
+    "text": "Later",
+    "start": 4.561916,
+    "end": 4.907166
+  },
+  {
+    "text": "ones",
+    "start": 4.919041,
+    "end": 5.121416
+  },
+  {
+    "text": "combine",
+    "start": 5.133333,
+    "end": 5.549999
+  },
+  {
+    "text": "those",
+    "start": 5.561916,
+    "end": 5.764291
+  },
+  {
+    "text": "signals",
+    "start": 5.776208,
+    "end": 6.133333
+  },
+  {
+    "text": "into",
+    "start": 6.14525,
+    "end": 6.264291
+  },
+  {
+    "text": "shapes",
+    "start": 6.276208,
+    "end": 6.788124
+  },
+  {
+    "text": "then",
+    "start": 7.014291,
+    "end": 7.121416
+  },
+  {
+    "text": "a",
+    "start": 7.133333,
+    "end": 7.180958
+  },
+  {
+    "text": "decision",
+    "start": 7.192875,
+    "end": 7.657166
+  },
+  {
+    "text": "These",
+    "start": 8.002375,
+    "end": 8.252375
+  },
+  {
+    "text": "labels",
+    "start": 8.264291,
+    "end": 8.585707
+  },
+  {
+    "text": "are",
+    "start": 8.597625,
+    "end": 8.728583
+  },
+  {
+    "text": "only",
+    "start": 8.740458,
+    "end": 8.966666
+  },
+  {
+    "text": "a",
+    "start": 8.978583,
+    "end": 9.038124
+  },
+  {
+    "text": "teaching",
+    "start": 9.05,
+    "end": 9.383333
+  },
+  {
+    "text": "analogy",
+    "start": 9.39525,
+    "end": 9.907166
+  },
+  {
+    "text": "real",
+    "start": 10.157125,
+    "end": 10.3595
+  },
+  {
+    "text": "features",
+    "start": 10.371416,
+    "end": 10.823791
+  },
+  {
+    "text": "are",
+    "start": 10.835708,
+    "end": 10.942833
+  },
+  {
+    "text": "learned",
+    "start": 10.95475,
+    "end": 11.264291
+  },
+  {
+    "text": "and",
+    "start": 11.288083,
+    "end": 11.442833
+  },
+  {
+    "text": "distributed",
+    "start": 11.45475,
+    "end": 12.073791
+  },
+  {
+    "text": "Trouble",
+    "start": 12.419041,
+    "end": 12.811916
+  },
+  {
+    "text": "can",
+    "start": 12.823791,
+    "end": 12.930916
+  },
+  {
+    "text": "arise",
+    "start": 12.942875,
+    "end": 13.371458
+  },
+  {
+    "text": "when",
+    "start": 13.383333,
+    "end": 13.502374
+  },
+  {
+    "text": "a",
+    "start": 13.514291,
+    "end": 13.573832
+  },
+  {
+    "text": "collection",
+    "start": 13.585708,
+    "end": 14.073791
+  },
+  {
+    "text": "of",
+    "start": 14.085708,
+    "end": 14.180958
+  },
+  {
+    "text": "features",
+    "start": 14.192875,
+    "end": 14.597625
+  },
+  {
+    "text": "becomes",
+    "start": 14.609541,
+    "end": 15.026207
+  },
+  {
+    "text": "useful",
+    "start": 15.038083,
+    "end": 15.430958
+  },
+  {
+    "text": "only",
+    "start": 15.442875,
+    "end": 15.680958
+  },
+  {
+    "text": "in",
+    "start": 15.692875,
+    "end": 15.8
+  },
+  {
+    "text": "one",
+    "start": 15.811916,
+    "end": 16.038124
+  },
+  {
+    "text": "very",
+    "start": 16.05,
+    "end": 16.347625
+  },
+  {
+    "text": "particular",
+    "start": 16.359541,
+    "end": 16.930957
+  },
+  {
+    "text": "combination",
+    "start": 16.942875,
+    "end": 17.621458
+  },
+  {
+    "text": "The",
+    "start": 17.966666,
+    "end": 18.145249
+  },
+  {
+    "text": "paper",
+    "start": 18.157125,
+    "end": 18.490458
+  },
+  {
+    "text": "calls",
+    "start": 18.502375,
+    "end": 18.764291
+  },
+  {
+    "text": "this",
+    "start": 18.776208,
+    "end": 18.919083
+  },
+  {
+    "text": "co-adaptation",
+    "start": 18.930958,
+    "end": 19.835708
+  },
+  {
+    "text": "A",
+    "start": 20.180958,
+    "end": 20.323833
+  },
+  {
+    "text": "fragile",
+    "start": 20.335708,
+    "end": 20.704749
+  },
+  {
+    "text": "partnership",
+    "start": 20.716666,
+    "end": 21.311916
+  },
+  {
+    "text": "can",
+    "start": 21.323791,
+    "end": 21.454749
+  },
+  {
+    "text": "fit",
+    "start": 21.466666,
+    "end": 21.645249
+  },
+  {
+    "text": "the",
+    "start": 21.657125,
+    "end": 21.728541
+  },
+  {
+    "text": "training",
+    "start": 21.740458,
+    "end": 22.109499
+  },
+  {
+    "text": "set",
+    "start": 22.121416,
+    "end": 22.395207
+  },
+  {
+    "text": "and",
+    "start": 22.609541,
+    "end": 22.680957
+  },
+  {
+    "text": "fail",
+    "start": 22.692875,
+    "end": 23.014291
+  },
+  {
+    "text": "on",
+    "start": 23.026208,
+    "end": 23.109541
+  },
+  {
+    "text": "something",
+    "start": 23.121416,
+    "end": 23.442832
+  },
+  {
+    "text": "new",
+    "start": 23.45475,
+    "end": 23.70475
+  }
+]

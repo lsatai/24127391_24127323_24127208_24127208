@@ -1,0 +1,352 @@
+[
+  {
+    "text": "On",
+    "start": 0.1,
+    "end": 0.266666
+  },
+  {
+    "text": "the",
+    "start": 0.278583,
+    "end": 0.338124
+  },
+  {
+    "text": "next",
+    "start": 0.35,
+    "end": 0.576208
+  },
+  {
+    "text": "example",
+    "start": 0.588083,
+    "end": 1.004749
+  },
+  {
+    "text": "we",
+    "start": 1.242875,
+    "end": 1.326208
+  },
+  {
+    "text": "sample",
+    "start": 1.338083,
+    "end": 1.707124
+  },
+  {
+    "text": "a",
+    "start": 1.719041,
+    "end": 1.742832
+  },
+  {
+    "text": "new",
+    "start": 1.75475,
+    "end": 1.969041
+  },
+  {
+    "text": "mask",
+    "start": 1.980958,
+    "end": 2.421416
+  },
+  {
+    "text": "Some",
+    "start": 2.764291,
+    "end": 3.002374
+  },
+  {
+    "text": "neurons",
+    "start": 3.014291,
+    "end": 3.347624
+  },
+  {
+    "text": "return",
+    "start": 3.359541,
+    "end": 3.764291
+  },
+  {
+    "text": "others",
+    "start": 4.097625,
+    "end": 4.359541
+  },
+  {
+    "text": "sit",
+    "start": 4.371416,
+    "end": 4.538082
+  },
+  {
+    "text": "out",
+    "start": 4.55,
+    "end": 4.8
+  },
+  {
+    "text": "In",
+    "start": 5.14525,
+    "end": 5.3
+  },
+  {
+    "text": "the",
+    "start": 5.311916,
+    "end": 5.383332
+  },
+  {
+    "text": "paper",
+    "start": 5.39525,
+    "end": 5.8
+  },
+  {
+    "text": "this",
+    "start": 6.026208,
+    "end": 6.192874
+  },
+  {
+    "text": "sampling",
+    "start": 6.20475,
+    "end": 6.6095
+  },
+  {
+    "text": "happens",
+    "start": 6.621416,
+    "end": 7.014291
+  },
+  {
+    "text": "for",
+    "start": 7.026208,
+    "end": 7.180958
+  },
+  {
+    "text": "each",
+    "start": 7.20475,
+    "end": 7.407125
+  },
+  {
+    "text": "presentation",
+    "start": 7.419041,
+    "end": 8.109499
+  },
+  {
+    "text": "of",
+    "start": 8.121416,
+    "end": 8.240457
+  },
+  {
+    "text": "each",
+    "start": 8.264291,
+    "end": 8.442874
+  },
+  {
+    "text": "training",
+    "start": 8.45475,
+    "end": 8.788083
+  },
+  {
+    "text": "case",
+    "start": 8.8,
+    "end": 9.252375
+  },
+  {
+    "text": "Each",
+    "start": 9.597625,
+    "end": 9.89525
+  },
+  {
+    "text": "unit",
+    "start": 9.907125,
+    "end": 10.180916
+  },
+  {
+    "text": "is",
+    "start": 10.20475,
+    "end": 10.311875
+  },
+  {
+    "text": "retained",
+    "start": 10.323791,
+    "end": 10.728541
+  },
+  {
+    "text": "independently",
+    "start": 10.740458,
+    "end": 11.359499
+  },
+  {
+    "text": "with",
+    "start": 11.383333,
+    "end": 11.526208
+  },
+  {
+    "text": "a",
+    "start": 11.538083,
+    "end": 11.561874
+  },
+  {
+    "text": "chosen",
+    "start": 11.573791,
+    "end": 12.002374
+  },
+  {
+    "text": "probability",
+    "start": 12.014291,
+    "end": 12.669041
+  },
+  {
+    "text": "Notice",
+    "start": 13.014291,
+    "end": 13.454749
+  },
+  {
+    "text": "that",
+    "start": 13.466666,
+    "end": 13.621416
+  },
+  {
+    "text": "independent",
+    "start": 13.633333,
+    "end": 14.109541
+  },
+  {
+    "text": "coin",
+    "start": 14.121416,
+    "end": 14.407124
+  },
+  {
+    "text": "flips",
+    "start": 14.419041,
+    "end": 14.764291
+  },
+  {
+    "text": "do",
+    "start": 14.776208,
+    "end": 14.871458
+  },
+  {
+    "text": "not",
+    "start": 14.883333,
+    "end": 15.121416
+  },
+  {
+    "text": "promise",
+    "start": 15.133333,
+    "end": 15.549999
+  },
+  {
+    "text": "that",
+    "start": 15.561916,
+    "end": 15.680957
+  },
+  {
+    "text": "exactly",
+    "start": 15.692875,
+    "end": 16.216666
+  },
+  {
+    "text": "half",
+    "start": 16.228583,
+    "end": 16.490499
+  },
+  {
+    "text": "the",
+    "start": 16.502375,
+    "end": 16.561916
+  },
+  {
+    "text": "neurons",
+    "start": 16.573791,
+    "end": 16.966666
+  },
+  {
+    "text": "survive",
+    "start": 16.978583,
+    "end": 17.490499
+  },
+  {
+    "text": "Half",
+    "start": 17.835708,
+    "end": 18.109499
+  },
+  {
+    "text": "is",
+    "start": 18.121416,
+    "end": 18.216666
+  },
+  {
+    "text": "an",
+    "start": 18.228583,
+    "end": 18.323833
+  },
+  {
+    "text": "average",
+    "start": 18.335708,
+    "end": 18.680958
+  },
+  {
+    "text": "when",
+    "start": 18.692875,
+    "end": 18.823833
+  },
+  {
+    "text": "the",
+    "start": 18.835708,
+    "end": 18.930958
+  },
+  {
+    "text": "keep",
+    "start": 18.942875,
+    "end": 19.169083
+  },
+  {
+    "text": "probability",
+    "start": 19.180958,
+    "end": 19.847624
+  },
+  {
+    "text": "is",
+    "start": 19.859541,
+    "end": 19.954791
+  },
+  {
+    "text": "one",
+    "start": 19.966666,
+    "end": 20.109541
+  },
+  {
+    "text": "half",
+    "start": 20.121416,
+    "end": 20.502374
+  },
+  {
+    "text": "The",
+    "start": 20.847625,
+    "end": 21.002375
+  },
+  {
+    "text": "mask",
+    "start": 21.014291,
+    "end": 21.276207
+  },
+  {
+    "text": "changes",
+    "start": 21.288083,
+    "end": 21.823791
+  },
+  {
+    "text": "the",
+    "start": 21.990458,
+    "end": 22.073791
+  },
+  {
+    "text": "underlying",
+    "start": 22.085708,
+    "end": 22.538083
+  },
+  {
+    "text": "weights",
+    "start": 22.55,
+    "end": 22.823791
+  },
+  {
+    "text": "are",
+    "start": 22.835708,
+    "end": 22.907124
+  },
+  {
+    "text": "shared",
+    "start": 22.919041,
+    "end": 23.323791
+  }
+]

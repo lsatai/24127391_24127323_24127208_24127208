@@ -1,0 +1,357 @@
+[
+  {
+    "text": "Now",
+    "start": 0.1,
+    "end": 0.35
+  },
+  {
+    "text": "watch",
+    "start": 0.361916,
+    "end": 0.564291
+  },
+  {
+    "text": "the",
+    "start": 0.576208,
+    "end": 0.659541
+  },
+  {
+    "text": "actual",
+    "start": 0.683333,
+    "end": 1.123791
+  },
+  {
+    "text": "operation",
+    "start": 1.135708,
+    "end": 1.719041
+  },
+  {
+    "text": "We",
+    "start": 2.061916,
+    "end": 2.240499
+  },
+  {
+    "text": "start",
+    "start": 2.252375,
+    "end": 2.478583
+  },
+  {
+    "text": "with",
+    "start": 2.490458,
+    "end": 2.585708
+  },
+  {
+    "text": "a",
+    "start": 2.597625,
+    "end": 2.621416
+  },
+  {
+    "text": "normal",
+    "start": 2.633333,
+    "end": 3.049999
+  },
+  {
+    "text": "network",
+    "start": 3.061916,
+    "end": 3.538124
+  },
+  {
+    "text": "During",
+    "start": 3.883333,
+    "end": 4.169041
+  },
+  {
+    "text": "training",
+    "start": 4.180958,
+    "end": 4.609541
+  },
+  {
+    "text": "we",
+    "start": 4.835708,
+    "end": 4.930958
+  },
+  {
+    "text": "randomly",
+    "start": 4.942875,
+    "end": 5.347625
+  },
+  {
+    "text": "set",
+    "start": 5.359541,
+    "end": 5.585749
+  },
+  {
+    "text": "some",
+    "start": 5.597625,
+    "end": 5.752375
+  },
+  {
+    "text": "activations",
+    "start": 5.764291,
+    "end": 6.466666
+  },
+  {
+    "text": "to",
+    "start": 6.478583,
+    "end": 6.549999
+  },
+  {
+    "text": "zero",
+    "start": 6.561916,
+    "end": 6.990499
+  },
+  {
+    "text": "The",
+    "start": 7.335708,
+    "end": 7.514291
+  },
+  {
+    "text": "associated",
+    "start": 7.526208,
+    "end": 8.204791
+  },
+  {
+    "text": "incoming",
+    "start": 8.240458,
+    "end": 8.740458
+  },
+  {
+    "text": "and",
+    "start": 8.752375,
+    "end": 8.89525
+  },
+  {
+    "text": "outgoing",
+    "start": 8.907125,
+    "end": 9.371416
+  },
+  {
+    "text": "paths",
+    "start": 9.383333,
+    "end": 9.752374
+  },
+  {
+    "text": "make",
+    "start": 9.764291,
+    "end": 9.930957
+  },
+  {
+    "text": "no",
+    "start": 9.942875,
+    "end": 10.14525
+  },
+  {
+    "text": "contribution",
+    "start": 10.157125,
+    "end": 10.847583
+  },
+  {
+    "text": "for",
+    "start": 10.859541,
+    "end": 10.990499
+  },
+  {
+    "text": "this",
+    "start": 11.002375,
+    "end": 11.14525
+  },
+  {
+    "text": "example",
+    "start": 11.157125,
+    "end": 11.621416
+  },
+  {
+    "text": "We",
+    "start": 11.966666,
+    "end": 12.157124
+  },
+  {
+    "text": "run",
+    "start": 12.169041,
+    "end": 12.311916
+  },
+  {
+    "text": "the",
+    "start": 12.323791,
+    "end": 12.407124
+  },
+  {
+    "text": "forward",
+    "start": 12.419041,
+    "end": 12.823791
+  },
+  {
+    "text": "pass",
+    "start": 12.835708,
+    "end": 13.359499
+  },
+  {
+    "text": "compute",
+    "start": 13.430958,
+    "end": 13.764291
+  },
+  {
+    "text": "the",
+    "start": 13.776208,
+    "end": 13.859541
+  },
+  {
+    "text": "loss",
+    "start": 13.871416,
+    "end": 14.288082
+  },
+  {
+    "text": "and",
+    "start": 14.514291,
+    "end": 14.633332
+  },
+  {
+    "text": "backpropagate",
+    "start": 14.64525,
+    "end": 15.407166
+  },
+  {
+    "text": "through",
+    "start": 15.419041,
+    "end": 15.538082
+  },
+  {
+    "text": "the",
+    "start": 15.55,
+    "end": 15.621416
+  },
+  {
+    "text": "surviving",
+    "start": 15.633333,
+    "end": 16.121416
+  },
+  {
+    "text": "paths",
+    "start": 16.133333,
+    "end": 16.597624
+  },
+  {
+    "text": "The",
+    "start": 16.942875,
+    "end": 17.109541
+  },
+  {
+    "text": "dropped",
+    "start": 17.121416,
+    "end": 17.430957
+  },
+  {
+    "text": "paths",
+    "start": 17.442875,
+    "end": 17.776208
+  },
+  {
+    "text": "receive",
+    "start": 17.788083,
+    "end": 18.157124
+  },
+  {
+    "text": "no",
+    "start": 18.169041,
+    "end": 18.395249
+  },
+  {
+    "text": "gradient",
+    "start": 18.407125,
+    "end": 18.8595
+  },
+  {
+    "text": "from",
+    "start": 18.871416,
+    "end": 19.002374
+  },
+  {
+    "text": "this",
+    "start": 19.014291,
+    "end": 19.169041
+  },
+  {
+    "text": "example",
+    "start": 19.180958,
+    "end": 19.621416
+  },
+  {
+    "text": "through",
+    "start": 19.633333,
+    "end": 19.764291
+  },
+  {
+    "text": "this",
+    "start": 19.776208,
+    "end": 19.930958
+  },
+  {
+    "text": "computation",
+    "start": 19.942875,
+    "end": 20.680958
+  },
+  {
+    "text": "The",
+    "start": 21.026208,
+    "end": 21.204791
+  },
+  {
+    "text": "parameters",
+    "start": 21.216666,
+    "end": 21.788082
+  },
+  {
+    "text": "are",
+    "start": 21.8,
+    "end": 21.883333
+  },
+  {
+    "text": "still",
+    "start": 21.89525,
+    "end": 22.14525
+  },
+  {
+    "text": "stored",
+    "start": 22.157125,
+    "end": 22.526166
+  },
+  {
+    "text": "We",
+    "start": 22.871416,
+    "end": 23.061874
+  },
+  {
+    "text": "have",
+    "start": 23.073791,
+    "end": 23.204749
+  },
+  {
+    "text": "temporarily",
+    "start": 23.216666,
+    "end": 23.811916
+  },
+  {
+    "text": "silenced",
+    "start": 23.823791,
+    "end": 24.288082
+  },
+  {
+    "text": "units",
+    "start": 24.3,
+    "end": 24.728583
+  },
+  {
+    "text": "not",
+    "start": 24.835708,
+    "end": 25.026166
+  },
+  {
+    "text": "deleted",
+    "start": 25.038083,
+    "end": 25.407124
+  },
+  {
+    "text": "them",
+    "start": 25.419041,
+    "end": 25.585707
+  }
+]

@@ -1,0 +1,367 @@
+[
+  {
+    "text": "The",
+    "start": 0.1,
+    "end": 0.266666
+  },
+  {
+    "text": "core",
+    "start": 0.278583,
+    "end": 0.492874
+  },
+  {
+    "text": "code",
+    "start": 0.50475,
+    "end": 0.778541
+  },
+  {
+    "text": "is",
+    "start": 0.790458,
+    "end": 0.885708
+  },
+  {
+    "text": "small",
+    "start": 0.897625,
+    "end": 1.25475
+  },
+  {
+    "text": "During",
+    "start": 1.597625,
+    "end": 1.883333
+  },
+  {
+    "text": "training",
+    "start": 1.89525,
+    "end": 2.311916
+  },
+  {
+    "text": "sample",
+    "start": 2.585708,
+    "end": 2.954749
+  },
+  {
+    "text": "a",
+    "start": 2.966666,
+    "end": 3.026207
+  },
+  {
+    "text": "binary",
+    "start": 3.038083,
+    "end": 3.502374
+  },
+  {
+    "text": "mask",
+    "start": 3.514291,
+    "end": 3.871416
+  },
+  {
+    "text": "with",
+    "start": 3.883333,
+    "end": 3.978583
+  },
+  {
+    "text": "the",
+    "start": 3.990458,
+    "end": 4.073791
+  },
+  {
+    "text": "same",
+    "start": 4.085708,
+    "end": 4.383333
+  },
+  {
+    "text": "shape",
+    "start": 4.39525,
+    "end": 4.728583
+  },
+  {
+    "text": "as",
+    "start": 4.776208,
+    "end": 4.859541
+  },
+  {
+    "text": "the",
+    "start": 4.871416,
+    "end": 4.954749
+  },
+  {
+    "text": "activation",
+    "start": 4.966666,
+    "end": 5.573791
+  },
+  {
+    "text": "tensor",
+    "start": 5.585708,
+    "end": 6.002374
+  },
+  {
+    "text": "Multiply",
+    "start": 6.347625,
+    "end": 6.919041
+  },
+  {
+    "text": "by",
+    "start": 6.930958,
+    "end": 7.061916
+  },
+  {
+    "text": "the",
+    "start": 7.073791,
+    "end": 7.145207
+  },
+  {
+    "text": "mask",
+    "start": 7.157125,
+    "end": 7.573791
+  },
+  {
+    "text": "and",
+    "start": 7.597625,
+    "end": 7.657166
+  },
+  {
+    "text": "divide",
+    "start": 7.716666,
+    "end": 8.121416
+  },
+  {
+    "text": "by",
+    "start": 8.133333,
+    "end": 8.252374
+  },
+  {
+    "text": "the",
+    "start": 8.264291,
+    "end": 8.359541
+  },
+  {
+    "text": "keep",
+    "start": 8.371416,
+    "end": 8.597624
+  },
+  {
+    "text": "probability",
+    "start": 8.609541,
+    "end": 9.264291
+  },
+  {
+    "text": "During",
+    "start": 9.609541,
+    "end": 9.919082
+  },
+  {
+    "text": "evaluation",
+    "start": 9.930958,
+    "end": 10.645249
+  },
+  {
+    "text": "return",
+    "start": 10.978583,
+    "end": 11.335708
+  },
+  {
+    "text": "the",
+    "start": 11.347625,
+    "end": 11.430958
+  },
+  {
+    "text": "activations",
+    "start": 11.442875,
+    "end": 12.192875
+  },
+  {
+    "text": "unchanged",
+    "start": 12.20475,
+    "end": 12.811875
+  },
+  {
+    "text": "Use",
+    "start": 13.157125,
+    "end": 13.407125
+  },
+  {
+    "text": "fresh",
+    "start": 13.419041,
+    "end": 13.692832
+  },
+  {
+    "text": "masks",
+    "start": 13.70475,
+    "end": 14.073791
+  },
+  {
+    "text": "during",
+    "start": 14.085708,
+    "end": 14.323791
+  },
+  {
+    "text": "training",
+    "start": 14.335708,
+    "end": 14.847624
+  },
+  {
+    "text": "and",
+    "start": 14.871416,
+    "end": 14.942832
+  },
+  {
+    "text": "switch",
+    "start": 14.95475,
+    "end": 15.240458
+  },
+  {
+    "text": "the",
+    "start": 15.252375,
+    "end": 15.335708
+  },
+  {
+    "text": "model",
+    "start": 15.347625,
+    "end": 15.716666
+  },
+  {
+    "text": "to",
+    "start": 15.728583,
+    "end": 15.847624
+  },
+  {
+    "text": "evaluation",
+    "start": 15.859541,
+    "end": 16.585749
+  },
+  {
+    "text": "mode",
+    "start": 16.597625,
+    "end": 16.859541
+  },
+  {
+    "text": "for",
+    "start": 16.871416,
+    "end": 17.026166
+  },
+  {
+    "text": "normal",
+    "start": 17.038083,
+    "end": 17.383333
+  },
+  {
+    "text": "predictions",
+    "start": 17.39525,
+    "end": 18.05
+  },
+  {
+    "text": "A",
+    "start": 18.39525,
+    "end": 18.561916
+  },
+  {
+    "text": "dropped",
+    "start": 18.573791,
+    "end": 18.919041
+  },
+  {
+    "text": "activation",
+    "start": 18.930958,
+    "end": 19.538083
+  },
+  {
+    "text": "has",
+    "start": 19.55,
+    "end": 19.764291
+  },
+  {
+    "text": "a",
+    "start": 19.776208,
+    "end": 19.823833
+  },
+  {
+    "text": "zero",
+    "start": 19.835708,
+    "end": 20.180958
+  },
+  {
+    "text": "local",
+    "start": 20.192875,
+    "end": 20.526208
+  },
+  {
+    "text": "gradient",
+    "start": 20.538083,
+    "end": 21.038083
+  },
+  {
+    "text": "through",
+    "start": 21.05,
+    "end": 21.157125
+  },
+  {
+    "text": "this",
+    "start": 21.169041,
+    "end": 21.335707
+  },
+  {
+    "text": "operation",
+    "start": 21.347625,
+    "end": 21.95475
+  },
+  {
+    "text": "The",
+    "start": 22.3,
+    "end": 22.478583
+  },
+  {
+    "text": "rest",
+    "start": 22.490458,
+    "end": 22.728541
+  },
+  {
+    "text": "of",
+    "start": 22.740458,
+    "end": 22.811874
+  },
+  {
+    "text": "backpropagation",
+    "start": 22.823791,
+    "end": 23.788082
+  },
+  {
+    "text": "and",
+    "start": 23.811916,
+    "end": 23.990499
+  },
+  {
+    "text": "the",
+    "start": 24.002375,
+    "end": 24.1095
+  },
+  {
+    "text": "optimizer",
+    "start": 24.121416,
+    "end": 24.692832
+  },
+  {
+    "text": "continue",
+    "start": 24.70475,
+    "end": 25.121416
+  },
+  {
+    "text": "in",
+    "start": 25.133333,
+    "end": 25.204749
+  },
+  {
+    "text": "the",
+    "start": 25.216666,
+    "end": 25.264291
+  },
+  {
+    "text": "usual",
+    "start": 25.276208,
+    "end": 25.680958
+  },
+  {
+    "text": "way",
+    "start": 25.692875,
+    "end": 25.919083
+  }
+]

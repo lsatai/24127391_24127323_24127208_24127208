@@ -1,0 +1,1 @@
+{"tex": "\\min_{\\theta}\\;\\mathbb{E}_{(x,y)}\\,\\mathbb{E}_{\\mathbf{m}}\\!\\left[\\mathcal{L}\\!\\left(f_{\\theta,\\mathbf{m}}(x),y\\right)\\right]"}

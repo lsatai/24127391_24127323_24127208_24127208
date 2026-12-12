@@ -1,0 +1,327 @@
+[
+  {
+    "text": "Imagine",
+    "start": 0.1,
+    "end": 0.528583
+  },
+  {
+    "text": "training",
+    "start": 0.540458,
+    "end": 0.861874
+  },
+  {
+    "text": "a",
+    "start": 0.873791,
+    "end": 0.933332
+  },
+  {
+    "text": "team",
+    "start": 0.94525,
+    "end": 1.278583
+  },
+  {
+    "text": "but",
+    "start": 1.516666,
+    "end": 1.671416
+  },
+  {
+    "text": "randomly",
+    "start": 1.683333,
+    "end": 2.123791
+  },
+  {
+    "text": "asking",
+    "start": 2.135708,
+    "end": 2.516666
+  },
+  {
+    "text": "some",
+    "start": 2.528583,
+    "end": 2.683333
+  },
+  {
+    "text": "teammates",
+    "start": 2.69525,
+    "end": 3.135708
+  },
+  {
+    "text": "to",
+    "start": 3.147625,
+    "end": 3.230958
+  },
+  {
+    "text": "sit",
+    "start": 3.242875,
+    "end": 3.492875
+  },
+  {
+    "text": "out",
+    "start": 3.50475,
+    "end": 3.671416
+  },
+  {
+    "text": "at",
+    "start": 3.683333,
+    "end": 3.766666
+  },
+  {
+    "text": "every",
+    "start": 3.778583,
+    "end": 3.969041
+  },
+  {
+    "text": "practice",
+    "start": 3.980958,
+    "end": 4.623833
+  },
+  {
+    "text": "That",
+    "start": 4.966666,
+    "end": 5.192874
+  },
+  {
+    "text": "sounds",
+    "start": 5.20475,
+    "end": 5.430958
+  },
+  {
+    "text": "like",
+    "start": 5.442875,
+    "end": 5.55
+  },
+  {
+    "text": "a",
+    "start": 5.561916,
+    "end": 5.609541
+  },
+  {
+    "text": "terrible",
+    "start": 5.621416,
+    "end": 6.085707
+  },
+  {
+    "text": "way",
+    "start": 6.097625,
+    "end": 6.216666
+  },
+  {
+    "text": "to",
+    "start": 6.228583,
+    "end": 6.299999
+  },
+  {
+    "text": "get",
+    "start": 6.311916,
+    "end": 6.490499
+  },
+  {
+    "text": "better",
+    "start": 6.502375,
+    "end": 6.835708
+  },
+  {
+    "text": "Yet",
+    "start": 7.180958,
+    "end": 7.383333
+  },
+  {
+    "text": "a",
+    "start": 7.39525,
+    "end": 7.442875
+  },
+  {
+    "text": "similar",
+    "start": 7.45475,
+    "end": 7.847625
+  },
+  {
+    "text": "trick",
+    "start": 7.859541,
+    "end": 8.121457
+  },
+  {
+    "text": "can",
+    "start": 8.14525,
+    "end": 8.264291
+  },
+  {
+    "text": "help",
+    "start": 8.276208,
+    "end": 8.454791
+  },
+  {
+    "text": "a",
+    "start": 8.466666,
+    "end": 8.502374
+  },
+  {
+    "text": "neural",
+    "start": 8.514291,
+    "end": 8.847624
+  },
+  {
+    "text": "network",
+    "start": 8.859541,
+    "end": 9.276207
+  },
+  {
+    "text": "make",
+    "start": 9.347625,
+    "end": 9.538083
+  },
+  {
+    "text": "better",
+    "start": 9.55,
+    "end": 9.776208
+  },
+  {
+    "text": "predictions",
+    "start": 9.788083,
+    "end": 10.419041
+  },
+  {
+    "text": "It",
+    "start": 10.764291,
+    "end": 10.942874
+  },
+  {
+    "text": "is",
+    "start": 10.95475,
+    "end": 11.05
+  },
+  {
+    "text": "called",
+    "start": 11.061916,
+    "end": 11.311916
+  },
+  {
+    "text": "dropout",
+    "start": 11.323791,
+    "end": 11.883332
+  },
+  {
+    "text": "The",
+    "start": 12.228583,
+    "end": 12.419041
+  },
+  {
+    "text": "surprising",
+    "start": 12.430958,
+    "end": 12.966666
+  },
+  {
+    "text": "part",
+    "start": 12.978583,
+    "end": 13.299999
+  },
+  {
+    "text": "is",
+    "start": 13.323791,
+    "end": 13.419041
+  },
+  {
+    "text": "not",
+    "start": 13.430958,
+    "end": 13.728583
+  },
+  {
+    "text": "that",
+    "start": 13.740458,
+    "end": 13.835708
+  },
+  {
+    "text": "we",
+    "start": 13.847625,
+    "end": 13.930958
+  },
+  {
+    "text": "make",
+    "start": 13.942875,
+    "end": 14.157166
+  },
+  {
+    "text": "the",
+    "start": 14.169041,
+    "end": 14.240457
+  },
+  {
+    "text": "network",
+    "start": 14.252375,
+    "end": 14.633333
+  },
+  {
+    "text": "smaller",
+    "start": 14.64525,
+    "end": 15.109541
+  },
+  {
+    "text": "It",
+    "start": 15.45475,
+    "end": 15.621416
+  },
+  {
+    "text": "is",
+    "start": 15.633333,
+    "end": 15.728583
+  },
+  {
+    "text": "that",
+    "start": 15.740458,
+    "end": 15.835708
+  },
+  {
+    "text": "we",
+    "start": 15.847625,
+    "end": 15.95475
+  },
+  {
+    "text": "keep",
+    "start": 15.966666,
+    "end": 16.192874
+  },
+  {
+    "text": "changing",
+    "start": 16.20475,
+    "end": 16.585708
+  },
+  {
+    "text": "which",
+    "start": 16.597625,
+    "end": 16.7405
+  },
+  {
+    "text": "smaller",
+    "start": 16.752375,
+    "end": 17.20475
+  },
+  {
+    "text": "network",
+    "start": 17.216666,
+    "end": 17.657124
+  },
+  {
+    "text": "has",
+    "start": 17.669041,
+    "end": 17.871416
+  },
+  {
+    "text": "to",
+    "start": 17.883333,
+    "end": 17.966666
+  },
+  {
+    "text": "solve",
+    "start": 17.978583,
+    "end": 18.264291
+  },
+  {
+    "text": "the",
+    "start": 18.276208,
+    "end": 18.335749
+  },
+  {
+    "text": "problem",
+    "start": 18.347625,
+    "end": 18.764291
+  }
+]

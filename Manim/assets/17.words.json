@@ -1,0 +1,347 @@
+[
+  {
+    "text": "A",
+    "start": 0.1,
+    "end": 0.266666
+  },
+  {
+    "text": "quick",
+    "start": 0.278583,
+    "end": 0.480958
+  },
+  {
+    "text": "check",
+    "start": 0.492875,
+    "end": 0.85
+  },
+  {
+    "text": "A",
+    "start": 1.192875,
+    "end": 1.323833
+  },
+  {
+    "text": "neuron",
+    "start": 1.335708,
+    "end": 1.657124
+  },
+  {
+    "text": "outputs",
+    "start": 1.669041,
+    "end": 2.049999
+  },
+  {
+    "text": "six",
+    "start": 2.061916,
+    "end": 2.419041
+  },
+  {
+    "text": "and",
+    "start": 2.621416,
+    "end": 2.740457
+  },
+  {
+    "text": "its",
+    "start": 2.752375,
+    "end": 2.871416
+  },
+  {
+    "text": "keep",
+    "start": 2.883333,
+    "end": 3.097624
+  },
+  {
+    "text": "probability",
+    "start": 3.109541,
+    "end": 3.811916
+  },
+  {
+    "text": "is",
+    "start": 3.823791,
+    "end": 3.930916
+  },
+  {
+    "text": "one",
+    "start": 3.942875,
+    "end": 4.08575
+  },
+  {
+    "text": "half",
+    "start": 4.097625,
+    "end": 4.4905
+  },
+  {
+    "text": "With",
+    "start": 4.835708,
+    "end": 5.038083
+  },
+  {
+    "text": "inverted",
+    "start": 5.05,
+    "end": 5.407125
+  },
+  {
+    "text": "dropout",
+    "start": 5.419041,
+    "end": 5.966666
+  },
+  {
+    "text": "what",
+    "start": 6.311916,
+    "end": 6.466666
+  },
+  {
+    "text": "values",
+    "start": 6.478583,
+    "end": 6.930958
+  },
+  {
+    "text": "can",
+    "start": 6.942875,
+    "end": 7.109541
+  },
+  {
+    "text": "leave",
+    "start": 7.121416,
+    "end": 7.288082
+  },
+  {
+    "text": "the",
+    "start": 7.3,
+    "end": 7.347625
+  },
+  {
+    "text": "dropout",
+    "start": 7.359541,
+    "end": 7.871457
+  },
+  {
+    "text": "layer",
+    "start": 7.883333,
+    "end": 8.192874
+  },
+  {
+    "text": "during",
+    "start": 8.20475,
+    "end": 8.419041
+  },
+  {
+    "text": "training",
+    "start": 8.430958,
+    "end": 8.859541
+  },
+  {
+    "text": "Pause",
+    "start": 9.20475,
+    "end": 9.55
+  },
+  {
+    "text": "if",
+    "start": 9.561916,
+    "end": 9.633332
+  },
+  {
+    "text": "you",
+    "start": 9.64525,
+    "end": 9.716666
+  },
+  {
+    "text": "want",
+    "start": 9.728583,
+    "end": 9.847624
+  },
+  {
+    "text": "to",
+    "start": 9.859541,
+    "end": 9.907166
+  },
+  {
+    "text": "think",
+    "start": 9.919041,
+    "end": 10.311916
+  },
+  {
+    "text": "The",
+    "start": 10.657125,
+    "end": 10.835708
+  },
+  {
+    "text": "answer",
+    "start": 10.847625,
+    "end": 11.192875
+  },
+  {
+    "text": "is",
+    "start": 11.20475,
+    "end": 11.335708
+  },
+  {
+    "text": "zero",
+    "start": 11.347625,
+    "end": 11.8
+  },
+  {
+    "text": "or",
+    "start": 11.883333,
+    "end": 12.014291
+  },
+  {
+    "text": "twelve",
+    "start": 12.026208,
+    "end": 12.454791
+  },
+  {
+    "text": "each",
+    "start": 12.8,
+    "end": 12.919041
+  },
+  {
+    "text": "with",
+    "start": 12.930958,
+    "end": 13.049999
+  },
+  {
+    "text": "probability",
+    "start": 13.061916,
+    "end": 13.680957
+  },
+  {
+    "text": "one",
+    "start": 13.692875,
+    "end": 13.871458
+  },
+  {
+    "text": "half",
+    "start": 13.883333,
+    "end": 14.240458
+  },
+  {
+    "text": "Their",
+    "start": 14.585708,
+    "end": 14.811916
+  },
+  {
+    "text": "average",
+    "start": 14.823791,
+    "end": 15.145207
+  },
+  {
+    "text": "is",
+    "start": 15.157125,
+    "end": 15.252375
+  },
+  {
+    "text": "six",
+    "start": 15.264291,
+    "end": 15.776207
+  },
+  {
+    "text": "During",
+    "start": 16.121416,
+    "end": 16.502374
+  },
+  {
+    "text": "normal",
+    "start": 16.514291,
+    "end": 16.811916
+  },
+  {
+    "text": "evaluation",
+    "start": 16.823791,
+    "end": 17.490457
+  },
+  {
+    "text": "the",
+    "start": 17.502375,
+    "end": 17.573791
+  },
+  {
+    "text": "answer",
+    "start": 17.585708,
+    "end": 17.978583
+  },
+  {
+    "text": "is",
+    "start": 17.990458,
+    "end": 18.109499
+  },
+  {
+    "text": "simply",
+    "start": 18.121416,
+    "end": 18.442832
+  },
+  {
+    "text": "six",
+    "start": 18.45475,
+    "end": 18.95475
+  },
+  {
+    "text": "Keeping",
+    "start": 19.3,
+    "end": 19.657125
+  },
+  {
+    "text": "this",
+    "start": 19.669041,
+    "end": 19.811916
+  },
+  {
+    "text": "little",
+    "start": 19.823791,
+    "end": 20.061874
+  },
+  {
+    "text": "example",
+    "start": 20.073791,
+    "end": 20.514249
+  },
+  {
+    "text": "in",
+    "start": 20.526208,
+    "end": 20.597624
+  },
+  {
+    "text": "mind",
+    "start": 20.609541,
+    "end": 20.954791
+  },
+  {
+    "text": "makes",
+    "start": 20.966666,
+    "end": 21.192874
+  },
+  {
+    "text": "the",
+    "start": 21.20475,
+    "end": 21.3
+  },
+  {
+    "text": "scaling",
+    "start": 21.311916,
+    "end": 21.764291
+  },
+  {
+    "text": "rule",
+    "start": 21.776208,
+    "end": 21.990499
+  },
+  {
+    "text": "much",
+    "start": 22.002375,
+    "end": 22.264291
+  },
+  {
+    "text": "easier",
+    "start": 22.383333,
+    "end": 22.764291
+  },
+  {
+    "text": "to",
+    "start": 22.776208,
+    "end": 22.859541
+  },
+  {
+    "text": "remember",
+    "start": 22.871416,
+    "end": 23.323791
+  }
+]

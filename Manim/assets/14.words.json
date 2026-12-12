@@ -1,0 +1,372 @@
+[
+  {
+    "text": "The",
+    "start": 0.1,
+    "end": 0.266666
+  },
+  {
+    "text": "amount",
+    "start": 0.278583,
+    "end": 0.564291
+  },
+  {
+    "text": "of",
+    "start": 0.576208,
+    "end": 0.635749
+  },
+  {
+    "text": "dropout",
+    "start": 0.647625,
+    "end": 1.111916
+  },
+  {
+    "text": "is",
+    "start": 1.123791,
+    "end": 1.242832
+  },
+  {
+    "text": "a",
+    "start": 1.25475,
+    "end": 1.302375
+  },
+  {
+    "text": "tuning",
+    "start": 1.314291,
+    "end": 1.611916
+  },
+  {
+    "text": "choice",
+    "start": 1.623791,
+    "end": 2.147582
+  },
+  {
+    "text": "Keep",
+    "start": 2.490458,
+    "end": 2.764249
+  },
+  {
+    "text": "almost",
+    "start": 2.776208,
+    "end": 3.109541
+  },
+  {
+    "text": "everything",
+    "start": 3.216666,
+    "end": 3.716666
+  },
+  {
+    "text": "and",
+    "start": 3.859541,
+    "end": 3.919082
+  },
+  {
+    "text": "the",
+    "start": 3.930958,
+    "end": 4.014291
+  },
+  {
+    "text": "perturbation",
+    "start": 4.026208,
+    "end": 4.645249
+  },
+  {
+    "text": "may",
+    "start": 4.657125,
+    "end": 4.823791
+  },
+  {
+    "text": "be",
+    "start": 4.835708,
+    "end": 4.990458
+  },
+  {
+    "text": "too",
+    "start": 5.002375,
+    "end": 5.228583
+  },
+  {
+    "text": "weak",
+    "start": 5.240458,
+    "end": 5.561874
+  },
+  {
+    "text": "Keep",
+    "start": 5.907125,
+    "end": 6.145208
+  },
+  {
+    "text": "very",
+    "start": 6.157125,
+    "end": 6.395208
+  },
+  {
+    "text": "little",
+    "start": 6.407125,
+    "end": 6.669041
+  },
+  {
+    "text": "and",
+    "start": 6.95475,
+    "end": 6.990458
+  },
+  {
+    "text": "the",
+    "start": 7.002375,
+    "end": 7.061916
+  },
+  {
+    "text": "network",
+    "start": 7.073791,
+    "end": 7.466666
+  },
+  {
+    "text": "may",
+    "start": 7.478583,
+    "end": 7.609541
+  },
+  {
+    "text": "struggle",
+    "start": 7.621416,
+    "end": 8.002374
+  },
+  {
+    "text": "to",
+    "start": 8.014291,
+    "end": 8.085707
+  },
+  {
+    "text": "learn",
+    "start": 8.097625,
+    "end": 8.3
+  },
+  {
+    "text": "at",
+    "start": 8.311916,
+    "end": 8.383332
+  },
+  {
+    "text": "all",
+    "start": 8.39525,
+    "end": 8.669041
+  },
+  {
+    "text": "The",
+    "start": 9.014291,
+    "end": 9.180957
+  },
+  {
+    "text": "paper",
+    "start": 9.192875,
+    "end": 9.55
+  },
+  {
+    "text": "often",
+    "start": 9.561916,
+    "end": 9.871457
+  },
+  {
+    "text": "uses",
+    "start": 9.883333,
+    "end": 10.192874
+  },
+  {
+    "text": "a",
+    "start": 10.20475,
+    "end": 10.264291
+  },
+  {
+    "text": "keep",
+    "start": 10.276208,
+    "end": 10.526208
+  },
+  {
+    "text": "probability",
+    "start": 10.538083,
+    "end": 11.252374
+  },
+  {
+    "text": "of",
+    "start": 11.264291,
+    "end": 11.359541
+  },
+  {
+    "text": "one",
+    "start": 11.371416,
+    "end": 11.514291
+  },
+  {
+    "text": "half",
+    "start": 11.526208,
+    "end": 11.811916
+  },
+  {
+    "text": "in",
+    "start": 11.823791,
+    "end": 11.895207
+  },
+  {
+    "text": "hidden",
+    "start": 11.907125,
+    "end": 12.192833
+  },
+  {
+    "text": "layers",
+    "start": 12.20475,
+    "end": 12.621416
+  },
+  {
+    "text": "and",
+    "start": 12.811916,
+    "end": 12.930957
+  },
+  {
+    "text": "about",
+    "start": 12.942875,
+    "end": 13.169083
+  },
+  {
+    "text": "zero",
+    "start": 13.180958,
+    "end": 13.514291
+  },
+  {
+    "text": "point",
+    "start": 13.526208,
+    "end": 13.859541
+  },
+  {
+    "text": "eight",
+    "start": 13.871416,
+    "end": 14.014291
+  },
+  {
+    "text": "at",
+    "start": 14.026208,
+    "end": 14.097624
+  },
+  {
+    "text": "the",
+    "start": 14.109541,
+    "end": 14.192874
+  },
+  {
+    "text": "input",
+    "start": 14.20475,
+    "end": 14.645208
+  },
+  {
+    "text": "Those",
+    "start": 14.990458,
+    "end": 15.228541
+  },
+  {
+    "text": "are",
+    "start": 15.240458,
+    "end": 15.311874
+  },
+  {
+    "text": "useful",
+    "start": 15.323791,
+    "end": 15.669041
+  },
+  {
+    "text": "starting",
+    "start": 15.680958,
+    "end": 16.002374
+  },
+  {
+    "text": "points",
+    "start": 16.014291,
+    "end": 16.490499
+  },
+  {
+    "text": "not",
+    "start": 16.680958,
+    "end": 16.859541
+  },
+  {
+    "text": "universal",
+    "start": 16.871416,
+    "end": 17.383332
+  },
+  {
+    "text": "optima",
+    "start": 17.39525,
+    "end": 17.823833
+  },
+  {
+    "text": "Choose",
+    "start": 18.169041,
+    "end": 18.585707
+  },
+  {
+    "text": "using",
+    "start": 18.597625,
+    "end": 18.847625
+  },
+  {
+    "text": "validation",
+    "start": 18.859541,
+    "end": 19.442874
+  },
+  {
+    "text": "data",
+    "start": 19.45475,
+    "end": 19.764291
+  },
+  {
+    "text": "Do",
+    "start": 20.109541,
+    "end": 20.264291
+  },
+  {
+    "text": "not",
+    "start": 20.276208,
+    "end": 20.442874
+  },
+  {
+    "text": "repeatedly",
+    "start": 20.45475,
+    "end": 20.966666
+  },
+  {
+    "text": "tune",
+    "start": 20.978583,
+    "end": 21.228583
+  },
+  {
+    "text": "the",
+    "start": 21.240458,
+    "end": 21.311874
+  },
+  {
+    "text": "setting",
+    "start": 21.323791,
+    "end": 21.669041
+  },
+  {
+    "text": "against",
+    "start": 21.680958,
+    "end": 21.978583
+  },
+  {
+    "text": "your",
+    "start": 21.990458,
+    "end": 22.073791
+  },
+  {
+    "text": "final",
+    "start": 22.085708,
+    "end": 22.371416
+  },
+  {
+    "text": "test",
+    "start": 22.383333,
+    "end": 22.645249
+  },
+  {
+    "text": "set",
+    "start": 22.657125,
+    "end": 22.930916
+  }
+]

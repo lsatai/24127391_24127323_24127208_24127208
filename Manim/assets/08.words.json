@@ -1,0 +1,357 @@
+[
+  {
+    "text": "Ordinary",
+    "start": 0.1,
+    "end": 0.564291
+  },
+  {
+    "text": "training",
+    "start": 0.576208,
+    "end": 0.957166
+  },
+  {
+    "text": "minimizes",
+    "start": 0.969041,
+    "end": 1.540457
+  },
+  {
+    "text": "prediction",
+    "start": 1.552375,
+    "end": 2.052375
+  },
+  {
+    "text": "loss",
+    "start": 2.064291,
+    "end": 2.349999
+  },
+  {
+    "text": "on",
+    "start": 2.361916,
+    "end": 2.445249
+  },
+  {
+    "text": "the",
+    "start": 2.457125,
+    "end": 2.516666
+  },
+  {
+    "text": "training",
+    "start": 2.528583,
+    "end": 2.885708
+  },
+  {
+    "text": "data",
+    "start": 2.897625,
+    "end": 3.19525
+  },
+  {
+    "text": "Dropout",
+    "start": 3.538083,
+    "end": 4.109499
+  },
+  {
+    "text": "adds",
+    "start": 4.133333,
+    "end": 4.252374
+  },
+  {
+    "text": "another",
+    "start": 4.264291,
+    "end": 4.585707
+  },
+  {
+    "text": "source",
+    "start": 4.597625,
+    "end": 4.919041
+  },
+  {
+    "text": "of",
+    "start": 4.930958,
+    "end": 4.990499
+  },
+  {
+    "text": "randomness",
+    "start": 5.002375,
+    "end": 5.64525
+  },
+  {
+    "text": "the",
+    "start": 5.883333,
+    "end": 5.954749
+  },
+  {
+    "text": "mask",
+    "start": 5.966666,
+    "end": 6.383332
+  },
+  {
+    "text": "We",
+    "start": 6.728583,
+    "end": 6.895249
+  },
+  {
+    "text": "now",
+    "start": 6.907125,
+    "end": 7.05
+  },
+  {
+    "text": "train",
+    "start": 7.061916,
+    "end": 7.347624
+  },
+  {
+    "text": "to",
+    "start": 7.359541,
+    "end": 7.442874
+  },
+  {
+    "text": "reduce",
+    "start": 7.45475,
+    "end": 7.788083
+  },
+  {
+    "text": "loss",
+    "start": 7.8,
+    "end": 8.109541
+  },
+  {
+    "text": "across",
+    "start": 8.121416,
+    "end": 8.430957
+  },
+  {
+    "text": "examples",
+    "start": 8.442875,
+    "end": 9.038125
+  },
+  {
+    "text": "and",
+    "start": 9.073791,
+    "end": 9.204749
+  },
+  {
+    "text": "across",
+    "start": 9.216666,
+    "end": 9.549999
+  },
+  {
+    "text": "possible",
+    "start": 9.561916,
+    "end": 10.049999
+  },
+  {
+    "text": "masks",
+    "start": 10.061916,
+    "end": 10.585707
+  },
+  {
+    "text": "Each",
+    "start": 10.930958,
+    "end": 11.204749
+  },
+  {
+    "text": "step",
+    "start": 11.216666,
+    "end": 11.502374
+  },
+  {
+    "text": "uses",
+    "start": 11.514291,
+    "end": 11.776207
+  },
+  {
+    "text": "a",
+    "start": 11.788083,
+    "end": 11.847624
+  },
+  {
+    "text": "sampled",
+    "start": 11.859541,
+    "end": 12.311916
+  },
+  {
+    "text": "network",
+    "start": 12.323791,
+    "end": 12.740457
+  },
+  {
+    "text": "to",
+    "start": 12.752375,
+    "end": 12.823791
+  },
+  {
+    "text": "estimate",
+    "start": 12.835708,
+    "end": 13.264291
+  },
+  {
+    "text": "a",
+    "start": 13.276208,
+    "end": 13.323833
+  },
+  {
+    "text": "gradient",
+    "start": 13.335708,
+    "end": 13.859499
+  },
+  {
+    "text": "of",
+    "start": 13.871416,
+    "end": 13.966666
+  },
+  {
+    "text": "that",
+    "start": 13.978583,
+    "end": 14.085708
+  },
+  {
+    "text": "expected",
+    "start": 14.097625,
+    "end": 14.633333
+  },
+  {
+    "text": "objective",
+    "start": 14.64525,
+    "end": 15.180958
+  },
+  {
+    "text": "It",
+    "start": 15.526208,
+    "end": 15.704791
+  },
+  {
+    "text": "is",
+    "start": 15.716666,
+    "end": 15.799999
+  },
+  {
+    "text": "a",
+    "start": 15.811916,
+    "end": 15.859541
+  },
+  {
+    "text": "regularizer",
+    "start": 15.871416,
+    "end": 16.669041
+  },
+  {
+    "text": "because",
+    "start": 16.680958,
+    "end": 16.942874
+  },
+  {
+    "text": "a",
+    "start": 16.95475,
+    "end": 17.014291
+  },
+  {
+    "text": "solution",
+    "start": 17.026208,
+    "end": 17.526208
+  },
+  {
+    "text": "must",
+    "start": 17.55,
+    "end": 17.811916
+  },
+  {
+    "text": "perform",
+    "start": 17.823791,
+    "end": 18.252374
+  },
+  {
+    "text": "under",
+    "start": 18.264291,
+    "end": 18.466666
+  },
+  {
+    "text": "these",
+    "start": 18.478583,
+    "end": 18.645249
+  },
+  {
+    "text": "perturbations",
+    "start": 18.657125,
+    "end": 19.442833
+  },
+  {
+    "text": "We",
+    "start": 19.788083,
+    "end": 19.966666
+  },
+  {
+    "text": "still",
+    "start": 19.978583,
+    "end": 20.216666
+  },
+  {
+    "text": "use",
+    "start": 20.228583,
+    "end": 20.395249
+  },
+  {
+    "text": "the",
+    "start": 20.407125,
+    "end": 20.502375
+  },
+  {
+    "text": "same",
+    "start": 20.514291,
+    "end": 20.811916
+  },
+  {
+    "text": "ingredients",
+    "start": 20.823791,
+    "end": 21.442832
+  },
+  {
+    "text": "from",
+    "start": 21.45475,
+    "end": 21.6095
+  },
+  {
+    "text": "introductory",
+    "start": 21.657125,
+    "end": 22.228541
+  },
+  {
+    "text": "machine",
+    "start": 22.240458,
+    "end": 22.597583
+  },
+  {
+    "text": "learning",
+    "start": 22.609541,
+    "end": 22.942874
+  },
+  {
+    "text": "a",
+    "start": 23.264291,
+    "end": 23.288082
+  },
+  {
+    "text": "loss",
+    "start": 23.3,
+    "end": 23.871416
+  },
+  {
+    "text": "gradients",
+    "start": 24.085708,
+    "end": 24.645249
+  },
+  {
+    "text": "and",
+    "start": 24.919041,
+    "end": 25.014291
+  },
+  {
+    "text": "parameter",
+    "start": 25.026208,
+    "end": 25.514291
+  },
+  {
+    "text": "updates",
+    "start": 25.526208,
+    "end": 26.038124
+  }
+]

@@ -1,0 +1,362 @@
+[
+  {
+    "text": "Here",
+    "start": 0.1,
+    "end": 0.290458
+  },
+  {
+    "text": "is",
+    "start": 0.302375,
+    "end": 0.373791
+  },
+  {
+    "text": "the",
+    "start": 0.385708,
+    "end": 0.469041
+  },
+  {
+    "text": "intuition",
+    "start": 0.480958,
+    "end": 0.980958
+  },
+  {
+    "text": "If",
+    "start": 1.323791,
+    "end": 1.502374
+  },
+  {
+    "text": "the",
+    "start": 1.514291,
+    "end": 1.597624
+  },
+  {
+    "text": "same",
+    "start": 1.609541,
+    "end": 1.883332
+  },
+  {
+    "text": "teammates",
+    "start": 1.89525,
+    "end": 2.288125
+  },
+  {
+    "text": "are",
+    "start": 2.3,
+    "end": 2.419041
+  },
+  {
+    "text": "always",
+    "start": 2.442875,
+    "end": 2.811916
+  },
+  {
+    "text": "available",
+    "start": 2.823791,
+    "end": 3.276166
+  },
+  {
+    "text": "one",
+    "start": 3.561916,
+    "end": 3.728582
+  },
+  {
+    "text": "player",
+    "start": 3.740458,
+    "end": 4.049999
+  },
+  {
+    "text": "can",
+    "start": 4.061916,
+    "end": 4.192874
+  },
+  {
+    "text": "depend",
+    "start": 4.20475,
+    "end": 4.514291
+  },
+  {
+    "text": "on",
+    "start": 4.526208,
+    "end": 4.597624
+  },
+  {
+    "text": "another",
+    "start": 4.609541,
+    "end": 4.954791
+  },
+  {
+    "text": "to",
+    "start": 4.966666,
+    "end": 5.049999
+  },
+  {
+    "text": "fix",
+    "start": 5.061916,
+    "end": 5.371457
+  },
+  {
+    "text": "every",
+    "start": 5.407125,
+    "end": 5.585708
+  },
+  {
+    "text": "mistake",
+    "start": 5.597625,
+    "end": 6.109541
+  },
+  {
+    "text": "Change",
+    "start": 6.45475,
+    "end": 6.823791
+  },
+  {
+    "text": "the",
+    "start": 6.835708,
+    "end": 6.919041
+  },
+  {
+    "text": "lineup",
+    "start": 6.930958,
+    "end": 7.335708
+  },
+  {
+    "text": "at",
+    "start": 7.347625,
+    "end": 7.430958
+  },
+  {
+    "text": "practice",
+    "start": 7.442875,
+    "end": 8.05
+  },
+  {
+    "text": "and",
+    "start": 8.252375,
+    "end": 8.347625
+  },
+  {
+    "text": "that",
+    "start": 8.359541,
+    "end": 8.478582
+  },
+  {
+    "text": "dependence",
+    "start": 8.490458,
+    "end": 8.942833
+  },
+  {
+    "text": "becomes",
+    "start": 8.95475,
+    "end": 9.383333
+  },
+  {
+    "text": "unreliable",
+    "start": 9.39525,
+    "end": 10.038125
+  },
+  {
+    "text": "Each",
+    "start": 10.383333,
+    "end": 10.657124
+  },
+  {
+    "text": "player",
+    "start": 10.669041,
+    "end": 10.954749
+  },
+  {
+    "text": "has",
+    "start": 10.966666,
+    "end": 11.169041
+  },
+  {
+    "text": "to",
+    "start": 11.180958,
+    "end": 11.264291
+  },
+  {
+    "text": "contribute",
+    "start": 11.276208,
+    "end": 11.776208
+  },
+  {
+    "text": "in",
+    "start": 11.788083,
+    "end": 11.895208
+  },
+  {
+    "text": "several",
+    "start": 11.907125,
+    "end": 12.3595
+  },
+  {
+    "text": "different",
+    "start": 12.371416,
+    "end": 12.657124
+  },
+  {
+    "text": "combinations",
+    "start": 12.669041,
+    "end": 13.466666
+  },
+  {
+    "text": "Dropout",
+    "start": 13.811916,
+    "end": 14.299999
+  },
+  {
+    "text": "applies",
+    "start": 14.311916,
+    "end": 14.716666
+  },
+  {
+    "text": "that",
+    "start": 14.728583,
+    "end": 14.847624
+  },
+  {
+    "text": "pressure",
+    "start": 14.859541,
+    "end": 15.228582
+  },
+  {
+    "text": "to",
+    "start": 15.240458,
+    "end": 15.299999
+  },
+  {
+    "text": "neurons",
+    "start": 15.311916,
+    "end": 15.859541
+  },
+  {
+    "text": "It",
+    "start": 16.20475,
+    "end": 16.371416
+  },
+  {
+    "text": "encourages",
+    "start": 16.383333,
+    "end": 16.942874
+  },
+  {
+    "text": "useful",
+    "start": 16.95475,
+    "end": 17.311875
+  },
+  {
+    "text": "features",
+    "start": 17.323791,
+    "end": 17.776166
+  },
+  {
+    "text": "that",
+    "start": 17.788083,
+    "end": 17.930958
+  },
+  {
+    "text": "work",
+    "start": 17.942875,
+    "end": 18.180958
+  },
+  {
+    "text": "with",
+    "start": 18.192875,
+    "end": 18.311916
+  },
+  {
+    "text": "many",
+    "start": 18.323791,
+    "end": 18.716666
+  },
+  {
+    "text": "partners",
+    "start": 18.728583,
+    "end": 19.323833
+  },
+  {
+    "text": "This",
+    "start": 19.669041,
+    "end": 19.907124
+  },
+  {
+    "text": "is",
+    "start": 19.919041,
+    "end": 20.014291
+  },
+  {
+    "text": "an",
+    "start": 20.026208,
+    "end": 20.109541
+  },
+  {
+    "text": "intuition",
+    "start": 20.121416,
+    "end": 20.633332
+  },
+  {
+    "text": "for",
+    "start": 20.64525,
+    "end": 20.764291
+  },
+  {
+    "text": "the",
+    "start": 20.776208,
+    "end": 20.835749
+  },
+  {
+    "text": "method",
+    "start": 20.847625,
+    "end": 21.264291
+  },
+  {
+    "text": "rather",
+    "start": 21.621416,
+    "end": 21.871416
+  },
+  {
+    "text": "than",
+    "start": 21.883333,
+    "end": 21.990458
+  },
+  {
+    "text": "a",
+    "start": 22.002375,
+    "end": 22.073791
+  },
+  {
+    "text": "guarantee",
+    "start": 22.085708,
+    "end": 22.633333
+  },
+  {
+    "text": "that",
+    "start": 22.64525,
+    "end": 22.823833
+  },
+  {
+    "text": "every",
+    "start": 22.930958,
+    "end": 23.157166
+  },
+  {
+    "text": "neuron",
+    "start": 23.169041,
+    "end": 23.561916
+  },
+  {
+    "text": "becomes",
+    "start": 23.573791,
+    "end": 24.026166
+  },
+  {
+    "text": "independently",
+    "start": 24.05,
+    "end": 24.64525
+  },
+  {
+    "text": "meaningful",
+    "start": 24.657125,
+    "end": 25.216666
+  }
+]

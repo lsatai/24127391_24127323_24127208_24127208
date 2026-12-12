@@ -1,0 +1,372 @@
+[
+  {
+    "text": "Two",
+    "start": 0.1,
+    "end": 0.326208
+  },
+  {
+    "text": "strengths",
+    "start": 0.338083,
+    "end": 0.778541
+  },
+  {
+    "text": "are",
+    "start": 0.790458,
+    "end": 0.897583
+  },
+  {
+    "text": "its",
+    "start": 0.909541,
+    "end": 1.028582
+  },
+  {
+    "text": "simple",
+    "start": 1.040458,
+    "end": 1.349999
+  },
+  {
+    "text": "training",
+    "start": 1.361916,
+    "end": 1.754791
+  },
+  {
+    "text": "rule",
+    "start": 1.766666,
+    "end": 1.957124
+  },
+  {
+    "text": "and",
+    "start": 1.969041,
+    "end": 2.016666
+  },
+  {
+    "text": "its",
+    "start": 2.028583,
+    "end": 2.159541
+  },
+  {
+    "text": "cheap",
+    "start": 2.171416,
+    "end": 2.504749
+  },
+  {
+    "text": "single-network",
+    "start": 2.897625,
+    "end": 3.588083
+  },
+  {
+    "text": "prediction",
+    "start": 3.6,
+    "end": 4.052375
+  },
+  {
+    "text": "step",
+    "start": 4.064291,
+    "end": 4.373832
+  },
+  {
+    "text": "But",
+    "start": 4.716666,
+    "end": 4.883332
+  },
+  {
+    "text": "the",
+    "start": 4.89525,
+    "end": 4.978583
+  },
+  {
+    "text": "paper",
+    "start": 4.990458,
+    "end": 5.359499
+  },
+  {
+    "text": "also",
+    "start": 5.371416,
+    "end": 5.680957
+  },
+  {
+    "text": "reports",
+    "start": 5.692875,
+    "end": 6.073833
+  },
+  {
+    "text": "that",
+    "start": 6.085708,
+    "end": 6.216666
+  },
+  {
+    "text": "training",
+    "start": 6.228583,
+    "end": 6.633333
+  },
+  {
+    "text": "typically",
+    "start": 6.64525,
+    "end": 7.026208
+  },
+  {
+    "text": "takes",
+    "start": 7.038083,
+    "end": 7.359499
+  },
+  {
+    "text": "two",
+    "start": 7.371416,
+    "end": 7.597624
+  },
+  {
+    "text": "to",
+    "start": 7.609541,
+    "end": 7.680957
+  },
+  {
+    "text": "three",
+    "start": 7.692875,
+    "end": 7.966666
+  },
+  {
+    "text": "times",
+    "start": 7.978583,
+    "end": 8.335708
+  },
+  {
+    "text": "longer",
+    "start": 8.347625,
+    "end": 8.716666
+  },
+  {
+    "text": "for",
+    "start": 8.728583,
+    "end": 8.835708
+  },
+  {
+    "text": "the",
+    "start": 8.847625,
+    "end": 8.907166
+  },
+  {
+    "text": "same",
+    "start": 8.919041,
+    "end": 9.216666
+  },
+  {
+    "text": "architecture",
+    "start": 9.228583,
+    "end": 9.871458
+  },
+  {
+    "text": "because",
+    "start": 10.192875,
+    "end": 10.478583
+  },
+  {
+    "text": "updates",
+    "start": 10.490458,
+    "end": 10.835708
+  },
+  {
+    "text": "are",
+    "start": 10.847625,
+    "end": 10.942875
+  },
+  {
+    "text": "noisy",
+    "start": 10.95475,
+    "end": 11.395208
+  },
+  {
+    "text": "That",
+    "start": 11.740458,
+    "end": 11.942833
+  },
+  {
+    "text": "is",
+    "start": 11.95475,
+    "end": 12.038083
+  },
+  {
+    "text": "a",
+    "start": 12.05,
+    "end": 12.085708
+  },
+  {
+    "text": "historical",
+    "start": 12.097625,
+    "end": 12.764291
+  },
+  {
+    "text": "observation",
+    "start": 12.776208,
+    "end": 13.442874
+  },
+  {
+    "text": "from",
+    "start": 13.45475,
+    "end": 13.597625
+  },
+  {
+    "text": "their",
+    "start": 13.609541,
+    "end": 13.740499
+  },
+  {
+    "text": "experiments",
+    "start": 13.752375,
+    "end": 14.466666
+  },
+  {
+    "text": "not",
+    "start": 14.716666,
+    "end": 14.871416
+  },
+  {
+    "text": "a",
+    "start": 14.883333,
+    "end": 14.907124
+  },
+  {
+    "text": "universal",
+    "start": 14.919041,
+    "end": 15.502374
+  },
+  {
+    "text": "timing",
+    "start": 15.514291,
+    "end": 15.895249
+  },
+  {
+    "text": "law",
+    "start": 15.907125,
+    "end": 16.145208
+  },
+  {
+    "text": "Too",
+    "start": 16.490458,
+    "end": 16.704749
+  },
+  {
+    "text": "much",
+    "start": 16.716666,
+    "end": 16.966666
+  },
+  {
+    "text": "dropout",
+    "start": 16.978583,
+    "end": 17.502374
+  },
+  {
+    "text": "can",
+    "start": 17.514291,
+    "end": 17.657166
+  },
+  {
+    "text": "cause",
+    "start": 17.669041,
+    "end": 17.942832
+  },
+  {
+    "text": "underfitting",
+    "start": 17.95475,
+    "end": 18.45475
+  },
+  {
+    "text": "A",
+    "start": 18.8,
+    "end": 18.95475
+  },
+  {
+    "text": "useful",
+    "start": 18.966666,
+    "end": 19.311916
+  },
+  {
+    "text": "follow-up",
+    "start": 19.323791,
+    "end": 19.835707
+  },
+  {
+    "text": "experiment",
+    "start": 19.847625,
+    "end": 20.407166
+  },
+  {
+    "text": "varies",
+    "start": 20.419041,
+    "end": 20.728582
+  },
+  {
+    "text": "keep",
+    "start": 20.740458,
+    "end": 20.954749
+  },
+  {
+    "text": "probability",
+    "start": 20.966666,
+    "end": 21.704749
+  },
+  {
+    "text": "and",
+    "start": 21.716666,
+    "end": 21.799999
+  },
+  {
+    "text": "measures",
+    "start": 21.811916,
+    "end": 22.228582
+  },
+  {
+    "text": "validation",
+    "start": 22.240458,
+    "end": 22.895208
+  },
+  {
+    "text": "error",
+    "start": 22.907125,
+    "end": 23.157125
+  },
+  {
+    "text": "alongside",
+    "start": 23.169041,
+    "end": 23.799999
+  },
+  {
+    "text": "training",
+    "start": 23.811916,
+    "end": 24.157166
+  },
+  {
+    "text": "time",
+    "start": 24.169041,
+    "end": 24.454749
+  },
+  {
+    "text": "while",
+    "start": 24.776208,
+    "end": 24.907166
+  },
+  {
+    "text": "holding",
+    "start": 24.919041,
+    "end": 25.169041
+  },
+  {
+    "text": "the",
+    "start": 25.180958,
+    "end": 25.288083
+  },
+  {
+    "text": "other",
+    "start": 25.3,
+    "end": 25.514291
+  },
+  {
+    "text": "choices",
+    "start": 25.526208,
+    "end": 25.954791
+  },
+  {
+    "text": "fixed",
+    "start": 25.966666,
+    "end": 26.371416
+  }
+]

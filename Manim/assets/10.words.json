@@ -1,0 +1,372 @@
+[
+  {
+    "text": "At",
+    "start": 0.1,
+    "end": 0.278583
+  },
+  {
+    "text": "prediction",
+    "start": 0.290458,
+    "end": 0.707124
+  },
+  {
+    "text": "time",
+    "start": 0.719041,
+    "end": 1.052374
+  },
+  {
+    "text": "the",
+    "start": 1.230958,
+    "end": 1.326208
+  },
+  {
+    "text": "paper",
+    "start": 1.338083,
+    "end": 1.719041
+  },
+  {
+    "text": "uses",
+    "start": 1.730958,
+    "end": 2.040499
+  },
+  {
+    "text": "the",
+    "start": 2.052375,
+    "end": 2.135708
+  },
+  {
+    "text": "full",
+    "start": 2.147625,
+    "end": 2.44525
+  },
+  {
+    "text": "network",
+    "start": 2.457125,
+    "end": 2.957125
+  },
+  {
+    "text": "But",
+    "start": 3.3,
+    "end": 3.478583
+  },
+  {
+    "text": "simply",
+    "start": 3.490458,
+    "end": 3.859499
+  },
+  {
+    "text": "turning",
+    "start": 3.871416,
+    "end": 4.216666
+  },
+  {
+    "text": "every",
+    "start": 4.228583,
+    "end": 4.454791
+  },
+  {
+    "text": "unit",
+    "start": 4.466666,
+    "end": 4.788082
+  },
+  {
+    "text": "on",
+    "start": 4.8,
+    "end": 4.919041
+  },
+  {
+    "text": "would",
+    "start": 4.930958,
+    "end": 5.038083
+  },
+  {
+    "text": "change",
+    "start": 5.05,
+    "end": 5.39525
+  },
+  {
+    "text": "the",
+    "start": 5.407125,
+    "end": 5.478541
+  },
+  {
+    "text": "scale",
+    "start": 5.490458,
+    "end": 5.823791
+  },
+  {
+    "text": "of",
+    "start": 5.835708,
+    "end": 5.895249
+  },
+  {
+    "text": "its",
+    "start": 5.907125,
+    "end": 6.026166
+  },
+  {
+    "text": "inputs",
+    "start": 6.038083,
+    "end": 6.538083
+  },
+  {
+    "text": "The",
+    "start": 6.883333,
+    "end": 7.061916
+  },
+  {
+    "text": "original",
+    "start": 7.073791,
+    "end": 7.514249
+  },
+  {
+    "text": "solution",
+    "start": 7.526208,
+    "end": 7.954791
+  },
+  {
+    "text": "multiplies",
+    "start": 7.966666,
+    "end": 8.573791
+  },
+  {
+    "text": "each",
+    "start": 8.597625,
+    "end": 8.776208
+  },
+  {
+    "text": "unit's",
+    "start": 8.788083,
+    "end": 9.097624
+  },
+  {
+    "text": "outgoing",
+    "start": 9.14525,
+    "end": 9.657166
+  },
+  {
+    "text": "weights",
+    "start": 9.669041,
+    "end": 9.966666
+  },
+  {
+    "text": "by",
+    "start": 9.978583,
+    "end": 10.109541
+  },
+  {
+    "text": "its",
+    "start": 10.121416,
+    "end": 10.252374
+  },
+  {
+    "text": "keep",
+    "start": 10.264291,
+    "end": 10.478582
+  },
+  {
+    "text": "probability",
+    "start": 10.490458,
+    "end": 11.145208
+  },
+  {
+    "text": "For",
+    "start": 11.490458,
+    "end": 11.704749
+  },
+  {
+    "text": "a",
+    "start": 11.716666,
+    "end": 11.776207
+  },
+  {
+    "text": "single",
+    "start": 11.788083,
+    "end": 12.169041
+  },
+  {
+    "text": "weighted",
+    "start": 12.180958,
+    "end": 12.454749
+  },
+  {
+    "text": "activation",
+    "start": 12.466666,
+    "end": 13.097624
+  },
+  {
+    "text": "the",
+    "start": 13.288083,
+    "end": 13.359499
+  },
+  {
+    "text": "expected",
+    "start": 13.371416,
+    "end": 13.895207
+  },
+  {
+    "text": "training",
+    "start": 13.907125,
+    "end": 14.240458
+  },
+  {
+    "text": "contribution",
+    "start": 14.252375,
+    "end": 14.978583
+  },
+  {
+    "text": "is",
+    "start": 15.002375,
+    "end": 15.133333
+  },
+  {
+    "text": "p",
+    "start": 15.14525,
+    "end": 15.371458
+  },
+  {
+    "text": "times",
+    "start": 15.383333,
+    "end": 15.740458
+  },
+  {
+    "text": "w",
+    "start": 15.752375,
+    "end": 16.133333
+  },
+  {
+    "text": "times",
+    "start": 16.14525,
+    "end": 16.526208
+  },
+  {
+    "text": "h",
+    "start": 16.538083,
+    "end": 16.883333
+  },
+  {
+    "text": "The",
+    "start": 17.228583,
+    "end": 17.395249
+  },
+  {
+    "text": "scaled",
+    "start": 17.407125,
+    "end": 17.811875
+  },
+  {
+    "text": "test",
+    "start": 17.823791,
+    "end": 18.073791
+  },
+  {
+    "text": "contribution",
+    "start": 18.085708,
+    "end": 18.716666
+  },
+  {
+    "text": "matches",
+    "start": 18.728583,
+    "end": 19.133333
+  },
+  {
+    "text": "it",
+    "start": 19.14525,
+    "end": 19.288125
+  },
+  {
+    "text": "Across",
+    "start": 19.633333,
+    "end": 20.073791
+  },
+  {
+    "text": "a",
+    "start": 20.085708,
+    "end": 20.145249
+  },
+  {
+    "text": "deep",
+    "start": 20.157125,
+    "end": 20.3595
+  },
+  {
+    "text": "nonlinear",
+    "start": 20.371416,
+    "end": 20.871416
+  },
+  {
+    "text": "network",
+    "start": 20.883333,
+    "end": 21.335708
+  },
+  {
+    "text": "this",
+    "start": 21.573791,
+    "end": 21.728541
+  },
+  {
+    "text": "is",
+    "start": 21.740458,
+    "end": 21.847583
+  },
+  {
+    "text": "an",
+    "start": 21.859541,
+    "end": 21.930957
+  },
+  {
+    "text": "approximation",
+    "start": 21.942875,
+    "end": 22.728583
+  },
+  {
+    "text": "to",
+    "start": 22.740458,
+    "end": 22.811874
+  },
+  {
+    "text": "model",
+    "start": 22.823791,
+    "end": 23.216666
+  },
+  {
+    "text": "averaging",
+    "start": 23.228583,
+    "end": 23.645249
+  },
+  {
+    "text": "not",
+    "start": 23.95475,
+    "end": 24.073791
+  },
+  {
+    "text": "an",
+    "start": 24.085708,
+    "end": 24.157124
+  },
+  {
+    "text": "exact",
+    "start": 24.169041,
+    "end": 24.573791
+  },
+  {
+    "text": "average",
+    "start": 24.585708,
+    "end": 24.895249
+  },
+  {
+    "text": "of",
+    "start": 24.907125,
+    "end": 24.990458
+  },
+  {
+    "text": "all",
+    "start": 25.002375,
+    "end": 25.169041
+  },
+  {
+    "text": "predictions",
+    "start": 25.180958,
+    "end": 25.811916
+  }
+]

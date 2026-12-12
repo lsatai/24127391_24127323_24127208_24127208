@@ -1,0 +1,417 @@
+[
+  {
+    "text": "The",
+    "start": 0.1,
+    "end": 0.278583
+  },
+  {
+    "text": "paper",
+    "start": 0.290458,
+    "end": 0.611874
+  },
+  {
+    "text": "reports",
+    "start": 0.623791,
+    "end": 1.028541
+  },
+  {
+    "text": "results",
+    "start": 1.040458,
+    "end": 1.445208
+  },
+  {
+    "text": "across",
+    "start": 1.457125,
+    "end": 1.85
+  },
+  {
+    "text": "images",
+    "start": 1.921416,
+    "end": 2.349999
+  },
+  {
+    "text": "speech",
+    "start": 2.671416,
+    "end": 3.159499
+  },
+  {
+    "text": "text",
+    "start": 3.44525,
+    "end": 3.85
+  },
+  {
+    "text": "and",
+    "start": 4.1,
+    "end": 4.147625
+  },
+  {
+    "text": "biological",
+    "start": 4.159541,
+    "end": 4.849999
+  },
+  {
+    "text": "data",
+    "start": 4.861916,
+    "end": 5.195249
+  },
+  {
+    "text": "Here",
+    "start": 5.538083,
+    "end": 5.704749
+  },
+  {
+    "text": "are",
+    "start": 5.716666,
+    "end": 5.776207
+  },
+  {
+    "text": "selected",
+    "start": 5.788083,
+    "end": 6.216666
+  },
+  {
+    "text": "MNIST",
+    "start": 6.228583,
+    "end": 6.454791
+  },
+  {
+    "text": "test",
+    "start": 6.466666,
+    "end": 6.740457
+  },
+  {
+    "text": "errors",
+    "start": 6.752375,
+    "end": 7.05
+  },
+  {
+    "text": "from",
+    "start": 7.061916,
+    "end": 7.204791
+  },
+  {
+    "text": "its",
+    "start": 7.216666,
+    "end": 7.335707
+  },
+  {
+    "text": "table",
+    "start": 7.347625,
+    "end": 7.692875
+  },
+  {
+    "text": "A",
+    "start": 8.038083,
+    "end": 8.180958
+  },
+  {
+    "text": "standard",
+    "start": 8.192875,
+    "end": 8.55
+  },
+  {
+    "text": "logistic",
+    "start": 8.561916,
+    "end": 9.073832
+  },
+  {
+    "text": "network",
+    "start": 9.085708,
+    "end": 9.526166
+  },
+  {
+    "text": "has",
+    "start": 9.585708,
+    "end": 9.740458
+  },
+  {
+    "text": "one",
+    "start": 9.752375,
+    "end": 9.990458
+  },
+  {
+    "text": "point",
+    "start": 10.002375,
+    "end": 10.311916
+  },
+  {
+    "text": "six",
+    "start": 10.323791,
+    "end": 10.561874
+  },
+  {
+    "text": "percent",
+    "start": 10.573791,
+    "end": 11.002374
+  },
+  {
+    "text": "error",
+    "start": 11.014291,
+    "end": 11.323832
+  },
+  {
+    "text": "a",
+    "start": 11.633333,
+    "end": 11.669041
+  },
+  {
+    "text": "dropout",
+    "start": 11.680958,
+    "end": 12.252374
+  },
+  {
+    "text": "logistic",
+    "start": 12.264291,
+    "end": 12.752374
+  },
+  {
+    "text": "network",
+    "start": 12.764291,
+    "end": 13.216666
+  },
+  {
+    "text": "has",
+    "start": 13.45475,
+    "end": 13.597625
+  },
+  {
+    "text": "one",
+    "start": 13.609541,
+    "end": 13.847624
+  },
+  {
+    "text": "point",
+    "start": 13.859541,
+    "end": 14.192874
+  },
+  {
+    "text": "three",
+    "start": 14.20475,
+    "end": 14.466666
+  },
+  {
+    "text": "five",
+    "start": 14.478583,
+    "end": 14.764291
+  },
+  {
+    "text": "percent",
+    "start": 14.776208,
+    "end": 15.252416
+  },
+  {
+    "text": "But",
+    "start": 15.597625,
+    "end": 15.764291
+  },
+  {
+    "text": "their",
+    "start": 15.776208,
+    "end": 15.895249
+  },
+  {
+    "text": "architectures",
+    "start": 15.907125,
+    "end": 16.526166
+  },
+  {
+    "text": "differ",
+    "start": 16.538083,
+    "end": 16.895208
+  },
+  {
+    "text": "so",
+    "start": 17.216666,
+    "end": 17.299999
+  },
+  {
+    "text": "that",
+    "start": 17.311916,
+    "end": 17.490499
+  },
+  {
+    "text": "gap",
+    "start": 17.502375,
+    "end": 17.788083
+  },
+  {
+    "text": "is",
+    "start": 17.811916,
+    "end": 17.907166
+  },
+  {
+    "text": "not",
+    "start": 17.919041,
+    "end": 18.180957
+  },
+  {
+    "text": "a",
+    "start": 18.192875,
+    "end": 18.2405
+  },
+  {
+    "text": "controlled",
+    "start": 18.252375,
+    "end": 18.740458
+  },
+  {
+    "text": "estimate",
+    "start": 18.752375,
+    "end": 19.097625
+  },
+  {
+    "text": "of",
+    "start": 19.109541,
+    "end": 19.204791
+  },
+  {
+    "text": "dropout",
+    "start": 19.216666,
+    "end": 19.669041
+  },
+  {
+    "text": "alone",
+    "start": 19.680958,
+    "end": 20.097624
+  },
+  {
+    "text": "A",
+    "start": 20.442875,
+    "end": 20.609541
+  },
+  {
+    "text": "ReLU",
+    "start": 20.621416,
+    "end": 21.049999
+  },
+  {
+    "text": "dropout",
+    "start": 21.061916,
+    "end": 21.585707
+  },
+  {
+    "text": "network",
+    "start": 21.597625,
+    "end": 22.002375
+  },
+  {
+    "text": "with",
+    "start": 22.014291,
+    "end": 22.121416
+  },
+  {
+    "text": "max-norm",
+    "start": 22.133333,
+    "end": 22.728583
+  },
+  {
+    "text": "reaches",
+    "start": 22.752375,
+    "end": 23.085708
+  },
+  {
+    "text": "one",
+    "start": 23.097625,
+    "end": 23.335708
+  },
+  {
+    "text": "point",
+    "start": 23.347625,
+    "end": 23.64525
+  },
+  {
+    "text": "zero",
+    "start": 23.657125,
+    "end": 23.942833
+  },
+  {
+    "text": "six",
+    "start": 23.95475,
+    "end": 24.180958
+  },
+  {
+    "text": "percent",
+    "start": 24.192875,
+    "end": 24.657166
+  },
+  {
+    "text": "That",
+    "start": 25.002375,
+    "end": 25.192833
+  },
+  {
+    "text": "improvement",
+    "start": 25.20475,
+    "end": 25.680958
+  },
+  {
+    "text": "includes",
+    "start": 25.692875,
+    "end": 26.109541
+  },
+  {
+    "text": "several",
+    "start": 26.121416,
+    "end": 26.514291
+  },
+  {
+    "text": "design",
+    "start": 26.526208,
+    "end": 26.907166
+  },
+  {
+    "text": "choices",
+    "start": 26.919041,
+    "end": 27.502374
+  },
+  {
+    "text": "These",
+    "start": 27.847625,
+    "end": 28.097625
+  },
+  {
+    "text": "are",
+    "start": 28.109541,
+    "end": 28.204791
+  },
+  {
+    "text": "published",
+    "start": 28.216666,
+    "end": 28.561916
+  },
+  {
+    "text": "results",
+    "start": 28.573791,
+    "end": 29.085707
+  },
+  {
+    "text": "not",
+    "start": 29.216666,
+    "end": 29.407124
+  },
+  {
+    "text": "experiments",
+    "start": 29.419041,
+    "end": 30.026166
+  },
+  {
+    "text": "run",
+    "start": 30.038083,
+    "end": 30.240458
+  },
+  {
+    "text": "for",
+    "start": 30.252375,
+    "end": 30.39525
+  },
+  {
+    "text": "this",
+    "start": 30.407125,
+    "end": 30.561875
+  },
+  {
+    "text": "video",
+    "start": 30.573791,
+    "end": 30.978541
+  }
+]

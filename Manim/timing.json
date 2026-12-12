@@ -1,0 +1,1036 @@
+[
+  {
+    "duration": 20.033333333333335,
+    "captions": [
+      {
+        "start": 0,
+        "end": 3.50475,
+        "text": "Imagine training a team, but randomly asking\nsome teammates to sit"
+      },
+      {
+        "start": 3.50475,
+        "end": 4.966666,
+        "text": "out at every practice."
+      },
+      {
+        "start": 4.966666,
+        "end": 7.180958,
+        "text": "That sounds like a terrible way to get better."
+      },
+      {
+        "start": 7.180958,
+        "end": 9.788083,
+        "text": "Yet a similar trick can help a neural network\nmake better"
+      },
+      {
+        "start": 9.788083,
+        "end": 10.764291,
+        "text": "predictions."
+      },
+      {
+        "start": 10.764291,
+        "end": 12.228583,
+        "text": "It is called dropout."
+      },
+      {
+        "start": 12.228583,
+        "end": 15.45475,
+        "text": "The surprising part is not that we make the\nnetwork smaller."
+      },
+      {
+        "start": 15.45475,
+        "end": 17.978583,
+        "text": "It is that we keep changing which smaller\nnetwork has to"
+      },
+      {
+        "start": 17.978583,
+        "end": 20.033333333333335,
+        "text": "solve the problem."
+      }
+    ],
+    "global_start": 0
+  },
+  {
+    "duration": 23.966666666666665,
+    "captions": [
+      {
+        "start": 0,
+        "end": 1.55,
+        "text": "First, the problem."
+      },
+      {
+        "start": 1.55,
+        "end": 3.502375,
+        "text": "These dots are training examples."
+      },
+      {
+        "start": 3.502375,
+        "end": 7.192875,
+        "text": "A flexible model can twist itself to match\nalmost every dot,"
+      },
+      {
+        "start": 7.192875,
+        "end": 8.871416,
+        "text": "including accidental noise."
+      },
+      {
+        "start": 8.871416,
+        "end": 10.716666,
+        "text": "Its training error looks wonderful."
+      },
+      {
+        "start": 10.716666,
+        "end": 14.073791,
+        "text": "But a new example may land somewhere the model\nbehaves strangely."
+      },
+      {
+        "start": 14.073791,
+        "end": 17.323791,
+        "text": "That is overfitting: learning details of the\nsample that do not"
+      },
+      {
+        "start": 17.323791,
+        "end": 19.371416,
+        "text": "reliably carry over to new data."
+      },
+      {
+        "start": 19.371416,
+        "end": 23.966666666666665,
+        "text": "The goal is useful predictions beyond the\nexamples we already know."
+      }
+    ],
+    "global_start": 20.033333333333335
+  },
+  {
+    "duration": 24.966666666666665,
+    "captions": [
+      {
+        "start": 0,
+        "end": 1.89525,
+        "text": "Think of an image classifier."
+      },
+      {
+        "start": 1.89525,
+        "end": 4.561916,
+        "text": "Earlier neurons might respond to simple edges."
+      },
+      {
+        "start": 4.561916,
+        "end": 8.002375,
+        "text": "Later ones combine those signals into shapes,\nthen a decision."
+      },
+      {
+        "start": 8.002375,
+        "end": 11.288083,
+        "text": "These labels are only a teaching analogy; real\nfeatures are learned"
+      },
+      {
+        "start": 11.288083,
+        "end": 12.419041,
+        "text": "and distributed."
+      },
+      {
+        "start": 12.419041,
+        "end": 15.692875,
+        "text": "Trouble can arise when a collection of\nfeatures becomes useful only"
+      },
+      {
+        "start": 15.692875,
+        "end": 17.966666,
+        "text": "in one very particular combination."
+      },
+      {
+        "start": 17.966666,
+        "end": 20.180958,
+        "text": "The paper calls this co-adaptation."
+      },
+      {
+        "start": 20.180958,
+        "end": 23.121416,
+        "text": "A fragile partnership can fit the training set\nand fail on"
+      },
+      {
+        "start": 23.121416,
+        "end": 24.966666666666665,
+        "text": "something new."
+      }
+    ],
+    "global_start": 44.0
+  },
+  {
+    "duration": 26.466666666666665,
+    "captions": [
+      {
+        "start": 0,
+        "end": 1.323791,
+        "text": "Here is the intuition."
+      },
+      {
+        "start": 1.323791,
+        "end": 4.526208,
+        "text": "If the same teammates are always available,\none player can depend"
+      },
+      {
+        "start": 4.526208,
+        "end": 6.45475,
+        "text": "on another to fix every mistake."
+      },
+      {
+        "start": 6.45475,
+        "end": 10.383333,
+        "text": "Change the lineup at practice, and that\ndependence becomes unreliable."
+      },
+      {
+        "start": 10.383333,
+        "end": 13.811916,
+        "text": "Each player has to contribute in several\ndifferent combinations."
+      },
+      {
+        "start": 13.811916,
+        "end": 16.20475,
+        "text": "Dropout applies that pressure to neurons."
+      },
+      {
+        "start": 16.20475,
+        "end": 19.669041,
+        "text": "It encourages useful features that work with\nmany partners."
+      },
+      {
+        "start": 19.669041,
+        "end": 22.64525,
+        "text": "This is an intuition for the method, rather\nthan a guarantee"
+      },
+      {
+        "start": 22.64525,
+        "end": 26.466666666666665,
+        "text": "that every neuron becomes independently\nmeaningful."
+      }
+    ],
+    "global_start": 68.96666666666667
+  },
+  {
+    "duration": 26.833333333333332,
+    "captions": [
+      {
+        "start": 0,
+        "end": 2.061916,
+        "text": "Now watch the actual operation."
+      },
+      {
+        "start": 2.061916,
+        "end": 3.883333,
+        "text": "We start with a normal network."
+      },
+      {
+        "start": 3.883333,
+        "end": 7.335708,
+        "text": "During training, we randomly set some\nactivations to zero."
+      },
+      {
+        "start": 7.335708,
+        "end": 11.002375,
+        "text": "The associated incoming and outgoing paths\nmake no contribution for"
+      },
+      {
+        "start": 11.002375,
+        "end": 11.966666,
+        "text": "this example."
+      },
+      {
+        "start": 11.966666,
+        "end": 15.55,
+        "text": "We run the forward pass, compute the loss, and\nbackpropagate through"
+      },
+      {
+        "start": 15.55,
+        "end": 16.942875,
+        "text": "the surviving paths."
+      },
+      {
+        "start": 16.942875,
+        "end": 19.942875,
+        "text": "The dropped paths receive no gradient from\nthis example through this"
+      },
+      {
+        "start": 19.942875,
+        "end": 21.026208,
+        "text": "computation."
+      },
+      {
+        "start": 21.026208,
+        "end": 22.871416,
+        "text": "The parameters are still stored."
+      },
+      {
+        "start": 22.871416,
+        "end": 26.833333333333332,
+        "text": "We have temporarily silenced units, not\ndeleted them."
+      }
+    ],
+    "global_start": 95.43333333333334
+  },
+  {
+    "duration": 24.566666666666666,
+    "captions": [
+      {
+        "start": 0,
+        "end": 2.764291,
+        "text": "On the next example, we sample a new mask."
+      },
+      {
+        "start": 2.764291,
+        "end": 5.14525,
+        "text": "Some neurons return; others sit out."
+      },
+      {
+        "start": 5.14525,
+        "end": 8.45475,
+        "text": "In the paper, this sampling happens for each\npresentation of each"
+      },
+      {
+        "start": 8.45475,
+        "end": 9.597625,
+        "text": "training case."
+      },
+      {
+        "start": 9.597625,
+        "end": 13.014291,
+        "text": "Each unit is retained independently with a\nchosen probability."
+      },
+      {
+        "start": 13.014291,
+        "end": 16.502375,
+        "text": "Notice that independent coin flips do not\npromise that exactly half"
+      },
+      {
+        "start": 16.502375,
+        "end": 17.835708,
+        "text": "the neurons survive."
+      },
+      {
+        "start": 17.835708,
+        "end": 20.847625,
+        "text": "Half is an average when the keep probability\nis one half."
+      },
+      {
+        "start": 20.847625,
+        "end": 24.566666666666666,
+        "text": "The mask changes; the underlying weights are\nshared."
+      }
+    ],
+    "global_start": 122.26666666666667
+  },
+  {
+    "duration": 26.766666666666666,
+    "captions": [
+      {
+        "start": 0,
+        "end": 2.75475,
+        "text": "Let h be a vector of activations, and let p be"
+      },
+      {
+        "start": 2.75475,
+        "end": 4.776208,
+        "text": "the probability of keeping a unit."
+      },
+      {
+        "start": 4.776208,
+        "end": 8.680958,
+        "text": "For each activation, sample a mask value m:\none with probability"
+      },
+      {
+        "start": 8.680958,
+        "end": 10.621416,
+        "text": "p, zero otherwise."
+      },
+      {
+        "start": 10.621416,
+        "end": 13.335708,
+        "text": "Multiply the two vectors element by element."
+      },
+      {
+        "start": 13.335708,
+        "end": 15.430958,
+        "text": "That is the original dropout rule."
+      },
+      {
+        "start": 15.430958,
+        "end": 18.157125,
+        "text": "Here, keep probability means exactly that."
+      },
+      {
+        "start": 18.157125,
+        "end": 22.323791,
+        "text": "A software argument named dropout probability\noften means the opposite:"
+      },
+      {
+        "start": 22.323791,
+        "end": 26.766666666666666,
+        "text": "the probability of dropping a unit, which is\none minus p."
+      }
+    ],
+    "global_start": 146.83333333333334
+  },
+  {
+    "duration": 26.9,
+    "captions": [
+      {
+        "start": 0,
+        "end": 4.026208,
+        "text": "Suppose the activations are two, four, six,\nand eight."
+      },
+      {
+        "start": 4.026208,
+        "end": 8.978583,
+        "text": "A sampled mask of one, zero, one, zero leaves\ntwo, zero,"
+      },
+      {
+        "start": 8.978583,
+        "end": 10.252375,
+        "text": "six, zero."
+      },
+      {
+        "start": 10.252375,
+        "end": 13.359541,
+        "text": "On another pass, a different mask gives a\ndifferent result."
+      },
+      {
+        "start": 13.359541,
+        "end": 16.573791,
+        "text": "With keep probability one half, each\nactivation survives half the"
+      },
+      {
+        "start": 16.573791,
+        "end": 17.8,
+        "text": "time on average."
+      },
+      {
+        "start": 17.8,
+        "end": 21.740458,
+        "text": "The expected masked vector is therefore one,\ntwo, three, four."
+      },
+      {
+        "start": 21.740458,
+        "end": 24.442875,
+        "text": "That change in scale will matter when training\nends and we"
+      },
+      {
+        "start": 24.442875,
+        "end": 26.9,
+        "text": "bring every neuron back."
+      }
+    ],
+    "global_start": 173.60000000000002
+  },
+  {
+    "duration": 27.3,
+    "captions": [
+      {
+        "start": 0,
+        "end": 3.538083,
+        "text": "Ordinary training minimizes prediction loss on\nthe training data."
+      },
+      {
+        "start": 3.538083,
+        "end": 6.728583,
+        "text": "Dropout adds another source of randomness: the\nmask."
+      },
+      {
+        "start": 6.728583,
+        "end": 10.061916,
+        "text": "We now train to reduce loss across examples\nand across possible"
+      },
+      {
+        "start": 10.061916,
+        "end": 10.930958,
+        "text": "masks."
+      },
+      {
+        "start": 10.930958,
+        "end": 13.978583,
+        "text": "Each step uses a sampled network to estimate a\ngradient of"
+      },
+      {
+        "start": 13.978583,
+        "end": 15.526208,
+        "text": "that expected objective."
+      },
+      {
+        "start": 15.526208,
+        "end": 18.657125,
+        "text": "It is a regularizer because a solution must\nperform under these"
+      },
+      {
+        "start": 18.657125,
+        "end": 19.788083,
+        "text": "perturbations."
+      },
+      {
+        "start": 19.788083,
+        "end": 23.264291,
+        "text": "We still use the same ingredients from\nintroductory machine learning:"
+      },
+      {
+        "start": 23.264291,
+        "end": 27.3,
+        "text": "a loss, gradients, and parameter updates."
+      }
+    ],
+    "global_start": 200.50000000000003
+  },
+  {
+    "duration": 24.0,
+    "captions": [
+      {
+        "start": 0,
+        "end": 2.026208,
+        "text": "There is another useful viewpoint."
+      },
+      {
+        "start": 2.026208,
+        "end": 4.419041,
+        "text": "With n units that can be switched on or off,\nthere"
+      },
+      {
+        "start": 4.419041,
+        "end": 6.419041,
+        "text": "are two to the n possible masks."
+      },
+      {
+        "start": 6.419041,
+        "end": 9.216666,
+        "text": "Just three units already give eight\npossibilities."
+      },
+      {
+        "start": 9.216666,
+        "end": 12.240458,
+        "text": "These are overlapping subnetworks, all sharing\nweights."
+      },
+      {
+        "start": 12.240458,
+        "end": 15.45475,
+        "text": "We do not train eight separate models, and a\nhuge network"
+      },
+      {
+        "start": 15.45475,
+        "end": 17.133333,
+        "text": "will never visit every mask."
+      },
+      {
+        "start": 17.133333,
+        "end": 20.942875,
+        "text": "Dropout resembles an enormous ensemble\neconomically, but its members"
+      },
+      {
+        "start": 20.942875,
+        "end": 24.0,
+        "text": "are coupled through their shared parameters."
+      }
+    ],
+    "global_start": 227.80000000000004
+  },
+  {
+    "duration": 27.066666666666666,
+    "captions": [
+      {
+        "start": 0,
+        "end": 3.3,
+        "text": "At prediction time, the paper uses the full\nnetwork."
+      },
+      {
+        "start": 3.3,
+        "end": 5.907125,
+        "text": "But simply turning every unit on would change\nthe scale of"
+      },
+      {
+        "start": 5.907125,
+        "end": 6.883333,
+        "text": "its inputs."
+      },
+      {
+        "start": 6.883333,
+        "end": 10.264291,
+        "text": "The original solution multiplies each unit's\noutgoing weights by its"
+      },
+      {
+        "start": 10.264291,
+        "end": 11.490458,
+        "text": "keep probability."
+      },
+      {
+        "start": 11.490458,
+        "end": 15.002375,
+        "text": "For a single weighted activation, the expected\ntraining contribution"
+      },
+      {
+        "start": 15.002375,
+        "end": 17.228583,
+        "text": "is p times w times h."
+      },
+      {
+        "start": 17.228583,
+        "end": 19.633333,
+        "text": "The scaled test contribution matches it."
+      },
+      {
+        "start": 19.633333,
+        "end": 23.228583,
+        "text": "Across a deep nonlinear network, this is an\napproximation to model"
+      },
+      {
+        "start": 23.228583,
+        "end": 27.066666666666666,
+        "text": "averaging, not an exact average of all\npredictions."
+      }
+    ],
+    "global_start": 251.80000000000004
+  },
+  {
+    "duration": 27.5,
+    "captions": [
+      {
+        "start": 0,
+        "end": 3.014291,
+        "text": "A common implementation moves the scaling to\ntraining."
+      },
+      {
+        "start": 3.014291,
+        "end": 6.788083,
+        "text": "It multiplies each surviving activation by one\ndivided by p."
+      },
+      {
+        "start": 6.788083,
+        "end": 8.64525,
+        "text": "That is called inverted dropout."
+      },
+      {
+        "start": 8.64525,
+        "end": 12.180958,
+        "text": "In our example, the surviving values two and\nsix become four"
+      },
+      {
+        "start": 12.180958,
+        "end": 12.978583,
+        "text": "and twelve."
+      },
+      {
+        "start": 12.978583,
+        "end": 16.633333,
+        "text": "The expected activation now matches the\noriginal activation."
+      },
+      {
+        "start": 16.633333,
+        "end": 20.169041,
+        "text": "At evaluation, use the full network with no\nextra scaling."
+      },
+      {
+        "start": 20.169041,
+        "end": 22.311916,
+        "text": "Choose one convention consistently."
+      },
+      {
+        "start": 22.311916,
+        "end": 25.20475,
+        "text": "Scaling during training and then again at test\ntime would apply"
+      },
+      {
+        "start": 25.20475,
+        "end": 27.5,
+        "text": "the correction twice."
+      }
+    ],
+    "global_start": 278.86666666666673
+  },
+  {
+    "duration": 30.733333333333334,
+    "captions": [
+      {
+        "start": 0,
+        "end": 3.121416,
+        "text": "L2 regularization discourages large weights."
+      },
+      {
+        "start": 3.121416,
+        "end": 6.288083,
+        "text": "Early stopping uses validation performance to\ndecide when to stop"
+      },
+      {
+        "start": 6.288083,
+        "end": 7.026208,
+        "text": "training."
+      },
+      {
+        "start": 7.026208,
+        "end": 11.002375,
+        "text": "Dropout instead perturbs which activations are\navailable during training."
+      },
+      {
+        "start": 11.002375,
+        "end": 13.097625,
+        "text": "These tools can complement one another."
+      },
+      {
+        "start": 13.097625,
+        "end": 17.359541,
+        "text": "A conventional ensemble trains several models\nand combines their predictions,"
+      },
+      {
+        "start": 17.359541,
+        "end": 19.835708,
+        "text": "which costs additional storage and inference."
+      },
+      {
+        "start": 19.835708,
+        "end": 23.752375,
+        "text": "Dropout shares parameters and uses one full\nnetwork at test time."
+      },
+      {
+        "start": 23.752375,
+        "end": 27.752375,
+        "text": "In special linear settings, the paper also\nconnects marginalized dropout"
+      },
+      {
+        "start": 27.752375,
+        "end": 30.733333333333334,
+        "text": "to a data-dependent form of L2."
+      }
+    ],
+    "global_start": 306.36666666666673
+  },
+  {
+    "duration": 32.233333333333334,
+    "captions": [
+      {
+        "start": 0,
+        "end": 4.861916,
+        "text": "The paper reports results across images,\nspeech, text, and biological"
+      },
+      {
+        "start": 4.861916,
+        "end": 5.538083,
+        "text": "data."
+      },
+      {
+        "start": 5.538083,
+        "end": 8.038083,
+        "text": "Here are selected MNIST test errors from its\ntable."
+      },
+      {
+        "start": 8.038083,
+        "end": 11.680958,
+        "text": "A standard logistic network has one point six\npercent error; a"
+      },
+      {
+        "start": 11.680958,
+        "end": 15.597625,
+        "text": "dropout logistic network has one point three\nfive percent."
+      },
+      {
+        "start": 15.597625,
+        "end": 18.752375,
+        "text": "But their architectures differ, so that gap is\nnot a controlled"
+      },
+      {
+        "start": 18.752375,
+        "end": 20.442875,
+        "text": "estimate of dropout alone."
+      },
+      {
+        "start": 20.442875,
+        "end": 24.192875,
+        "text": "A ReLU dropout network with max-norm reaches\none point zero six"
+      },
+      {
+        "start": 24.192875,
+        "end": 25.002375,
+        "text": "percent."
+      },
+      {
+        "start": 25.002375,
+        "end": 27.847625,
+        "text": "That improvement includes several design choices."
+      },
+      {
+        "start": 27.847625,
+        "end": 32.233333333333334,
+        "text": "These are published results, not experiments\nrun for this video."
+      }
+    ],
+    "global_start": 337.1000000000001
+  },
+  {
+    "duration": 24.2,
+    "captions": [
+      {
+        "start": 0,
+        "end": 2.490458,
+        "text": "The amount of dropout is a tuning choice."
+      },
+      {
+        "start": 2.490458,
+        "end": 5.907125,
+        "text": "Keep almost everything, and the perturbation\nmay be too weak."
+      },
+      {
+        "start": 5.907125,
+        "end": 8.39525,
+        "text": "Keep very little, and the network may struggle\nto learn at"
+      },
+      {
+        "start": 8.39525,
+        "end": 9.014291,
+        "text": "all."
+      },
+      {
+        "start": 9.014291,
+        "end": 11.907125,
+        "text": "The paper often uses a keep probability of one\nhalf in"
+      },
+      {
+        "start": 11.907125,
+        "end": 14.990458,
+        "text": "hidden layers, and about zero point eight at\nthe input."
+      },
+      {
+        "start": 14.990458,
+        "end": 18.169041,
+        "text": "Those are useful starting points, not\nuniversal optima."
+      },
+      {
+        "start": 18.169041,
+        "end": 20.109541,
+        "text": "Choose using validation data."
+      },
+      {
+        "start": 20.109541,
+        "end": 24.2,
+        "text": "Do not repeatedly tune the setting against\nyour final test set."
+      }
+    ],
+    "global_start": 369.3333333333334
+  },
+  {
+    "duration": 27.633333333333333,
+    "captions": [
+      {
+        "start": 0,
+        "end": 3.6,
+        "text": "Two strengths are its simple training rule and\nits cheap, single-network"
+      },
+      {
+        "start": 3.6,
+        "end": 4.716666,
+        "text": "prediction step."
+      },
+      {
+        "start": 4.716666,
+        "end": 7.692875,
+        "text": "But the paper also reports that training\ntypically takes two to"
+      },
+      {
+        "start": 7.692875,
+        "end": 10.95475,
+        "text": "three times longer for the same architecture,\nbecause updates are"
+      },
+      {
+        "start": 10.95475,
+        "end": 11.740458,
+        "text": "noisy."
+      },
+      {
+        "start": 11.740458,
+        "end": 15.514291,
+        "text": "That is a historical observation from their\nexperiments, not a universal"
+      },
+      {
+        "start": 15.514291,
+        "end": 16.490458,
+        "text": "timing law."
+      },
+      {
+        "start": 16.490458,
+        "end": 18.8,
+        "text": "Too much dropout can cause underfitting."
+      },
+      {
+        "start": 18.8,
+        "end": 22.240458,
+        "text": "A useful follow-up experiment varies keep\nprobability and measures"
+      },
+      {
+        "start": 22.240458,
+        "end": 25.526208,
+        "text": "validation error alongside training time,\nwhile holding the other"
+      },
+      {
+        "start": 25.526208,
+        "end": 27.633333333333333,
+        "text": "choices fixed."
+      }
+    ],
+    "global_start": 393.5333333333334
+  },
+  {
+    "duration": 27.2,
+    "captions": [
+      {
+        "start": 0,
+        "end": 1.597625,
+        "text": "The core code is small."
+      },
+      {
+        "start": 1.597625,
+        "end": 4.871416,
+        "text": "During training, sample a binary mask with the\nsame shape as"
+      },
+      {
+        "start": 4.871416,
+        "end": 6.347625,
+        "text": "the activation tensor."
+      },
+      {
+        "start": 6.347625,
+        "end": 9.609541,
+        "text": "Multiply by the mask and divide by the keep\nprobability."
+      },
+      {
+        "start": 9.609541,
+        "end": 13.157125,
+        "text": "During evaluation, return the activations\nunchanged."
+      },
+      {
+        "start": 13.157125,
+        "end": 16.597625,
+        "text": "Use fresh masks during training and switch the\nmodel to evaluation"
+      },
+      {
+        "start": 16.597625,
+        "end": 18.39525,
+        "text": "mode for normal predictions."
+      },
+      {
+        "start": 18.39525,
+        "end": 22.3,
+        "text": "A dropped activation has a zero local gradient\nthrough this operation."
+      },
+      {
+        "start": 22.3,
+        "end": 25.692875,
+        "text": "The rest of backpropagation and the optimizer\ncontinue in the usual"
+      },
+      {
+        "start": 25.692875,
+        "end": 27.2,
+        "text": "way."
+      }
+    ],
+    "global_start": 421.16666666666674
+  },
+  {
+    "duration": 24.566666666666666,
+    "captions": [
+      {
+        "start": 0,
+        "end": 1.192875,
+        "text": "A quick check."
+      },
+      {
+        "start": 1.192875,
+        "end": 4.835708,
+        "text": "A neuron outputs six, and its keep probability\nis one half."
+      },
+      {
+        "start": 4.835708,
+        "end": 8.430958,
+        "text": "With inverted dropout, what values can leave\nthe dropout layer during"
+      },
+      {
+        "start": 8.430958,
+        "end": 9.20475,
+        "text": "training?"
+      },
+      {
+        "start": 9.20475,
+        "end": 10.657125,
+        "text": "Pause if you want to think."
+      },
+      {
+        "start": 10.657125,
+        "end": 14.585708,
+        "text": "The answer is zero or twelve, each with\nprobability one half."
+      },
+      {
+        "start": 14.585708,
+        "end": 16.121416,
+        "text": "Their average is six."
+      },
+      {
+        "start": 16.121416,
+        "end": 19.3,
+        "text": "During normal evaluation the answer is simply\nsix."
+      },
+      {
+        "start": 19.3,
+        "end": 22.383333,
+        "text": "Keeping this little example in mind makes the\nscaling rule much"
+      },
+      {
+        "start": 22.383333,
+        "end": 24.566666666666666,
+        "text": "easier to remember."
+      }
+    ],
+    "global_start": 448.36666666666673
+  },
+  {
+    "duration": 25.6,
+    "captions": [
+      {
+        "start": 0,
+        "end": 3.409541,
+        "text": "Dropout asks a network to solve the problem\nwith changing subsets"
+      },
+      {
+        "start": 3.409541,
+        "end": 4.478583,
+        "text": "of its features."
+      },
+      {
+        "start": 4.478583,
+        "end": 7.657125,
+        "text": "We sample a mask, train the surviving paths,\nand share what"
+      },
+      {
+        "start": 7.657125,
+        "end": 9.490458,
+        "text": "they learn through one set of weights."
+      },
+      {
+        "start": 9.490458,
+        "end": 12.871416,
+        "text": "At test time, the full team returns with\nconsistent scaling."
+      },
+      {
+        "start": 12.871416,
+        "end": 16.20475,
+        "text": "The aim is better generalization by reducing\nfragile dependence on"
+      },
+      {
+        "start": 16.20475,
+        "end": 17.657125,
+        "text": "particular partners."
+      },
+      {
+        "start": 17.657125,
+        "end": 20.669041,
+        "text": "Removing information during training can help\nthe network learn a"
+      },
+      {
+        "start": 20.669041,
+        "end": 25.6,
+        "text": "solution that relies less on accidental\ndetails of the training set."
+      }
+    ],
+    "global_start": 472.9333333333334
+  }
+]

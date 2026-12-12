@@ -1,0 +1,836 @@
+1
+00:00:00,000 --> 00:00:03,505
+Imagine training a team, but randomly asking
+some teammates to sit
+
+2
+00:00:03,505 --> 00:00:04,967
+out at every practice.
+
+3
+00:00:04,967 --> 00:00:07,181
+That sounds like a terrible way to get better.
+
+4
+00:00:07,181 --> 00:00:09,788
+Yet a similar trick can help a neural network
+make better
+
+5
+00:00:09,788 --> 00:00:10,764
+predictions.
+
+6
+00:00:10,764 --> 00:00:12,229
+It is called dropout.
+
+7
+00:00:12,229 --> 00:00:15,455
+The surprising part is not that we make the
+network smaller.
+
+8
+00:00:15,455 --> 00:00:17,979
+It is that we keep changing which smaller
+network has to
+
+9
+00:00:17,979 --> 00:00:20,033
+solve the problem.
+
+10
+00:00:20,033 --> 00:00:21,583
+First, the problem.
+
+11
+00:00:21,583 --> 00:00:23,536
+These dots are training examples.
+
+12
+00:00:23,536 --> 00:00:27,226
+A flexible model can twist itself to match
+almost every dot,
+
+13
+00:00:27,226 --> 00:00:28,905
+including accidental noise.
+
+14
+00:00:28,905 --> 00:00:30,750
+Its training error looks wonderful.
+
+15
+00:00:30,750 --> 00:00:34,107
+But a new example may land somewhere the model
+behaves strangely.
+
+16
+00:00:34,107 --> 00:00:37,357
+That is overfitting: learning details of the
+sample that do not
+
+17
+00:00:37,357 --> 00:00:39,405
+reliably carry over to new data.
+
+18
+00:00:39,405 --> 00:00:44,000
+The goal is useful predictions beyond the
+examples we already know.
+
+19
+00:00:44,000 --> 00:00:45,895
+Think of an image classifier.
+
+20
+00:00:45,895 --> 00:00:48,562
+Earlier neurons might respond to simple edges.
+
+21
+00:00:48,562 --> 00:00:52,002
+Later ones combine those signals into shapes,
+then a decision.
+
+22
+00:00:52,002 --> 00:00:55,288
+These labels are only a teaching analogy; real
+features are learned
+
+23
+00:00:55,288 --> 00:00:56,419
+and distributed.
+
+24
+00:00:56,419 --> 00:00:59,693
+Trouble can arise when a collection of
+features becomes useful only
+
+25
+00:00:59,693 --> 00:01:01,967
+in one very particular combination.
+
+26
+00:01:01,967 --> 00:01:04,181
+The paper calls this co-adaptation.
+
+27
+00:01:04,181 --> 00:01:07,121
+A fragile partnership can fit the training set
+and fail on
+
+28
+00:01:07,121 --> 00:01:08,967
+something new.
+
+29
+00:01:08,967 --> 00:01:10,290
+Here is the intuition.
+
+30
+00:01:10,290 --> 00:01:13,493
+If the same teammates are always available,
+one player can depend
+
+31
+00:01:13,493 --> 00:01:15,421
+on another to fix every mistake.
+
+32
+00:01:15,421 --> 00:01:19,350
+Change the lineup at practice, and that
+dependence becomes unreliable.
+
+33
+00:01:19,350 --> 00:01:22,779
+Each player has to contribute in several
+different combinations.
+
+34
+00:01:22,779 --> 00:01:25,171
+Dropout applies that pressure to neurons.
+
+35
+00:01:25,171 --> 00:01:28,636
+It encourages useful features that work with
+many partners.
+
+36
+00:01:28,636 --> 00:01:31,612
+This is an intuition for the method, rather
+than a guarantee
+
+37
+00:01:31,612 --> 00:01:35,433
+that every neuron becomes independently
+meaningful.
+
+38
+00:01:35,433 --> 00:01:37,495
+Now watch the actual operation.
+
+39
+00:01:37,495 --> 00:01:39,317
+We start with a normal network.
+
+40
+00:01:39,317 --> 00:01:42,769
+During training, we randomly set some
+activations to zero.
+
+41
+00:01:42,769 --> 00:01:46,436
+The associated incoming and outgoing paths
+make no contribution for
+
+42
+00:01:46,436 --> 00:01:47,400
+this example.
+
+43
+00:01:47,400 --> 00:01:50,983
+We run the forward pass, compute the loss, and
+backpropagate through
+
+44
+00:01:50,983 --> 00:01:52,376
+the surviving paths.
+
+45
+00:01:52,376 --> 00:01:55,376
+The dropped paths receive no gradient from
+this example through this
+
+46
+00:01:55,376 --> 00:01:56,460
+computation.
+
+47
+00:01:56,460 --> 00:01:58,305
+The parameters are still stored.
+
+48
+00:01:58,305 --> 00:02:02,267
+We have temporarily silenced units, not
+deleted them.
+
+49
+00:02:02,267 --> 00:02:05,031
+On the next example, we sample a new mask.
+
+50
+00:02:05,031 --> 00:02:07,412
+Some neurons return; others sit out.
+
+51
+00:02:07,412 --> 00:02:10,721
+In the paper, this sampling happens for each
+presentation of each
+
+52
+00:02:10,721 --> 00:02:11,864
+training case.
+
+53
+00:02:11,864 --> 00:02:15,281
+Each unit is retained independently with a
+chosen probability.
+
+54
+00:02:15,281 --> 00:02:18,769
+Notice that independent coin flips do not
+promise that exactly half
+
+55
+00:02:18,769 --> 00:02:20,102
+the neurons survive.
+
+56
+00:02:20,102 --> 00:02:23,114
+Half is an average when the keep probability
+is one half.
+
+57
+00:02:23,114 --> 00:02:26,833
+The mask changes; the underlying weights are
+shared.
+
+58
+00:02:26,833 --> 00:02:29,588
+Let h be a vector of activations, and let p be
+
+59
+00:02:29,588 --> 00:02:31,610
+the probability of keeping a unit.
+
+60
+00:02:31,610 --> 00:02:35,514
+For each activation, sample a mask value m:
+one with probability
+
+61
+00:02:35,514 --> 00:02:37,455
+p, zero otherwise.
+
+62
+00:02:37,455 --> 00:02:40,169
+Multiply the two vectors element by element.
+
+63
+00:02:40,169 --> 00:02:42,264
+That is the original dropout rule.
+
+64
+00:02:42,264 --> 00:02:44,990
+Here, keep probability means exactly that.
+
+65
+00:02:44,990 --> 00:02:49,157
+A software argument named dropout probability
+often means the opposite:
+
+66
+00:02:49,157 --> 00:02:53,600
+the probability of dropping a unit, which is
+one minus p.
+
+67
+00:02:53,600 --> 00:02:57,626
+Suppose the activations are two, four, six,
+and eight.
+
+68
+00:02:57,626 --> 00:03:02,579
+A sampled mask of one, zero, one, zero leaves
+two, zero,
+
+69
+00:03:02,579 --> 00:03:03,852
+six, zero.
+
+70
+00:03:03,852 --> 00:03:06,960
+On another pass, a different mask gives a
+different result.
+
+71
+00:03:06,960 --> 00:03:10,174
+With keep probability one half, each
+activation survives half the
+
+72
+00:03:10,174 --> 00:03:11,400
+time on average.
+
+73
+00:03:11,400 --> 00:03:15,340
+The expected masked vector is therefore one,
+two, three, four.
+
+74
+00:03:15,340 --> 00:03:18,043
+That change in scale will matter when training
+ends and we
+
+75
+00:03:18,043 --> 00:03:20,500
+bring every neuron back.
+
+76
+00:03:20,500 --> 00:03:24,038
+Ordinary training minimizes prediction loss on
+the training data.
+
+77
+00:03:24,038 --> 00:03:27,229
+Dropout adds another source of randomness: the
+mask.
+
+78
+00:03:27,229 --> 00:03:30,562
+We now train to reduce loss across examples
+and across possible
+
+79
+00:03:30,562 --> 00:03:31,431
+masks.
+
+80
+00:03:31,431 --> 00:03:34,479
+Each step uses a sampled network to estimate a
+gradient of
+
+81
+00:03:34,479 --> 00:03:36,026
+that expected objective.
+
+82
+00:03:36,026 --> 00:03:39,157
+It is a regularizer because a solution must
+perform under these
+
+83
+00:03:39,157 --> 00:03:40,288
+perturbations.
+
+84
+00:03:40,288 --> 00:03:43,764
+We still use the same ingredients from
+introductory machine learning:
+
+85
+00:03:43,764 --> 00:03:47,800
+a loss, gradients, and parameter updates.
+
+86
+00:03:47,800 --> 00:03:49,826
+There is another useful viewpoint.
+
+87
+00:03:49,826 --> 00:03:52,219
+With n units that can be switched on or off,
+there
+
+88
+00:03:52,219 --> 00:03:54,219
+are two to the n possible masks.
+
+89
+00:03:54,219 --> 00:03:57,017
+Just three units already give eight
+possibilities.
+
+90
+00:03:57,017 --> 00:04:00,040
+These are overlapping subnetworks, all sharing
+weights.
+
+91
+00:04:00,040 --> 00:04:03,255
+We do not train eight separate models, and a
+huge network
+
+92
+00:04:03,255 --> 00:04:04,933
+will never visit every mask.
+
+93
+00:04:04,933 --> 00:04:08,743
+Dropout resembles an enormous ensemble
+economically, but its members
+
+94
+00:04:08,743 --> 00:04:11,800
+are coupled through their shared parameters.
+
+95
+00:04:11,800 --> 00:04:15,100
+At prediction time, the paper uses the full
+network.
+
+96
+00:04:15,100 --> 00:04:17,707
+But simply turning every unit on would change
+the scale of
+
+97
+00:04:17,707 --> 00:04:18,683
+its inputs.
+
+98
+00:04:18,683 --> 00:04:22,064
+The original solution multiplies each unit's
+outgoing weights by its
+
+99
+00:04:22,064 --> 00:04:23,290
+keep probability.
+
+100
+00:04:23,290 --> 00:04:26,802
+For a single weighted activation, the expected
+training contribution
+
+101
+00:04:26,802 --> 00:04:29,029
+is p times w times h.
+
+102
+00:04:29,029 --> 00:04:31,433
+The scaled test contribution matches it.
+
+103
+00:04:31,433 --> 00:04:35,029
+Across a deep nonlinear network, this is an
+approximation to model
+
+104
+00:04:35,029 --> 00:04:38,867
+averaging, not an exact average of all
+predictions.
+
+105
+00:04:38,867 --> 00:04:41,881
+A common implementation moves the scaling to
+training.
+
+106
+00:04:41,881 --> 00:04:45,655
+It multiplies each surviving activation by one
+divided by p.
+
+107
+00:04:45,655 --> 00:04:47,512
+That is called inverted dropout.
+
+108
+00:04:47,512 --> 00:04:51,048
+In our example, the surviving values two and
+six become four
+
+109
+00:04:51,048 --> 00:04:51,845
+and twelve.
+
+110
+00:04:51,845 --> 00:04:55,500
+The expected activation now matches the
+original activation.
+
+111
+00:04:55,500 --> 00:04:59,036
+At evaluation, use the full network with no
+extra scaling.
+
+112
+00:04:59,036 --> 00:05:01,179
+Choose one convention consistently.
+
+113
+00:05:01,179 --> 00:05:04,071
+Scaling during training and then again at test
+time would apply
+
+114
+00:05:04,071 --> 00:05:06,367
+the correction twice.
+
+115
+00:05:06,367 --> 00:05:09,488
+L2 regularization discourages large weights.
+
+116
+00:05:09,488 --> 00:05:12,655
+Early stopping uses validation performance to
+decide when to stop
+
+117
+00:05:12,655 --> 00:05:13,393
+training.
+
+118
+00:05:13,393 --> 00:05:17,369
+Dropout instead perturbs which activations are
+available during training.
+
+119
+00:05:17,369 --> 00:05:19,464
+These tools can complement one another.
+
+120
+00:05:19,464 --> 00:05:23,726
+A conventional ensemble trains several models
+and combines their predictions,
+
+121
+00:05:23,726 --> 00:05:26,202
+which costs additional storage and inference.
+
+122
+00:05:26,202 --> 00:05:30,119
+Dropout shares parameters and uses one full
+network at test time.
+
+123
+00:05:30,119 --> 00:05:34,119
+In special linear settings, the paper also
+connects marginalized dropout
+
+124
+00:05:34,119 --> 00:05:37,100
+to a data-dependent form of L2.
+
+125
+00:05:37,100 --> 00:05:41,962
+The paper reports results across images,
+speech, text, and biological
+
+126
+00:05:41,962 --> 00:05:42,638
+data.
+
+127
+00:05:42,638 --> 00:05:45,138
+Here are selected MNIST test errors from its
+table.
+
+128
+00:05:45,138 --> 00:05:48,781
+A standard logistic network has one point six
+percent error; a
+
+129
+00:05:48,781 --> 00:05:52,698
+dropout logistic network has one point three
+five percent.
+
+130
+00:05:52,698 --> 00:05:55,852
+But their architectures differ, so that gap is
+not a controlled
+
+131
+00:05:55,852 --> 00:05:57,543
+estimate of dropout alone.
+
+132
+00:05:57,543 --> 00:06:01,293
+A ReLU dropout network with max-norm reaches
+one point zero six
+
+133
+00:06:01,293 --> 00:06:02,102
+percent.
+
+134
+00:06:02,102 --> 00:06:04,948
+That improvement includes several design choices.
+
+135
+00:06:04,948 --> 00:06:09,333
+These are published results, not experiments
+run for this video.
+
+136
+00:06:09,333 --> 00:06:11,824
+The amount of dropout is a tuning choice.
+
+137
+00:06:11,824 --> 00:06:15,240
+Keep almost everything, and the perturbation
+may be too weak.
+
+138
+00:06:15,240 --> 00:06:17,729
+Keep very little, and the network may struggle
+to learn at
+
+139
+00:06:17,729 --> 00:06:18,348
+all.
+
+140
+00:06:18,348 --> 00:06:21,240
+The paper often uses a keep probability of one
+half in
+
+141
+00:06:21,240 --> 00:06:24,324
+hidden layers, and about zero point eight at
+the input.
+
+142
+00:06:24,324 --> 00:06:27,502
+Those are useful starting points, not
+universal optima.
+
+143
+00:06:27,502 --> 00:06:29,443
+Choose using validation data.
+
+144
+00:06:29,443 --> 00:06:33,533
+Do not repeatedly tune the setting against
+your final test set.
+
+145
+00:06:33,533 --> 00:06:37,133
+Two strengths are its simple training rule and
+its cheap, single-network
+
+146
+00:06:37,133 --> 00:06:38,250
+prediction step.
+
+147
+00:06:38,250 --> 00:06:41,226
+But the paper also reports that training
+typically takes two to
+
+148
+00:06:41,226 --> 00:06:44,488
+three times longer for the same architecture,
+because updates are
+
+149
+00:06:44,488 --> 00:06:45,274
+noisy.
+
+150
+00:06:45,274 --> 00:06:49,048
+That is a historical observation from their
+experiments, not a universal
+
+151
+00:06:49,048 --> 00:06:50,024
+timing law.
+
+152
+00:06:50,024 --> 00:06:52,333
+Too much dropout can cause underfitting.
+
+153
+00:06:52,333 --> 00:06:55,774
+A useful follow-up experiment varies keep
+probability and measures
+
+154
+00:06:55,774 --> 00:06:59,060
+validation error alongside training time,
+while holding the other
+
+155
+00:06:59,060 --> 00:07:01,167
+choices fixed.
+
+156
+00:07:01,167 --> 00:07:02,764
+The core code is small.
+
+157
+00:07:02,764 --> 00:07:06,038
+During training, sample a binary mask with the
+same shape as
+
+158
+00:07:06,038 --> 00:07:07,514
+the activation tensor.
+
+159
+00:07:07,514 --> 00:07:10,776
+Multiply by the mask and divide by the keep
+probability.
+
+160
+00:07:10,776 --> 00:07:14,324
+During evaluation, return the activations
+unchanged.
+
+161
+00:07:14,324 --> 00:07:17,764
+Use fresh masks during training and switch the
+model to evaluation
+
+162
+00:07:17,764 --> 00:07:19,562
+mode for normal predictions.
+
+163
+00:07:19,562 --> 00:07:23,467
+A dropped activation has a zero local gradient
+through this operation.
+
+164
+00:07:23,467 --> 00:07:26,860
+The rest of backpropagation and the optimizer
+continue in the usual
+
+165
+00:07:26,860 --> 00:07:28,367
+way.
+
+166
+00:07:28,367 --> 00:07:29,560
+A quick check.
+
+167
+00:07:29,560 --> 00:07:33,202
+A neuron outputs six, and its keep probability
+is one half.
+
+168
+00:07:33,202 --> 00:07:36,798
+With inverted dropout, what values can leave
+the dropout layer during
+
+169
+00:07:36,798 --> 00:07:37,571
+training?
+
+170
+00:07:37,571 --> 00:07:39,024
+Pause if you want to think.
+
+171
+00:07:39,024 --> 00:07:42,952
+The answer is zero or twelve, each with
+probability one half.
+
+172
+00:07:42,952 --> 00:07:44,488
+Their average is six.
+
+173
+00:07:44,488 --> 00:07:47,667
+During normal evaluation the answer is simply
+six.
+
+174
+00:07:47,667 --> 00:07:50,750
+Keeping this little example in mind makes the
+scaling rule much
+
+175
+00:07:50,750 --> 00:07:52,933
+easier to remember.
+
+176
+00:07:52,933 --> 00:07:56,343
+Dropout asks a network to solve the problem
+with changing subsets
+
+177
+00:07:56,343 --> 00:07:57,412
+of its features.
+
+178
+00:07:57,412 --> 00:08:00,590
+We sample a mask, train the surviving paths,
+and share what
+
+179
+00:08:00,590 --> 00:08:02,424
+they learn through one set of weights.
+
+180
+00:08:02,424 --> 00:08:05,805
+At test time, the full team returns with
+consistent scaling.
+
+181
+00:08:05,805 --> 00:08:09,138
+The aim is better generalization by reducing
+fragile dependence on
+
+182
+00:08:09,138 --> 00:08:10,590
+particular partners.
+
+183
+00:08:10,590 --> 00:08:13,602
+Removing information during training can help
+the network learn a
+
+184
+00:08:13,602 --> 00:08:18,533
+solution that relies less on accidental
+details of the training set.

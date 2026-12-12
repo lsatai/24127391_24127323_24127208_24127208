@@ -1,0 +1,362 @@
+[
+  {
+    "text": "A",
+    "start": 0.1,
+    "end": 0.266666
+  },
+  {
+    "text": "common",
+    "start": 0.278583,
+    "end": 0.588124
+  },
+  {
+    "text": "implementation",
+    "start": 0.6,
+    "end": 1.35
+  },
+  {
+    "text": "moves",
+    "start": 1.361916,
+    "end": 1.611916
+  },
+  {
+    "text": "the",
+    "start": 1.623791,
+    "end": 1.707124
+  },
+  {
+    "text": "scaling",
+    "start": 1.719041,
+    "end": 2.147624
+  },
+  {
+    "text": "to",
+    "start": 2.159541,
+    "end": 2.219082
+  },
+  {
+    "text": "training",
+    "start": 2.230958,
+    "end": 2.671416
+  },
+  {
+    "text": "It",
+    "start": 3.014291,
+    "end": 3.180957
+  },
+  {
+    "text": "multiplies",
+    "start": 3.192875,
+    "end": 3.764291
+  },
+  {
+    "text": "each",
+    "start": 3.788083,
+    "end": 3.930958
+  },
+  {
+    "text": "surviving",
+    "start": 3.942875,
+    "end": 4.466666
+  },
+  {
+    "text": "activation",
+    "start": 4.478583,
+    "end": 5.109541
+  },
+  {
+    "text": "by",
+    "start": 5.121416,
+    "end": 5.276166
+  },
+  {
+    "text": "one",
+    "start": 5.288083,
+    "end": 5.514291
+  },
+  {
+    "text": "divided",
+    "start": 5.526208,
+    "end": 5.907166
+  },
+  {
+    "text": "by",
+    "start": 5.919041,
+    "end": 6.085707
+  },
+  {
+    "text": "p",
+    "start": 6.097625,
+    "end": 6.442875
+  },
+  {
+    "text": "That",
+    "start": 6.788083,
+    "end": 6.978541
+  },
+  {
+    "text": "is",
+    "start": 6.990458,
+    "end": 7.061874
+  },
+  {
+    "text": "called",
+    "start": 7.073791,
+    "end": 7.335707
+  },
+  {
+    "text": "inverted",
+    "start": 7.347625,
+    "end": 7.752375
+  },
+  {
+    "text": "dropout",
+    "start": 7.764291,
+    "end": 8.299999
+  },
+  {
+    "text": "In",
+    "start": 8.64525,
+    "end": 8.823833
+  },
+  {
+    "text": "our",
+    "start": 8.835708,
+    "end": 8.942833
+  },
+  {
+    "text": "example",
+    "start": 8.95475,
+    "end": 9.407125
+  },
+  {
+    "text": "the",
+    "start": 9.585708,
+    "end": 9.680958
+  },
+  {
+    "text": "surviving",
+    "start": 9.692875,
+    "end": 10.180958
+  },
+  {
+    "text": "values",
+    "start": 10.192875,
+    "end": 10.657166
+  },
+  {
+    "text": "two",
+    "start": 10.669041,
+    "end": 10.966666
+  },
+  {
+    "text": "and",
+    "start": 11.05,
+    "end": 11.133333
+  },
+  {
+    "text": "six",
+    "start": 11.14525,
+    "end": 11.442875
+  },
+  {
+    "text": "become",
+    "start": 11.45475,
+    "end": 11.752375
+  },
+  {
+    "text": "four",
+    "start": 11.764291,
+    "end": 12.169041
+  },
+  {
+    "text": "and",
+    "start": 12.180958,
+    "end": 12.252374
+  },
+  {
+    "text": "twelve",
+    "start": 12.264291,
+    "end": 12.633332
+  },
+  {
+    "text": "The",
+    "start": 12.978583,
+    "end": 13.145249
+  },
+  {
+    "text": "expected",
+    "start": 13.157125,
+    "end": 13.692833
+  },
+  {
+    "text": "activation",
+    "start": 13.70475,
+    "end": 14.335708
+  },
+  {
+    "text": "now",
+    "start": 14.347625,
+    "end": 14.573833
+  },
+  {
+    "text": "matches",
+    "start": 14.585708,
+    "end": 15.026166
+  },
+  {
+    "text": "the",
+    "start": 15.038083,
+    "end": 15.121416
+  },
+  {
+    "text": "original",
+    "start": 15.133333,
+    "end": 15.621416
+  },
+  {
+    "text": "activation",
+    "start": 15.633333,
+    "end": 16.288083
+  },
+  {
+    "text": "At",
+    "start": 16.633333,
+    "end": 16.799999
+  },
+  {
+    "text": "evaluation",
+    "start": 16.811916,
+    "end": 17.490499
+  },
+  {
+    "text": "use",
+    "start": 17.776208,
+    "end": 17.895249
+  },
+  {
+    "text": "the",
+    "start": 17.907125,
+    "end": 18.002375
+  },
+  {
+    "text": "full",
+    "start": 18.014291,
+    "end": 18.311916
+  },
+  {
+    "text": "network",
+    "start": 18.323791,
+    "end": 18.704749
+  },
+  {
+    "text": "with",
+    "start": 18.716666,
+    "end": 18.847624
+  },
+  {
+    "text": "no",
+    "start": 18.859541,
+    "end": 19.097624
+  },
+  {
+    "text": "extra",
+    "start": 19.109541,
+    "end": 19.383332
+  },
+  {
+    "text": "scaling",
+    "start": 19.39525,
+    "end": 19.823833
+  },
+  {
+    "text": "Choose",
+    "start": 20.169041,
+    "end": 20.561916
+  },
+  {
+    "text": "one",
+    "start": 20.573791,
+    "end": 20.740457
+  },
+  {
+    "text": "convention",
+    "start": 20.752375,
+    "end": 21.252375
+  },
+  {
+    "text": "consistently",
+    "start": 21.264291,
+    "end": 21.966666
+  },
+  {
+    "text": "Scaling",
+    "start": 22.311916,
+    "end": 22.811916
+  },
+  {
+    "text": "during",
+    "start": 22.823791,
+    "end": 23.014249
+  },
+  {
+    "text": "training",
+    "start": 23.026208,
+    "end": 23.454791
+  },
+  {
+    "text": "and",
+    "start": 23.64525,
+    "end": 23.716666
+  },
+  {
+    "text": "then",
+    "start": 23.728583,
+    "end": 23.835708
+  },
+  {
+    "text": "again",
+    "start": 23.847625,
+    "end": 24.097625
+  },
+  {
+    "text": "at",
+    "start": 24.109541,
+    "end": 24.180957
+  },
+  {
+    "text": "test",
+    "start": 24.192875,
+    "end": 24.454791
+  },
+  {
+    "text": "time",
+    "start": 24.466666,
+    "end": 24.740457
+  },
+  {
+    "text": "would",
+    "start": 24.776208,
+    "end": 24.883333
+  },
+  {
+    "text": "apply",
+    "start": 24.89525,
+    "end": 25.192875
+  },
+  {
+    "text": "the",
+    "start": 25.20475,
+    "end": 25.288083
+  },
+  {
+    "text": "correction",
+    "start": 25.3,
+    "end": 25.728583
+  },
+  {
+    "text": "twice",
+    "start": 25.740458,
+    "end": 26.240458
+  }
+]
