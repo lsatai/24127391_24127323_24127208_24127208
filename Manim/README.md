@@ -1,8 +1,6 @@
 # Dropout: why removing neurons can help
 
-An original English Manim explainer based on **Srivastava et al. (2014)**. Revised runtime: approximately **8 minutes 19 seconds**, at **1920×1080 / 30 fps**.
-
-This revision uses typeset mathematical notation and transparent subtitle backgrounds. Slide counters, citation footers, and the closing reference chapter have been removed as requested. The training/evaluation formulas have a separate row below the network. References remain in this README and the upload description.
+A Manim explainer based on **Srivastava et al. (2014)**. Revised runtime: approximately **8 minutes 19 seconds**, at **1920×1080 / 30 fps**.
 
 ## Watch and edit
 ```
