@@ -136,11 +136,13 @@ The builder updates the chapter durations and captions, rerenders the animation,
 - **Hyperparameters:** Appendix A.1 and A.4. Keep probabilities of 0.5 and 0.8 are historical starting points, not universal recommendations.
 - **Training cost and limits:** Section 11 and Appendix A. The reported 2–3× training time is attributed to the authors' setting.
 
-Primary reference:
+## Reference
+
+Main reference: 
 
 Nitish Srivastava, Geoffrey Hinton, Alex Krizhevsky, Ilya Sutskever, and Ruslan Salakhutdinov. **Dropout: A Simple Way to Prevent Neural Networks from Overfitting.** Journal of Machine Learning Research 15(56), 1929–1958, 2014. https://jmlr.org/papers/v15/srivastava14a.html
 
-Requested teaching-style references:
+For video:
 - 3Blue1Brown, *But what is a neural network?* https://youtu.be/aircAruvnKk
 - 3Blue1Brown, *Gradient descent, how neural networks learn.* https://youtu.be/IHZwWFHWa-w
 - 3Blue1Brown, *Backpropagation, intuitively.* https://youtu.be/Ilg3gGewQ5U
